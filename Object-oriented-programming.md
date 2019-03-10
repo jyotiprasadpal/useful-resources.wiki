@@ -1,6 +1,4 @@
-### Questions
-
-### What are the different techniques of reusing code? You have below inheritance. Goldfish is new type wand it can only swim. How to solve this problem?
+### What are the different techniques of reusing code? You have below inheritance. Goldfish is new type and it can only swim. How to solve this problem?
 
 Animal | eat(),walk()
 -------------- GoldFish
@@ -12,7 +10,8 @@ Person Dog swim()
 ### You've a table fan and a ceiling fan. How do you model it using OOP principles.
 
 ### Give an example where LSP is violated.
-https://softwareengineering.stackexchange.com/questions/170138/is-this-a-violation-of-the-liskov-substitution-principle
+https://softwareengineering.stackexchange.com/questions/170138/is-this-a-violation-of-the-liskov-substitution-principle  
+https://stackoverflow.com/questions/43878518/solid-principle-lsp-violation
 
 ### What are the differences between procedure-oriented languages and object-oriented languages?
 _Procedure Oriented Language:_

@@ -1,3 +1,3 @@
-## Object oriented programming
+[Object oriented programming](https://github.com/jyotiprasadpal/useful-resources/wiki/object-oriented-programming)
 ## Functional programming
 ## Design questions

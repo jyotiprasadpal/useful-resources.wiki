@@ -1,0 +1,1 @@
+#### You have lots of classes/methods in your application. You need to log whenever method is invoked from any class in the application. How to do this?

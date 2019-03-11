@@ -249,9 +249,9 @@ But, if you don't have the operator overload for + operator what you should do t
 
 #### Give an example of diamond problem. How can this problem be solved?
 This Jurassic Park scenario potentially could be represented by the following inheritance hierarchy:  
-            ![](https://github.com/jyotiprasadpal/useful-resources/blob/master/images/diamondring_example.png)
+                 ![](https://github.com/jyotiprasadpal/useful-resources/blob/master/images/diamondring_example.png)
 
-Figure 1. Multiple inheritance in Jurassic Park
+                                              Multiple inheritance in Jurassic Park
 The diamond problem can arise in inheritance hierarchies like the one shown in Figure 1. In fact, the diamond problem gets its name from the diamond shape of such an inheritance hierarchy. One way the diamond problem can arise in the Jurassic Park hierarchy is if both Dinosaur and Frog, but not Frogosaur, override a method declared in Animal. Here's what the code might look like if Java supported traditional multiple inheritance:  
 ``` 
 abstract class Animal {
@@ -763,7 +763,9 @@ Base’s virtual table is simple. An object of type Base can only access the mem
 D1’s virtual table is slightly more complex. An object of type D1 can access members of both D1 and Base. However, D1 has overridden `function1()`, making `D1::function1()` more derived than `Base::function1()`. Consequently, the entry for function1 points to D1::function1(). D1 hasn’t overridden `function2()`, so the entry for `function2` will point to `Base::function2()`.
 D2’s virtual table is similar to D1, except the entry for `function1 `points to `Base::function1()`, and the entry for `function2 `points to `D2::function2()`.
 Here’s a picture of this graphically:
- 
+
+                                   ![](https://github.com/jyotiprasadpal/useful-resources/blob/master/images/virtualtable.png)
+
 Although this diagram is kind of crazy looking, it’s really quite simple: the *__vptr in each class points to the virtual table for that class. The entries in the virtual table point to the most-derived version of the function objects of that class are allowed to call.
 So consider what happens when we create an object of type D1:  
 ```

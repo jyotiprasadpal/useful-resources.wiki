@@ -158,7 +158,7 @@ When a type (class or a struct) inherits only the signatures of the functions fr
 
 In general, Classes can be derived from another class, hence support Implementation inheritance. At the same time Classes can also be derived from one or more interfaces. Hence they support Interface inheritance. Structs can derive from one more interface, hence support Interface Inheritance. Structs cannot be derived from another class they are always derived from System.ValueType.
 
-#### Give example of Implicit and Explicit Interface Implementations.
+#### Give example of Implicit and Explicit Interface Implementations.  
 As mentioned before .Net support multiple implementations, the concept of implicit and explicit implementation provide safe way to implement methods of multiple interfaces by hiding, exposing or preserving identities of each of interface methods, even when the method signatures are the same.
 Let's consider the interfaces defined below:  
 ```
@@ -218,7 +218,7 @@ As we have an overridding concept in Java.
 We know what overridding is where the method name including parameters return types should be same.
 If mutliple inheritance is provided in java.
 eg:  
-```A<- B A-<C and now B C<-D``` 
+```A<- B A-<C and now B C<-D```  
 We have a method viz. display() in A we are overriding that in B and C. If D extends that two classes then if I call the display() then there will be ambiguity. To call which version of display().
 As we don’t have the concept of virtual functions what we have in c++.
 This is the reason why we don’t have multiple inheritances in java.
@@ -244,6 +244,846 @@ It is called the "diamond problem" because of the shape of the class inheritance
                                               A diamond class inheritance diagram.
 
 ```z = x + y; //x, y & z are ComplexNumber```   
+
+But, if you don't have the operator overload for + operator what you should do to add them?? You have to repeat the implementation of the + operator several times, or put it in a method and call it several times.
+
+#### Give an example of diamond problem. How can this problem be solved?
+This Jurassic Park scenario potentially could be represented by the following inheritance hierarchy:  
+            ![](https://github.com/jyotiprasadpal/useful-resources/blob/master/images/diamondring_example.png)
+
+Figure 1. Multiple inheritance in Jurassic Park
+The diamond problem can arise in inheritance hierarchies like the one shown in Figure 1. In fact, the diamond problem gets its name from the diamond shape of such an inheritance hierarchy. One way the diamond problem can arise in the Jurassic Park hierarchy is if both Dinosaur and Frog, but not Frogosaur, override a method declared in Animal. Here's what the code might look like if Java supported traditional multiple inheritance:  
+``` 
+abstract class Animal {
+
+    abstract void talk();
+}
+
+class Frog extends Animal {
+
+    void talk() {
+
+        System.out.println("Ribit, ribit.");
+}
+
+class Dinosaur extends Animal {
+
+    void talk() {
+        System.out.println("Oh I'm a dinosaur and I'm OK...");
+    }
+}
+
+// (This won't compile, of course, because Java
+// only supports single inheritance.)
+class Frogosaur extends Frog, Dinosaur {
+}
+```  
+The diamond problem rears its ugly head when someone tries to invoke talk() on a Frogosaur object from an Animal reference, as in:
+```
+Animal animal = new Frogosaur();
+animal.talk();
+```
+Because of the ambiguity caused by the diamond problem, it isn't clear whether the runtime system should invoke Frog's or Dinosaur's implementation of talk(). Will a Frogosaur croak "Ribbit, Ribbit." or sing "Oh, I'm a dinosaur and I'm okay..."?  
+The diamond problem would also arise if Animal had declared a public instance variable, which Frogosaur would then have inherited from both Dinosaur and Frog. When referring to this variable in a Frogosaur object, which copy of the variable -- Frog's or Dinosaur's -- would be selected? Or, perhaps, would there be only one copy of the variable in a Frogosaur object? 
+_Solution_   
+The best solution is to try to avoid such diamond problems.  That will keep the design simple.
+In Java, interfaces solve all these ambiguities caused by the diamond problem. Through interfaces, Java allows multiple inheritance of interface but not of implementation. Implementation, which includes instance variables and method implementations, is always singly inherited. As a result, confusion will never arise in Java over which inherited instance variable or method implementation to use. 
+Languages that allow only single inheritance (such as Ada, Objective-C, PHP, C#, Delphi/Free Pascal and Java) allow the multiple inheritance of interfaces (called protocols in Objective-C). Interfaces are essentially abstract base classes with all abstract methods and no data members. The problem is therefore avoided since there is always only one implementation of a specific method or property and no ambiguity arises.
+
+#### Explain polymorphism in C#.
+Polymorphism is one of the fundamental concepts of OOP.
+It allows you to invoke methods of derived class through base class reference during runtime. It has the ability for classes to provide different implementations of methods that are called through the same name.
+Types of Polymorphism:   
+There are 2 types of Polymorphism namely
+1.Compile time polymorphism (or) Overloading 
+2.Runtime polymorphism (or) Overriding  
+
+_Compile Time Polymorphism: _
+Compile time polymorphism is method and operator overloading. It is also called early binding.
+Method with same name but with different arguments is called method overloading.
+```
+public class A1
+{
+public void hello()
+{ Console.WriteLine(“Hello”); }
+
+public void hello(string s)
+{ Console.WriteLine(“Hello {0}”,s); }
+}
+```
+_Runtime Time Polymorphism: _
+Runtime time polymorphism is done using inheritance and virtual/abstract functions. Method overriding is called runtime polymorphism. It is also called late binding.
+Method overriding occurs when child class declares a method that has the same type arguments as a method declared by one of its super class.
+When overriding a method, you change the behavior of the method for the derived class. 
+```
+public Class parent
+{
+virtual void hello()
+{ Console.WriteLine(“Hello from Parent”); }
+}
+
+public  Class child : parent
+{
+override void hello()
+{ Console.WriteLine(“Hello from Child”); }
+}
+
+public static void main()
+{
+parent objParent = new child();
+objParent.hello(); // Hello from Child
+}
+```
+
+#### Explain polymorphism in C# with a simple example? 
+Polymorphism allows you to invoke derived class methods through a base class reference during run-time. An example is shown below.  
+```
+using System;
+public class DrawingObject
+{
+              public virtual void Draw()
+             {
+                    Console.WriteLine("I am a drawing object.");
+             }
+}
+public class Triangle : DrawingObject
+{
+             public override void Draw()
+        	{
+ 		Console.WriteLine("I am a Triangle.");
+ 	}
+}
+public class Circle : DrawingObject
+{
+ 	public override void Draw()
+ 	{
+ 	 	Console.WriteLine("I am a Circle.");
+ 	}
+}
+public class Rectangle : DrawingObject
+ {
+ 	public override void Draw()
+ 	{
+ 		Console.WriteLine("I am a Rectangle.");
+ 	}
+}
+public class DrawDemo
+{
+ 	public static void Main()
+ 	{
+ 	 	DrawingObject[] DrawObj = new DrawingObject[4];
+
+ 		DrawObj[0] = new Triangle();
+ 		DrawObj[1] = new Circle();
+ 		DrawObj[2] = new Rectangle();
+ 		DrawObj[3] = new DrawingObject();
+
+ 		foreach (DrawingObject drawObj in DrawObj)
+ 		{
+ 			drawObj.Draw();
+ 		}
+ 	}
+}
+``` 
+#### When can a derived class override a base class member? 
+A derived class can override a base class member only if the base class member is declared as virtual or abstract.
+
+#### What is the difference between a virtual method and an abstract method? 
+A virtual method must have a body where as an abstract method should not have a body.
+
+#### Can fields inside a class be virtual?
+No, Fields inside a class cannot be virtual. Only methods, properties, events and indexers can be virtual.
+
+#### Give an example to show for hiding base class methods? 
+Use the new keyword to hide a base class method in the derived class as shown in the example below.
+```
+using System;
+public class BaseClass
+{
+  	public virtual void Method()
+ 	{
+ 		Console.WriteLine("I am a base class method.");
+ 	}
+}
+public class DerivedClass : BaseClass
+{
+ 	public new void Method()
+ 	{
+ 		Console.WriteLine("I am a child class method.");
+ 	}
+
+ 	public static void Main()
+ 	{
+ 		DerivedClass DC = new DerivedClass();
+ 		DC.Method();
+ 	}
+}
+```
+
+#### Can you access a hidden base class method in the derived class?   
+Yes, Hidden base class methods can be accessed from the derived class by casting the instance of the derived class to an instance of the base class as shown in the example below.  
+```
+using System;
+public class BaseClass
+{
+ 	public virtual void Method()
+ 	{
+ 		Console.WriteLine("I am a base class method.");
+ 	}
+}
+public class DerivedClass : BaseClass
+{
+ 	public new void Method()
+ 	{
+ 		Console.WriteLine("I am a child class method.");
+ 	}
+
+ 	public static void Main()
+ 	{
+ 		DerivedClass DC = new DerivedClass();
+ 		((BaseClass)DC).Method();
+ 	}
+}
+``` 
+#### What is the difference between shadow and override? or What is the difference between new and override? 
+The differences between the two C# keywords is due to polymorphism. When a virtual method is called on a reference, the actual type of the object to which the reference refers is used to determine which method implementation should be used. When a method of a base class is overridden in a derived class (subclass), the version defined in the derived class is used. This is so even should the calling application be unaware that the object is an instance of the derived class. 
+The following example illustrates the override keyword:  
+```
+public class BaseClass
+{
+    public virtual void AMethod()
+    {
+    }
+}
+ 
+public class DerivedClass : BaseClass
+{
+    public override void AMethod()
+    {
+    }
+}
+ 
+// ...
+ 
+BaseClass baseClass = new DerivedClass();
+baseClass.AMethod();
+```
+
+In the preceding example, DerivedClass.AMethod will be called; because, it overrides BaseClass.AMethod. 
+If the new keyword were used instead of the override keyword, then the method in the derived class would not override the base class method, but would hide it instead. The following is an example illustrating the new keyword:  
+```
+public class BaseClass
+{
+    public virtual void AMethod()
+    {
+    }
+}
+ 
+public class DerivedClass : BaseClass
+{
+    public new void AMethod()
+    {
+    }
+}
+ 
+// ...
+ 
+BaseClass baseClass = new DerivedClass();
+baseClass.AMethod();
+ 
+DerivedClass derivedClass = new DerivedClass();
+derivedClass.AMethod();
+```
+The preceding example will call BaseClass.AMethod first, followed by DerivedClass.AMethod. Effectively, the two methods are unrelated except for the fact that they have the same name. 
+If neither the new nor overrides keyword is specified, the result is the same as if the new were specified. However, a compiler warning will be generated to ensure that the programmer is aware that a method in the base class is being hidden. 
+
+#### Explain static/early binding with an example.
+When a reference type variable is initialized, the reference may hold either:
+a) an object of the same type as that of the reference type 
+b) an object of a type related to the reference type
+In the most general terms, static binding means that references are resolved at compile time. For example,
+Animal a = new Animal(); 
+a.Roar(); // The compiler can resolve this method call statically. 
+
+Example 1: 
+``` 
+public class MyClass
+{
+   public void DoSomething(){...}
+}
+
+public class MyOtherClass
+{
+   public MyOtherClass()
+   {
+      MyClass mc = new MyClass();
+      mc.DoSomething();
+   }
+}
+``` 
+The call to DoSomething was bound statically to the instance of MyClass that we had created on the previous line. This is known at compile time, and therefore is the only thing that can happen when this code runs.
+
+Example 2:  
+```
+1                  
+2                  	public class Base
+3                  	{
+4                  		public void Print()
+5                  		{
+6                  			Console.WriteLine("Base");
+7                  		}
+8                  	}
+9                  
+10              	public class Derv : Base
+11              	{
+12              		public void Print()
+13              		{
+14              			Console.WriteLine("Derv");
+15              		}
+16              	}
+17              		
+``` 
+The code below is perfectly legal in this context:
+```
+1                  
+2                  	Base obj;
+3                  
+4                  	obj = new Base();
+5                  			
+6                  	// This is possible since Derv is related to Base
+7                  	obj = new Derv();	
+8                  
+```
+In such a scenario, when a method is invoked against a reference variable, the actual method going to be called depends upon the type of the reference.  For example:
+```
+1                  
+2                  	Base obj;
+3                  	Derv der;
+4                  			
+5                  	obj = new Base();
+6                  	obj.Print();		// Output: 'Base'
+7                  
+8                  	obj = new Derv();
+9                  	obj.Print();		// Output: 'Base'
+10              
+11              	der = new Derv();
+12              	der.Print();		// Output: 'Derv'
+13              
+``` 
+At line number 9, the compiler determines which method to call (the Base.Print method or Derv.Print method) by checking the type of the reference variable obj.  Since the reference variable obj (not the actual object stored at the reference) happens to be of type Base, the compiler calls Base.Print.  In a similar manner, at line number 12, the compiler invokes Derv.Print as the reference variable der is of type Derv.
+This is known as Static Binding because the compiler does all this at compile time while building the final IL code, which is thus static (unchangeable at run-time).
+_Method Hiding_  
+The type Derv derives from Base and thus inherits the Base.Print method.  But note that Derv itself defines a Print method.  When a derived class defines a method with the same name as that of a method in the base class, the base class’s method would never be invoked if the type of reference variable is that of the derived class.  In the previous code snippet at line number 12, though Derv inherits the Base.Print method, it was Derv.Print that was invoked.  Here, Derv.Print is said to be hiding Base.Print. 
+In order to make sure that this is indeed what the developer requires, the compiler would issue a warning saying that Derv.Print is hiding Base.Print.  The compiler simply wants to bring to the attention of the programmer that there exists a method with the same name in the base class, and that the derived class’s method is hiding it.  To get rid of the warning, we need to use the new keyword:
+```
+1                  
+2                  	public class Derv : Base
+3                  	{
+4                  		public new void Print()
+5                  		{
+6                  			Console.WriteLine("Derv");
+7                  		}
+8                  	}
+9                  
+```
+
+This reassures the compiler that the programmer knows about this issue, and that this implementation is purposeful.
+Explain Dynamic/late binding with an example.
+Dynamic binding means that references are resolved at run time. For example,
+```
+public void MakeSomeNoise(object a) { 
+   // Things happen... 
+   ((Animal) a).Roar(); // You won't know if this works until runtime! 
+} 
+```
+
+When you start dealing with class hierarchies and virtual methods, compiler will start using so called VTABLEs. At that time the compiler doesn't know exactly what method to call and it has to wait until runtime to figure out the right method to be invoked (this is done through VTABLE). This is called dynamic binding.
+
+Example 1:
+```
+public abstract class WidgetBase
+{
+   public abstract void DoSomething();
+}
+public class ShinyWidget : WidgetBase
+{
+   public override void DoSomething()
+   {
+      // implementation
+   }
+}
+
+public class DullWidget : WidgetBase
+{
+   public override void DoSomething()
+   {
+      // implementation
+   }
+}
+public class MyOtherClass
+{
+   public void DoSomethingWithAWidget(WidgetBase widget)
+   {
+      widget.DoSomething();
+   }
+}
+```
+When someone instantiates MyOtherClass, they will call DoSomethingWithAWidget and pass in an instance of ShinyWidget or DullWidget. We have no idea which one is going to be passed in, so we can't know at compile time which implementation of DoSomething is going to be called. This is dynamic binding.
+
+The concept of static/dynamic binding is certainly not only applicable to abstract classes. This is only one example. The same concept applies to virtual methods, in many cases.
+```
+MyNonAbstractBaseClass bc = new ImInheritedFromMNABC();
+bc.VirtalMethodName();
+```
+This would use dynamic binding as well.
+Example 2:
+By using the virtual and override keywords, you could control which method is invoked in an inheritance scenario.  
+```
+1                  
+2                  	public class Base
+3                  	{
+4                  		public virtual void Print()
+5                  		{
+6                  			Console.WriteLine("Base");
+7                  		}
+8                  	}
+9                  
+10              	public class Derv : Base
+11              	{
+12              		public override void Print()
+13              		{
+14              			Console.WriteLine("Derv");
+15              		}
+16              	}
+17              
+```
+
+This definition would yield the following result.  
+```
+1                  
+2                  	Base obj;
+3                  			
+4                  	obj = new Base();
+5                  	obj.Print();		// Output: 'Base'
+6                  
+7                  	obj = new Derv();
+8                  	obj.Print();		// Output: 'Derv'
+9                  
+```
+Note that at line number 8, even though the reference variable obj was of type Base, the method that was invoked was Derv.Print rather than Base.Print.  This is because of the following reasons:
+* Base.Print declares itself as virtual, which means derived classes may override this method 
+* Derv.Print explicitly states that this method overrides the Base.Print method, by using the override keyword
+Thus, when the Print method is invoked, the derived type’s method gets invoked.
+In addition to Derv, there could be more types which derive from Base, or even from Derv or any of its subclasses.  Consequently, at any point of time, the reference variable obj could be holding any object instance whose type is in some way related to the type Base.  It is thus not possible to find out what is the actual type of the instance held in obj until runtime. Hence, binding happens at runtime when the actual object instance exists, and the method is then invoked dynamically.  This is known as Dynamic Binding.
+Example 3: Dynamic/late Binding with hiding.
+```
+class A {
+public virtual void WhoAreYou() { Console.WriteLine("I am an A"); }
+}
+class B : A {
+public override void WhoAreYou() { Console.WriteLine("I am a B"); }
+}
+class C : B {
+public new virtual void WhoAreYou() { Console.WriteLine("I am a C"); }
+}
+class D : C {
+public override void WhoAreYou() { Console.WriteLine("I am a D"); }
+}
+
+C c = new D();
+c.WhoAreYou();// "I am a D"
+A a = new D();
+a.WhoAreYou();// "I am a B" !!
+```
+
+### What is the concept of V-Table in C#?
+vtable, is a mechanism used in a programming language to support dynamic dispatch (or run-time method binding). 
+Suppose a program contains several classes in an inheritance hierarchy: a superclass, Cat, and two subclasses, HouseCat and Lion. Class Cat defines a virtual function named speak, so its subclasses may provide an appropriate implementation (i.e., either meow or roar).
+When the program calls the speak method on a Cat pointer (which can point to a Cat class, or any subclass of Cat), the run-time environment must be able to determine which implementation to call, depending on the actual type of object that is pointed to.
+When is a vtable created: compile time or run time? In particular, if a declare a class having one or more virtual functions, and in first case I create an object of it and in second case I don't create an object. What difference it makes in terms of number of vtable’s created?
+
+A vtable is created in an instance of a class when the base class has one or more virtual functions.  The object of the class doesn't need a vtable because this object will call it's member functions.  An object subclassed off the object with virtual functions will have a vtable so that at runtime, an object of this class will use it's member function and not the base classes.
+Does that mean that a VTABLE is created per class, no matter their object is created or not; considering only classes having virtual functions and those derived from them.
+A vtable is created per *object*, because only at runtime will the object know if it the subclassed class or base class.  This could be a lot of memory if you have 10000 objects of a class with virtual functions, but for normal data demands, you'll never have to worry about the extra memory.
+
+#### Give example how virtual functions are called?  
+To implement virtual functions, C++ uses a special form of late binding known as the virtual table. The virtual table is a lookup table of functions used to resolve function calls in a dynamic/late binding manner. The virtual table sometimes goes by other names, such as “vtable”, “virtual function table”, “virtual method table”, or “dispatch table”.
+Because knowing how the virtual table works is not necessary to use virtual functions, this section can be considered optional reading.
+The virtual table is actually quite simple, though it’s a little complex to describe in words. First, every class that uses virtual functions (or is derived from a class that uses virtual functions) is given it’s own virtual table. This table is simply a static array that the compiler sets up at compile time. A virtual table contains one entry for each virtual function that can be called by objects of the class. Each entry in this table is simply a function pointer that points to the most-derived function accessible by that class.
+Second, the compiler also adds a hidden pointer to the base class, which we will call *__vptr. *__vptr is set (automatically) when a class instance is created so that it points to the virtual table for that class. Unlike the *this pointer, which is actually a function parameter used by the compiler to resolve self-references, *__vptr is a real pointer. Consequently, it makes each class object allocated bigger by the size of one pointer. It also means that *__vptr is inherited by derived classes, which is important.
+By now, you’re probably confused as to how these things all fit together, so let’s take a look at a simple example:   
+```
+class Base
+{
+public:
+    virtual void function1() {};
+    virtual void function2() {};
+};
+
+class D1: public Base
+{
+public:
+    virtual void function1() {};
+};
+
+class D2: public Base
+{
+public:
+    virtual void function2() {};
+};
+``` 
+
+Because there are 3 classes here, the compiler will set up 3 virtual tables: one for Base, one for D1, and one for D2.
+The compiler also adds a hidden pointer to the most base class that uses virtual functions. Although the compiler does this automatically, we’ll put it in the next example just to show where it’s added:  
+```
+class Base
+{
+public:
+    FunctionPointer *__vptr;
+    virtual void function1() {};
+    virtual void function2() {};
+};
+
+class D1: public Base
+{
+public:
+    virtual void function1() {};
+};
+
+class D2: public Base
+{
+public:
+    virtual void function2() {};
+};
+```
+
+When a class object is created, `*__vptr` is set to point to the virtual table for that class. For example, when a object of type Base is created, `*__vptr` is set to point to the virtual table for Base. When objects of type D1 or D2 are constructed, `*__vptr` is set to point to the virtual table for D1 or D2 respectively.
+Now, let’s talk about how these virtual tables are filled out. Because there are only two virtual functions here, each virtual table will have two entries (one for function1(), and one for function2()). Remember that when these virtual tables are filled out, each entry is filled out with the most-derived function an object of that class type can call.
+Base’s virtual table is simple. An object of type Base can only access the members of Base. Base has no access to D1 or D2 functions. Consequently, the entry for function1 points to `Base::function1()`, and the entry for function2 points to `Base::function2()`.
+D1’s virtual table is slightly more complex. An object of type D1 can access members of both D1 and Base. However, D1 has overridden `function1()`, making `D1::function1()` more derived than `Base::function1()`. Consequently, the entry for function1 points to D1::function1(). D1 hasn’t overridden `function2()`, so the entry for `function2` will point to `Base::function2()`.
+D2’s virtual table is similar to D1, except the entry for `function1 `points to `Base::function1()`, and the entry for `function2 `points to `D2::function2()`.
+Here’s a picture of this graphically:
+ 
+Although this diagram is kind of crazy looking, it’s really quite simple: the *__vptr in each class points to the virtual table for that class. The entries in the virtual table point to the most-derived version of the function objects of that class are allowed to call.
+So consider what happens when we create an object of type D1:  
+```
+int main()
+{
+    D1 cClass;
+}
+```
+Because cClass is a D1 object, cClass has it’s *__vptr set to the D1 virtual table.
+Now, let’s set a base pointer to D1:  
+```
+int main()
+{
+    D1 cClass;
+    Base *pClass = &cClass;
+}
+```
+Note that because pClass is a base pointer, it only points to the Base portion of cClass. However, also note that *__vptr is in the Base portion of the class, so pClass has access to this pointer. Finally, note that pClass->__vptr points to the D1 virtual table! Consequently, even though pClass is of type Base, it still has access to D1’s virtual table.
+So what happens when we try to call pClass->function1()?  
+```  
+int main()
+{
+    D1 cClass;
+    Base *pClass = &cClass;
+    pClass->function1();
+}
+```  
+First, the program recognizes that `function1()` is a virtual function. Second, uses `pClass->__vptr` to get to D1’s virtual table. Third, it looks up which version of function1() to call in D1’s virtual table. This has been set to `D1::function1()`. Therefore, `pClass->function1()` resolves to `D1::function1()!`
+Now, you might be saying, “But what if Base really pointed to a Base object instead of a D1 object. Would it still call `D1::function1()`?”. The answer is no.    
+```  
+int main()
+{
+    Base cClass;
+    Base *pClass = &cClass;
+    pClass->function1();
+}
+```  
+In this case, when `cClass `is created, `__vptr` points to Base’s virtual table, not D1’s virtual table. Consequently, `pClass->__vptr` will also be pointing to Base’s virtual table. Base’s virtual table entry for `function1()` points to `Base::function1()`. Thus, `pClass->function1()` resolves to Base::function1(), which is the most-derived version of `function1()` that a Base object should be able to call.
+By using these tables, the compiler and program are able to ensure function calls resolve to the appropriate virtual function, even if you’re only using a pointer or reference to a base class!
+Calling a virtual function is slower than calling a non-virtual function for a couple of reasons: First, we have to use the `*__vptr` to get to the appropriate virtual table. Second, we have to index the virtual table to find the correct function to call. Only then can we call the function. As a result, we have to do 3 operations to find the function to call, as opposed to 2 operations for a normal indirect function call, or one operation for a direct function call. However, with modern computers, this added time is usually fairly insignificant.
+
+#### Give example how virtual functions are called.
+A complete understanding of everything is very important in the programming world. I am taking this post to just give some explanations I know and the understanding I have with the Virtual Functions. This is an explanation given by one of the trainer who taught me C#. I'm not sure whether he has a blog or a personal website, if yes, I will definitely link him in my post. 
+Virtual functions are normal member functions of a class, which can be over-ridden in the derived classes. The whole functionality can be replaced in the over-riding function. In C#, the virtual functions will be declared with a keyword 'virtual' and the over-riding functions will be declared with 'override' key word.   
+_Example in C#:_  
+```
+using System;
+namespace ConsoleApplication1
+{
+  class BaseClass
+  {
+    public BaseClass()
+    {
+        // TODO
+    }
+    virtual public void MyFunction1()
+    {
+        Console.WriteLine("MyFunction in Base class");
+    }
+    virtual public void MyFunction2()
+    {
+        Console.WriteLine("MyFunction in Base class");
+    }
+   }
+ 
+  class DerivedClass : BaseClass
+  {
+    public DerivedClass()
+How the call to the derived class virtual function is being made? Let me present a C++ equivalent of the above code:  
+```
+class BaseClass
+{
+  public:
+      BaseClass()
+      { 
+      }
+    virtual public void MyFunction1()
+    {
+        cout<<"MyFunction1 in Base class"<<endl;
+    }
+    virtual public void MyFunction2()
+    {
+        cout<<"MyFunction2 in Base class"<<endl;
+    }
+};
+ 
+class DerivedClass 
+{
+  public:
+    DerivedClass ()
+    { 
+    }
+    public void MyFunction()
+    {
+        cout<<"MyFunction in Base class"<<endl;
+    }
+};
+void main()
+{
+    DerivedClass *obj;
+    obj->MyFunction();    
+}
+```
+I am going to explain the virtual functions with the C++ example and will give some more additional code which will explain the call semantics of the virtual functions. Whenever, there is a virtual function in the class, a v-table is constructed in the memory. The v-table has a list of addresses to the virtual functions of the class and pointers to the functions from each of the objects of the derived class. When a virtual function call is made, the v-table is used to get the addresses of the function and the function is called. 
+Let me also explain what are the steps that executed in a constructor. Before it executes the 1st line of code in the constructor body, the following steps are performed: 
+1. Base class constructer is called
+2. Call the contained object constructors
+3. Set the VPtr 
+The step we are interested is the 3rd step - setting the VPtr. Every object has a VPtr and is stored in the 1st memory location of the object memory. VPtr will have the address of the Virtual Table which has the function addresses of all the virtual functions available. Using the Vptr we can easily access the VirtualTable of the class and make function calls as normally done with the help of function pointers. So, as you all guessed by now, the base class constructor will be called and the VPtr of the base class will be set. But, when the call returns to the derived class constructor, the derived class VPtr will be set to its own VTable address. 
+
+#### How to get the VPtr of the class?   
+```
+long *vptr = (long *) &obj; 
+// gets the vptr of the class which is stored in the 1st memory location of each object of the class 
+We got the VPtr, how we need to get the address of the VTable which is also a pointer. 
+
+long *vtable = (long *)*vptr; 
+// get the vtable address 
+```
+VTable can be considered as an array of function pointers. The addresses of virtual functions declared in the class will be stored in the order they are declared. The 0th location will have the 1st virtual function's address, 1st location have the 2nd virtual function address, so on and so forth. Now we have the address of the VTable in the pointer vtable. Lets declare a function pointer. 
+```
+typedef void (__stdcall *FunctionPtr)();
+FunctionPtr fp = (FunctionPtr)vtable[0]; 
+```
+// pointing to MyFunction1 which is in the 0th location of the v-table 
+We have also declared fp which is a function pointer holding a function that returns void, accepting no arguments. Let's now call the function: 
+```
+fp();
+fp = (FunctionPtr)vtable[1]; // pointing to 1st location which has MyFunction2
+fp(); 
+```
+Now, lets talk about setting the VPtr (3rd step in a constructor - before any user written code is executed). It does set the Virtual Table address. It is just another step which is performed when ever a constructor is called. Now, lets review the below lines of code:  
+
+```
+DerivedClass *ptr = new DerivedClass();
+ptr->MyFunction1(); // calls DerivedClass MyFunction1
+ptr->BaseClass::BaseClass(); 
+// BaseClass constructor is called - so VPtr altered to point to BaseClass's VTable
+ptr->MyFunction1(); // calls BaseClass MyFunction1   
+```
+
+From the comments you would have understood what is really happening. Fortunately, C# doesn't provide a way to call a base class constructor. However, you can use new operator to create a new copy of the BaseClass in this scenario to achieve the same result. 
+Are you a person who wish to combine many steps into one (hates to waste time in typing few more lines of code or love to minimize memory utilization by reducing the no. of variables declared or confuse someone who may try to understand your code)? If you are, following is another method of calling the first virtual function of that class:   
+
+```
+((void(*)())*(long *)*(long *)&obj)(); 
+```
+
+#### Difference between abstract class and interface
+To know the difference between the two, a developer must think about abstraction and encapsulation; the two paradigm that Object Oriented Programming heavily relies on in modelling reality. Without inheritance and interfaces, we are stuck with complex trees of conditions, iterations and recursions that is probably duplicated again and again to describe a similar characteristic between two entities. 
+This post will discuss the difference between abstract and interface, along with an (awesome!!!) example – better than you’ve seen elsewhere.
+
+_Abstract class:_
+* cannot be instantiated.
+* is a special type of class in which you can have members without implementation.
+* as we know in C#/VB/Java, a class can only inherit from 1 class. This also applies for Abstract Class.
+* normally used for framework-type library classes: providing default behavior for some of its class members, but forcing the developer to implement others.
+* is believed to be faster in Java, HOWEVER I cannot find the same claim in .Net. The speed difference is *probably* negligible and only relevant to the most academic field.  
+* the aim: making sure something is *eventually* implemented. 
+* A class can inherit an abstract class without implementing all its abstract method. However only a class that has all its method implemented can be instantiated to an object.  
+* IS-A relationship.  
+e.g. Student IS A Person, Employee IS A Person.  
+```
+// 'framework library' for a person
+// a person can enrol and submit
+// however, the class that consume this framework library
+// need to provide 'where' the paperwork need to be sent
+public abstract Person
+{
+    public abstract SendPaperWork(string paperwork)
+
+    public void Enrol()
+    {
+        SendPaperWork("enrolment");
+    }
+
+    public void Submit()
+    {
+        SendPaperWork("report");
+    }
+}
+
+// by inheriting Person abstract class
+// we are enabling student to enrol and submit
+// however, SendPaperWork need to be implemented
+// because we need to tell it explicitly 'where'
+// to send the enrolment/ submission
+public class Student : Person
+{
+    public override SendPaperWork(string paperwork)
+    {
+        School.Send(paperwork);
+    }
+}
+
+// an employee send the paperwork to a different 'place' than student
+public class Employee : Person
+{
+    public override SendPaperWork(string paperwork)
+    {
+        Company.Send(paperwork);
+    }
+}
+```
+_Interface:_
+* cannot be instantiated.
+* is a special type of abstract class in which all the members do not have any implementations.
+* enables polymorphism. A class can implement more than 1 Interfaces.
+* normally used for application classes: providing contract for ensuring interactibility.
+* the aim: making sure something is interchangeable.
+* A class that implements an Interface need to contain all the implementation, otherwise the compiler will throw an error.
+* CAN-DO relationship. 
+* e.g. Student CAN enrol, Student CAN submit assignment.  
+```
+public interface ICanEnrol
+{
+    void Enrol();
+}
+
+public interface ICanSubmit
+{
+    void Submit();
+}
+
+public class Student : ICanEnrol, ICanSubmit
+{
+    public void Enrol()
+    {
+        School.Send("enrolment");
+    }
+
+    public void Submit()
+    {
+        School.Send("report");
+    }
+}
+
+public class Employee : ICanEnrol, ICanSubmit
+{
+    public void Enrol()
+    {
+        Company.Send("enrolment");
+    }
+
+    public void Submit()
+    {
+        Company.Send("report");
+    }
+}
+
+public class MailServer
+{
+    public void SendAllSubmissions()
+    {
+        // AllSubmitters is a collection of students and employees
+        foreach (ICanSubmit submitter in AllSubmitters)
+        {
+            // The MailServer does not care if
+            // the submitter is a student
+            // or an employee, as long as it can submit
+            submitter.Submit()
+        }
+    }
+}
+```
+
+### What is Method overloading?
+Method overloading occurs when a class contains two methods with the same name, but different signatures. 
+
+#### What is method overloading?
+ Method overloading allows us to write different version of the same method in a class or derived class. Compiler automatically selects the most appropriate method based on the parameter supplied.   
+```
+public class MultiplyNumbers
+{
+    public int Multiply(int a, int b)
+
+    {
+
+        return a * b;
+
+    }
+
+    public int Multiply(int a, int b, int c)
+
+    {
+
+        return a*b*c;
+
+    }     
+
+}
+``` 
+To call the above method, you can use following code.   
+```
+MultiplyNumbers mn = new MultiplyNumbers();  
+int number = mn.Multiply(2, 3) // result = 6  
+int number1 = mn.Multiply(2, 3, 4) // result = 24  
+``` 
+You can't have a overload method with same number parameters but different return type. In order to create overload method, the return type must be the same and parameter type must be different or different in numbers. 
+
+#### What is the use/advantage of function/method overloading?
+One of the key features of object-oriented programming is polymorphism. Polymorphism permits objects to behave in different ways according to the manner in which they are used. One part of polymorphism is the ability for a method to behave differently according to the types and number of parameters that are passed to it. This is achieved through method overloading.
+Method overloading allows the programmer to define many methods with the same name but with a different set of parameters. Each combination of parameter types is known as a signature of the method. When a call is made to one of these overloaded methods, the compiler automatically determines which of the methods should be used according to the arguments used in the call and the available method signatures.
+One of the greatest advantages of method overloading is the improvement that it provides to code readability and maintainability. In languages that do not support this technique, or that of optional operands, a new method must be created for every possible combination of parameters. For example, in the ANSI C programming language to truncate a value you would use trunc, truncf or truncl according to the data type being rounded. In C#, method overloading allows you to always call Math.Truncate. This becomes even more useful when a change in the requirements of the program means that data types change. Unlike with the older languages, the C# truncate method would require no code modification.
+When using method overloading, each version of a method should perform the same general function using different data types or numbers of parameters. Although it is possible to create two methods with the same name that perform completely different tasks, this just reduces the quality of your code.
+Overloading a method allows you to keep your interface consistent, and allows you to logically call the same method regardless of the types of data you are passing in. You will find that using the same name will help you remember what a procedure does, as opposed to having to come up with new names or a naming convention, to help you keep things straight. 
+
+#### What is operator overloading?
+Operator overloading (a feature that was initially introduced in C++) is a concept that enables us to redefine the existing operators so that they can be used on user defined types like classes and structs.
+Declaring Operator overloading  
+```
+public static <return Type> operator +(<ParamList, ...., .... >)
+{
+    //Implementation pf your operator
+}
+```
+
+#### Why use Operator Overloading?
+Operator overloading makes a program clearer than accomplishing the same operations with explicit method calls. Now if you want to add tow complex numbers of Type ComplexNumber you just need to instantiate tow objects from it then do this:  
+`z = x + y; //x, y & z are ComplexNumber`  
 
 But, if you don't have the operator overload for + operator what you should do to add them?? You have to repeat the implementation of the + operator several times, or put it in a method and call it several times.
 
@@ -372,7 +1212,7 @@ It’s up to you to implement the method inside your own class, so implementatio
 
 #### What is the difference between a Class and an Interface?
 In .Net/ C# a class can be defined to implement an interface and also it supports multiple implementations. When a class implements an interface, an object of such class can be encapsulated inside an interface. 
-If MyLogger is a class, which implements ILogger, there we can write 
+If MyLogger is a class, which implements `ILogger`, there we can write 
 ```ILogger log = new MyLogger();```
 
 A class and an interface are two different types (conceptually). _Theoretically a class emphasis the idea of encapsulation, while an interface emphasis the idea of abstraction (by suppressing the details of the implementation)._ The two poses a clear separation from one to another. Therefore it is very difficult or rather impossible to have an effective meaningful comparison between the two, but it is very useful and also meaningful to have a comparison between an interface and an abstract class.

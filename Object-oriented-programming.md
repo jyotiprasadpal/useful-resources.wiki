@@ -9,6 +9,8 @@ Person Dog swim()
 
 #### You've a table fan and a ceiling fan. How do you model it using OOP principles.
 
+#### You can't instantiate abstract classes. Can you call abstract class constructor? When?
+
 #### Give an example where LSP is violated.
 https://softwareengineering.stackexchange.com/questions/170138/is-this-a-violation-of-the-liskov-substitution-principle  
 https://stackoverflow.com/questions/43878518/solid-principle-lsp-violation

@@ -1,19 +1,19 @@
-### What are the different techniques of reusing code? You have below inheritance. Goldfish is new type and it can only swim. How to solve this problem?
+#### What are the different techniques of reusing code? You have below inheritance. Goldfish is new type and it can only swim. How to solve this problem?
 
 Animal | eat(),walk()
 -------------- GoldFish
 Person Dog swim()
 
-### You've engine, tyre, door class. Use them to design car type. 
+#### You've engine, tyre, door class. Use them to design car type. 
 [Hint: use dependency injection]
 
-### You've a table fan and a ceiling fan. How do you model it using OOP principles.
+#### You've a table fan and a ceiling fan. How do you model it using OOP principles.
 
-### Give an example where LSP is violated.
+#### Give an example where LSP is violated.
 https://softwareengineering.stackexchange.com/questions/170138/is-this-a-violation-of-the-liskov-substitution-principle  
 https://stackoverflow.com/questions/43878518/solid-principle-lsp-violation
 
-### What are the differences between procedure-oriented languages and object-oriented languages?
+#### What are the differences between procedure-oriented languages and object-oriented languages?
 _Procedure Oriented Language:_
 PO Language is fully concentrates on Procedures/functions/methods. It normally works as a 
 sequence of actions as seen in flowchart or in any algorithm. It follows top-down approach. It totally focuses on methods and not the data which is utilized by methods. In PO languages if data is used by many methods then its declared as global data but there is a problem if we do that, what is that, if we forgot or by mistake if we consume that data in some other method than it comes with problem. Mostly these scenarios happen in large systems. 
@@ -35,7 +35,7 @@ There are some fundamental concepts of OO Language which a language has to follo
 * INHERITANCE
 * POLYMORPHISM
 
-### List features of object oriented programming.
+#### List features of object oriented programming.
 Object oriented programming features: 
 Follows bottom up approach.
 Emphasis is on data.
@@ -44,17 +44,17 @@ Functions and data are bound together.
 Communication is done through objects.
 Data is hidden.
 
-### List features of procedure oriented programming. 
+#### List features of procedure oriented programming. 
 Procedure oriented programming features:
 Follows top down approach.
 Emphasis is on procedure.
 Programs are divided into functions.
 Data moves around freely.
 
-### What is Object Oriented programming?
+#### What is Object Oriented programming?
 According to Wikipedia, Object-oriented programming (OOP) is a programming paradigm that uses "objects" and their interactions to design applications and computer programs. Programming techniques may include features such as abstraction, encapsulation, inheritance, and polymorphism. 
 
-### Explain basic features of Object Oriented Programming.
+#### Explain basic features of Object Oriented Programming.
 **_Abstraction_**
 _Abstraction is a process of identifying the relevant qualities and behaviors an object should possess. _
 Let’s take an example to understand abstraction. A Laptop consists of many things such as processor, motherboard, RAM, keyboard, LCD screen, wireless antenna, web camera, USB ports, battery, speakers etc. To use it, you don't need to know how internally LCD screens, keyboard, web camera, battery, wireless antenna, speaker’s works.  You just need to know how to operate the laptop by switching it on. The intrinsic details are invisible. Think about if you would have to call to the engineer who knows all internal details of the laptop before operating it. This would have highly expensive as well as not easy to use everywhere by everyone. So here the Laptop is an object that is designed to hide its complexity.

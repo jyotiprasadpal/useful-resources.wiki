@@ -69,3 +69,4 @@ It is the mechanism by which Abstraction is implemented. In other words you can 
 _Encapsulation is the ability of an object to hide its data and methods from the rest of world._ It is one of the fundamental principles of OOPs.
 Say we create a class, named Calculations. This class may contain a few members in form of properties, events, fields or methods. Once the class is created, we may instantiate the class by creating an object out of it. The object acts as an instance of this class, members of the class are not exposed to the outer world directly, rather, they encapsulated by the class.
 
+![encapsulation](https://github.com/jyotiprasadpal/useful-resources/blob/master/images/encapsulation.png)

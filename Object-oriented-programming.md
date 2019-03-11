@@ -117,13 +117,14 @@ In other words: abstraction = the object externally; encapsulation (achieved thr
 _Example 1: _
 In the .NET Framework, the System.Text.StringBuilder class provides an abstraction over a string buffer. This buffer abstraction lets you work with the buffer without regard for its implementation. Thus, you're able to append strings to the buffer without regard for how the StringBuilder internally keeps track of things such the pointer to the buffer and managing memory when the buffer gets full (which it does with encapsulation via information hiding).
 _Example 2: _
-Encapsulation is defined as the process of wrapping up the data members and member functions together into a single unit. It is dependent on the object data type.
-Abstraction is the process of eliminating unnecessary details thereby highlighting the important features. It is independent of the object data type.
+_Encapsulation is defined as the process of wrapping up the data members and member functions together into a single unit. It is dependent on the object data type._
+_Abstraction is the process of eliminating unnecessary details thereby highlighting the important features. It is independent of the object data type._
 
 A real world example, consider you have setup a big building(say a company), the details regarding materials used to built (glass, bricks), type of work, manager of the company, number of floors, design of the building, cost of the building etc. can be classified as ABSTRACTION. Whereas, type of glass or bricks (grey one or red one) used, who all work for which all departments and how they work, cost of each and every element in the building, etc, comes under Data ENCAPSULATION.
  Abstraction-outer layout, used in terms of design
 Encapsulation-inner layout, used in terms of implementation.
-What is the advantage of encapsulation in object oriented programming?
+
+#### What is the advantage of encapsulation in object oriented programming?
 Encapsulation is important because it maintains object integrity. By providing only the most necessary means of data access in the interface, we can prevent unwanted changes to the object’s state through hidden, or encapsulated, methods and properties. With well defined interfaces that rarely change, user interactions and unit testing become oblivious to changes in implementation. 
 One advantage is that with encapsulation, when using objects, the object need not reveal all its attributes and behaviors. In good Object-Oriented Design (at least what is generally accepted as good), an object should only reveal the interfaces needed to interact with it. Details not pertinent to the use of the object should be hidden from other objects. It is really the fundamental concept of Object-Oriented. Whenever the interface/implementation paradigm is covered, we are really talking encapsulation. This encapsulation pertains equally to data and behavior.
 Another big advantage of encapsulation is that it makes using information for unintended purposes more difficult, and this reduces logic errors.
@@ -242,14 +243,16 @@ It is called the "diamond problem" because of the shape of the class inheritance
 
                                               A diamond class inheritance diagram.
 
-```z = x + y; //x, y & z are ComplexNumber``` 
+```z = x + y; //x, y & z are ComplexNumber```   
+
 But, if you don't have the operator overload for + operator what you should do to add them?? You have to repeat the implementation of the + operator several times, or put it in a method and call it several times.
-What is operator overloading? What are the advantages of operator overloading?
+
+#### What is operator overloading? What are the advantages of operator overloading?
 It is one of the features of Object oriented programming which gives an extra ability to an operator to act on a User-defined operand(Objects).
 Advantages/Uses of Operator Overloading:
-●	Extensability: An operator will act differently depending on the operands provided.
-●	Operator is not limited to work only with primitive Data Type.
-●	Makes code much more readable.
+* Extensability: An operator will act differently depending on the operands provided.
+* Operator is not limited to work only with primitive Data Type.
+* Makes code much more readable.
 
 #### What is Method Overriding? How to override a function in C#?
 Method overriding is a feature that allows you to invoke functions (that have the same signatures) that belong to different classes in the same hierarchy of inheritance using the base class reference. C# makes use of two keywords: virtual and overrides to accomplish Method overriding. Let's understand this through small examples.
@@ -279,9 +282,10 @@ b = new BC();
 b.Display();
 }
 }
-```
 
 Output : BC::Display  
+```  
+
 Use the override modifier to modify a method, a property, an indexer, or an event. An override method provides a new implementation of a member inherited from a base class. The method overridden by an override declaration is known as the overridden base method. The overridden base method must have the same signature as the override method.
 You cannot override a non-virtual or static method. The overridden base method must be virtual, abstract, or override.
 
@@ -296,10 +300,10 @@ You cannot override a non-virtual or static method. The overridden base method m
 #### What is a sealed class?  
 It is a class, which cannot be sub-classed. It is a good practice to mark your classes as sealed, if you do not intend them to be sub-classed. An error occurs if a sealed class is specified as the base class of another class. 
 Some points to remember:   
-●	A class, which restricts inheritance for security reason is declared, sealed class.
-●	Sealed class is the last class in the hierarchy.
-●	Sealed class can be a derived class but can't be a base class.
-●	A sealed class cannot also be an abstract class. Because abstract class has to provide functionality and here we are restricting it to inherit.
+* A class, which restricts inheritance for security reason is declared, sealed class.
+* Sealed class is the last class in the hierarchy.
+* Sealed class can be a derived class but can't be a base class.
+* A sealed class cannot also be an abstract class. Because abstract class has to provide functionality and here we are restricting it to inherit.
 
 #### How do you prevent a class from being inherited?  
 Mark it as sealed.
@@ -322,35 +326,42 @@ Message passing is a method by which an object sends data to another object or r
 #### What is a class?  
 Class is an entity which consists of member data and member functions which operate on the member data bound together.
 A class is a template definition of the methods and variables for a particular kind of object. In other words, class is the blue print from which individual objects are created.
-What is an object?
+
+#### What is an object?
 Objects are instances of classes. Class is a collection of similar kind of objects. When a class is created it doesn’t occupy any memory, but when instances of class is created i.e., when objects are created they occupy memory space.
 Basically, an object is anything that is identifiable as a single material item. You can see around and find many objects like Camera, Monitor, Laptop, etc. In OOP perspective, an object is nothing but an instance of a class that contains real values instead of variables.
-What is the difference between class, object and instance? Explain with real example. Is a telephone receiver set an object? If it is so, why?
+
+#### What is the difference between class, object and instance? Explain with real example. Is a telephone receiver set an object? If it is so, why?
 
 #### In OO Programming, we often hear of terms like “Class”, “Object” and “Instance”; but what actually is a Class / Object / Instance? 
 In short, an object is a software bundle of related state and behavior. A class is a blueprint or prototype from which objects are created. An instance is a single and unique unit of a class.
 Example, we have a blueprint (class) represents student (object) with fields like name, age, course (class member). And we have 2 students here, Foo and Bob. So, Foo and Bob is 2 different instances of the class (Student class) that represent object (Student people).
 Let me go into details…  
+
 _Object_  
 Real world objects shares 2 main characteristics, state and behavior. Human have state (name, age) and behavior (running, sleeping). Car have state (current speed, current gear) and state (applying brake, changing gear). Software objects are conceptually similar to real-world objects: they too consist of state and related behavior. An object stores its state in fields and exposes its behavior through methods.
 Telephone receiver set is an object because it has behaviors like MakeCall(), ReceiveCall(), etc and attributes like color, size, etc.  
+
 _Class_ 
 Class is a “template” / “blueprint” that is used to create objects. Basically, a class will consist of field, static field, method, static method and constructor. Field is used to hold the state of the class (eg: name of Student object). Method is used to represent the behavior of the class (eg: how a Student object going to stand-up). Constructor is used to create a new Instance of the Class.  
-_Instance_ 
+
+_Instance_   
 An instance is a unique copy of a Class that representing an Object. When a new instance of a class is created, the CLR will allocate a room of memory for that class instance.
 
 #### How class and object are related to each other?  
 An object is the instantiation of the class. Class is a collection of similar kind of objects. The class must have been created before one can create an object. Each object consists of: 
-○	identity (e.g. name) 
-○	state (variables, current conditions, information/data) 
-○	methods (operations, actions/processes that change state) 
+* identity (e.g. name) 
+* state (variables, current conditions, information/data) 
+* methods (operations, actions/processes that change state) 
 
 #### What is an Abstract Class?  
 A class that cannot be instantiated. An abstract class is a class that must be inherited and have the methods overridden. An abstract class is essentially a blueprint for a class without any implementation. 
-When do you absolutely have to declare a class as abstract? 
+
+#### When do you absolutely have to declare a class as abstract? 
 1. When the class itself is inherited from an abstract class, but not all base abstract methods have been overridden.
 2. When at least one of the methods in the class is abstract.
-What is an interface class?
+
+#### What is an interface class?
 Interfaces, like classes, define a set of properties, methods, and events. But unlike classes, interfaces do not provide implementation. They are implemented by classes, and defined as separate entities from classes. 
 
 #### Can you inherit multiple interfaces?
@@ -417,23 +428,24 @@ implementations of these various collection classes are radically different from
 In other words, there isn't a lot of sharable code between a `List<T>, a Dictionary<TKey,`
 `TValue>, and a Queue<T>`.
 
-●	Design flexibility and Ease of use
-If you want to provide common, implemented functionality among all implementations of your component, use an abstract class. Abstract classes allow you to partially implement your class, whereas interfaces contain no implementation for any members. In case of Abstract class we can define COMMON functionalities in super class and those can be used in the derived class where as in Interface we can’t do that. ( this i would say as advantage of abstract class). This helps to reuse code. It's generally easier for you as a developer to define a new type derived from a base type than to implement all of the methods of an interface. The base type can provide a lot of functionality, so the derived type probably needs only relatively small modifications to its behavior. If you supply an interface, the new type must implement all of the members.
+* Design flexibility and Ease of use  
+If you want to provide common, implemented functionality among all implementations of your component, use an abstract class. Abstract classes allow you to partially implement your class, whereas interfaces contain no implementation for any members. In case of Abstract class we can define COMMON functionalities in super class and those can be used in the derived class where as in Interface we can’t do that. ( this i would say as advantage of abstract class). This helps to reuse code. It's generally easier for you as a developer to define a new type derived from a base type than to implement all of the methods of an interface. The base type can provide a lot of functionality, so the derived type probably needs only relatively small modifications to its behavior. If you supply an interface, the new type must implement all of the members. 
 When creating a standalone project which can be changed at will, use an interface in preference to an abstract class; because, it offers more design flexibility. Interfaces offer more design flexibility; precisely because, they can be implemented by any class regardless of its type hierarchy. In case of Interface the derived class can implement any number of interface but restricted to extend only one abstract class (this i would say as advantage of Interface)  
+
 _Example_  
 The `System.IO.Stream` class is the abstract base class. It provides a bunch of methods, such
 as Read and Write. Other classes—`System.IO.FileStream, System.IO.MemoryStream,`
 `and System.Net.Sockets.NetworkStream`—are derived from `Stream`. The subclasses make use of the common methods available in superclass.  
 
-• Versioning/Adding functionality If you add a method to the base type, the derived type inherits the new method's default implementation for free. If additional functionality is needed in derived classes, it can be added to the base class without breaking code. This simplifies versioning. An abstract class can be extended by adding new non-abstract methods with default implementations. Also, a convenience method is easily added to an abstract class. 
+* Versioning/Adding functionality If you add a method to the base type, the derived type inherits the new method's default implementation for free. If additional functionality is needed in derived classes, it can be added to the base class without breaking code. This simplifies versioning. An abstract class can be extended by adding new non-abstract methods with default implementations. Also, a convenience method is easily added to an abstract class. 
 
 In fact, the user's source code doesn't even have to be recompiled. Adding a new member to an interface forces the inheritor of the interface to change its source code and recompile. This means that an interface cannot be modified without breaking its contract with the classes which implement it. Once an interface has been shipped, its member set is permanently fixed. An API based on interfaces can only be extended by adding new interfaces. 
 If interfaces are poorly designed and have to change or not easy to implement we will not receive the benefits of using them and all they achieve is to make our code more complex.  We need to think out the interfaces very carefully at design time before getting too far into the implementation because once they are implemented and made available to other resources they should not change.
 
-If you anticipate creating multiple versions of your component, create an abstract class. Abstract classes provide a simple and easy way to version your components. By updating the base class, all inheriting classes are automatically updated with the change. Interfaces, on the other hand, cannot be changed once created. If a new version of an interface is required, you must create a whole new interface.
+If you anticipate creating multiple versions of your component, create an abstract class. Abstract classes provide a simple and easy way to version your components. By updating the base class, all inheriting classes are automatically updated with the change. Interfaces, on the other hand, cannot be changed once created. If a new version of an interface is required, you must create a whole new interface.  
 
-_Example_  
-If we consider interface `IDisposable `from FCL, it has Dispose() method. The client of this interface implements this interface in .NET 2.0. Now, in case, it is thought to provide extra capabilities to this interface in future versions of .NET. If a new member is introduced, the existing client code implementing this interface would fail. The client code has to implement all members of this changed interface. This also requires code to be recompiled. The solution to this problem would be to create a new interface say _IDisposable_v2_.  
+_Example_   
+If we consider interface `IDisposable `from FCL, it has Dispose() method. The client of this interface implements this interface in .NET 2.0. Now, in case, it is thought to provide extra capabilities to this interface in future versions of .NET. If a new member is introduced, the existing client code implementing this interface would fail. The client code has to implement all members of this changed interface. This also requires code to be recompiled. The solution to this problem would be to create a new interface say _IDisposable_v2_.    
 ``` 
 IDisposable_v2: IDisposable
 {
@@ -442,12 +454,7 @@ IDisposable_v2: IDisposable
 ``` 
 This would ensure that existing client code does not break. But this kind of solution is difficult to maintain with multiple versions of interface. This is a drawback with interface design. Extra care should be taken while designing interface to ensure interface is not changed in future. If there is a small chance that interface would be required to be changed, go with abstract class.   
 
-• Consistent implementation No matter how well an interface contract is documented,
-it's very unlikely that everyone will implement the contract 100 percent correctly. In
-fact, COM suffers from this very problem, which is why some COM objects work correctly
-only with Microsoft Office Word or with Microsoft Internet Explorer. By providing
-a base type with a good default implementation, you start off using a type that works
-and is well tested; you can then modify parts that need modification.
+* Consistent implementation No matter how well an interface contract is documented, it's very unlikely that everyone will implement the contract 100 percent correctly. In fact, COM suffers from this very problem, which is why some COM objects work correctly only with Microsoft Office Word or with Microsoft Internet Explorer. By providing a base type with a good default implementation, you start off using a type that works and is well tested; you can then modify parts that need modification.
 
 #### Can we create a Java/C# class inside an interface? 
 Yes, classes can be declared inside interfaces. This technique is sometimes used where the class is a constant type, return value or method argument in the interface. When a class is closely associated with the use of an interface it is convenient to declare it in the same compilation unit. This proximity also helps ensure that implementation changes to either are mutually compatible. 
@@ -496,13 +503,15 @@ public void Serialize(ITextSerializable item){
    ...
 }
 ```  
+
 #### DO provide at least one type that is an implementation of an interface. 
 This helps to validate the design of the interface. For example, `System.Collections.ArrayList` is an implementation of the `System.Collections.IList` interface. 
 DO provide at least one API consuming each interface you define (a method taking the interface as a parameter or a property typed as the interface). 
-This helps to validate the interface design. For example, List<T>.Sort consumes IComparer<T> interface. 
+This helps to validate the interface design. For example, `List<T>.Sort` consumes `IComparer<T>` interface. 
 DO NOT add members to an interface that has previously shipped. 
 Doing so would break implementations of the interface. You should create a new interface to avoid versioning problems. 
 Except for the situations described in these guidelines, you should, in general, choose classes rather than interfaces in designing managed code reusable libraries. 
+
 #### How we can use a class defined inside an interface? or Why we define a class inside an interface? 
 A class is defined inside an interface to bind the interface to a TYPE. 
 A small but nonsense example:  
@@ -554,7 +563,8 @@ IFoo foo = IFoo.NULL_FOO;
 bar.addFooListener (foo); 
 ... 
 ```  
-Which of the following are true about the class defined inside an interface  
+
+#### Which of the following are true about the class defined inside an interface  
 1. it is not possible in the java Laungage.  
 2. The class is always public.  
 3. The class is always static.  
@@ -576,7 +586,7 @@ This declares the interface Port with an inner class Info. Objects of the inner 
 
 `Port.Info info = new Port.Info();`
 
-A class that implements the inteface would have no direct connection with the inner class to the interface- it would just need to impleemnts the methods declared by the interface, but it is highly likely it would make use of objects of the inner class.
+A class that implements the interface would have no direct connection with the inner class to the interface- it would just need to implements the methods declared by the interface, but it is highly likely it would make use of objects of the inner class.
 
 On behalf of above description: Answer 2,3,4 are correct. 5 is incorrect because interface methods can't be static.
 
@@ -596,11 +606,9 @@ Member functions of a class represent the behavior of a class.
 Can we call a base class method without creating instance?
  Yep. But .. 
 
-* Its possible If its a static method.  
-
-* Its possible by inheriting from that class also.  
-
-* Its possible from derived classes using base keyword.  
+* Its possible If its a static method.   
+* Its possible by inheriting from that class also.   
+* Its possible from derived classes using base keyword.   
 
 #### Default Access modifiers in C#?
 An enum has default modifier as public 
@@ -658,6 +666,7 @@ virtual void f2(); // virtual, not pure
 virtual void f3() = 0; // pure virtual 
 }; 
 ```
+
 #### What is an Interface?
  An interface is a contract & defines the requisite behavior of generalization of types. 
 

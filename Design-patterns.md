@@ -1,0 +1,2 @@
+#### You use notepad. You can copy text from context menu, main menu, keyboard shortcuts. Can you think which design appetrn will you use?
+#### Can you design a notepad application? Identify important classes. 

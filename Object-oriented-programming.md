@@ -832,6 +832,7 @@ namespace ConsoleApplication1
   class DerivedClass : BaseClass
   {
     public DerivedClass()
+```
 How the call to the derived class virtual function is being made? Let me present a C++ equivalent of the above code:  
 ```
 class BaseClass
@@ -1124,7 +1125,7 @@ b.Display();
 }
 
 Output : BC::Display  
-```  
+```
 
 Use the override modifier to modify a method, a property, an indexer, or an event. An override method provides a new implementation of a member inherited from a base class. The method overridden by an override declaration is known as the overridden base method. The overridden base method must have the same signature as the override method.
 You cannot override a non-virtual or static method. The overridden base method must be virtual, abstract, or override.

@@ -4,4 +4,6 @@
 #### Find the most frequently occurring word in a paragraph.
 #### Reverse a string
 #### Is recursion good or bad?
+https://stackoverflow.com/questions/41469031/is-recursion-a-bad-practice-in-general
+
 #### Design a hashtable, linkedlist and make them iterable so that one can use foreach in C# and for-of loop construct.

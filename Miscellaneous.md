@@ -1,0 +1,3 @@
+   - [Notepad++](https://notepad-plus-plus.org/)
+   - [Greenshot](https://getgreenshot.org/)
+   - [Everything](https://www.voidtools.com/)

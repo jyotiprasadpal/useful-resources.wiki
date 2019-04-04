@@ -19,7 +19,10 @@
      - [Learn immutability with JavaScript - Cristi Salcescu](https://medium.com/@cristisalcescu/learn-immutability-with-javascript-6a67e4a48d7f)
      - [Understanding Immutable State with Immutable.js and Typescript - Mateusz Sokola](https://medium.com/@mateuszsokola/understanding-immutable-state-with-immutable-js-and-typescript-91a9ba648fe5)
      - [Understanding Immutability - By Waqqas Sheikh](https://medium.com/tribalscale/understanding-immutability-fdd627b66e58)
-     
+  
+  - ### RxJS
+    - [Learn to combine RxJs sequences with super intuitive interactive diagrams](https://blog.angularindepth.com/learn-to-combine-rxjs-sequences-with-super-intuitive-interactive-diagrams-20fce8e6511)
+
   - ### Books
     - [Functional-Light-JS - Kyle Simpson](https://github.com/getify/Functional-Light-JS)
     - [Functional Programming in Javascript - Luis Atencio](https://www.amazon.in/Functional-Programming-Javascript-Luis-Atencio/dp/1617292826/ref=olp_product_details?_encoding=UTF8&me=&qid=1549696992&sr=1-2-catcorr)

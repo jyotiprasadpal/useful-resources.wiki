@@ -1,4 +1,4 @@
-- [ANGULAR ARTICLES - thoughtram](https://blog.thoughtram.io/categories/angular-2/)
+   - [ANGULAR ARTICLES - thoughtram](https://blog.thoughtram.io/categories/angular-2/)
    - [Angular in depth](https://blog.angularindepth.com/)
    - [Angular in depth - Max Koretskyi, aka Wizard](https://blog.angularindepth.com/@maxim.koretskyi)
    - [Top 10 Angular articles in 2017 from Angular-In-Depth you really want to read](https://blog.angularindepth.com/top-10-angular-articles-in-2017-from-angularindepth-you-really-want-to-read-153ae6e497d4)

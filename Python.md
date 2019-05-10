@@ -1,5 +1,7 @@
 Resources:
 
+Complete Python Bootcamp: Go from zero to hero in Python 3
 https://www.udemy.com/complete-python-bootcamp/
 
+Programming, Data Structures and Algorithms in Python
 https://nptel.ac.in/courses/106106145/

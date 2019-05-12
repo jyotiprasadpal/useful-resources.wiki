@@ -1,4 +1,5 @@
 ### Tutorials
+[how-to-become-a-python-developer](https://www.edureka.co/blog/how-to-become-a-python-developer/)
 [Machine Learning](https://www.edureka.co/blog/machine-learning-tutorial/)
 
 ### Resources

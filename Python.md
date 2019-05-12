@@ -1,5 +1,7 @@
-### Resources
+### Tutorials
+[Machine Learning](https://www.edureka.co/blog/machine-learning-tutorial/)
 
+### Resources
 [udemy - complete-python-bootcamp](https://www.udemy.com/complete-python-bootcamp/)
 
 [github - Complete-Python-3-Bootcamp](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp)

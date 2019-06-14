@@ -1,3 +1,8 @@
+  - ### Video courses
+     Advanced Javascript by Andrei
+     - [Course](https://www.udemy.com/advanced-javascript-concepts/)
+     - [Gihub page](https://github.com/zero-to-mastery)
+     - [Dicord community](https://discord.gg/nVmbHYY)
   - ### Blogs/Articles/Tutorials
      - [JavaScript - MDN Web docs](https://developer.mozilla.org/bm/docs/Web/JavaScript)
      - [2ality – JavaScript and more](http://2ality.blogspot.com/)

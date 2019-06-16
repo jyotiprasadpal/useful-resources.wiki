@@ -1,3 +1,8 @@
+### Video trainings
+[Machine Learning A-Z™: Hands-On Python & R In Data Science](https://www.udemy.com/machinelearning/)
+[Datasets: machine-learning](https://www.superdatascience.com/pages/machine-learning)
+[github: Machine-Learning-A-Z-Udemy](https://github.com/tanvirrazin/Machine-Learning-A-Z-Udemy)
+
 ### Tutorials
 [how-to-become-a-python-developer](https://www.edureka.co/blog/how-to-become-a-python-developer/)
 

@@ -20,7 +20,7 @@ Machine learning
 
 [Machine Learning](https://www.edureka.co/blog/machine-learning-tutorial/)
 
-### Resources
+### Practice links
 
 [repl.it](https://repl.it/@jyotiprasadpal)
 

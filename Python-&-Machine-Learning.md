@@ -1,7 +1,7 @@
 ### Video trainings
 [Machine Learning A-Z™: Hands-On Python & R In Data Science](https://www.udemy.com/machinelearning/)
 
-[Datasets: machine-learning](https://www.superdatascience.com/pages/machine-learning)
+[Machine Learning A-Z: Download Practice Datasets](https://www.superdatascience.com/pages/machine-learning)
 
 [github: Machine-Learning-A-Z-Udemy](https://github.com/tanvirrazin/Machine-Learning-A-Z-Udemy)
 

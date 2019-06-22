@@ -20,6 +20,14 @@ Machine learning
 
 [Machine Learning](https://www.edureka.co/blog/machine-learning-tutorial/)
 
+[machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)
+
+[UCI Machine Learning datasets](https://archive.ics.uci.edu/ml/datasets.php)
+
+[uci-machine-learning](https://github.com/topics/uci-machine-learning)
+
+[Machine learning sample projects](https://github.com/saife245/MACHINE-LEARNING-PROJECTS)
+
 ### Practice links
 
 [repl.it](https://repl.it/@jyotiprasadpal)

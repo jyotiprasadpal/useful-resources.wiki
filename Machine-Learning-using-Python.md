@@ -15,18 +15,19 @@ Machine learning
 
 [github: Machine-Learning-A-Z-Udemy](https://github.com/tanvirrazin/Machine-Learning-A-Z-Udemy)
 
-### Tutorials
-[how-to-become-a-python-developer](https://www.edureka.co/blog/how-to-become-a-python-developer/)
+### Articles/Blogs/Tutorials
 
-[Machine Learning](https://www.edureka.co/blog/machine-learning-tutorial/)
-
-[machine-learning-for-software-engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)
+[Top-down learning path: Machine Learning for Software Engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)
 
 [UCI Machine Learning datasets](https://archive.ics.uci.edu/ml/datasets.php)
 
 [uci-machine-learning](https://github.com/topics/uci-machine-learning)
 
 [Machine learning sample projects](https://github.com/saife245/MACHINE-LEARNING-PROJECTS)
+
+[how-to-become-a-python-developer](https://www.edureka.co/blog/how-to-become-a-python-developer/)
+
+[Machine Learning](https://www.edureka.co/blog/machine-learning-tutorial/)
 
 ### Practice links
 

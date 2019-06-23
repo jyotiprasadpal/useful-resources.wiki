@@ -15,6 +15,8 @@ Machine learning
 
 [github: Machine-Learning-A-Z-Udemy](https://github.com/tanvirrazin/Machine-Learning-A-Z-Udemy)
 
+[Easier data analysis in Python with pandas (video series)](https://www.dataschool.io/easier-data-analysis-with-pandas/)
+
 [Introduction to machine learning with scikit-learn](https://github.com/justmarkham/scikit-learn-videos)
 
 ### Articles/Blogs/Tutorials

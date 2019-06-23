@@ -19,6 +19,8 @@ Machine learning
 
 [Introduction to machine learning with scikit-learn](https://github.com/justmarkham/scikit-learn-videos)
 
+[Machine Learning with Text in Python](https://www.dataschool.io/learn/)
+
 ### Articles/Blogs/Tutorials
 
 [Top-down learning path: Machine Learning for Software Engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)

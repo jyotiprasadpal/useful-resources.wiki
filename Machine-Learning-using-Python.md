@@ -17,16 +17,16 @@ Python
 
 [nptel- Programming, Data Structures and Algorithms in Python](https://nptel.ac.in/courses/106106145/)
 
-Pandas
-
-[Easier data analysis in Python with pandas (video series)](https://www.dataschool.io/easier-data-analysis-with-pandas/)
-
-Numpy
+NumPy
 [Jake VanderPlas: Fast Numerical Computing with NumPy](https://www.youtube.com/watch?v=EEUXKG97YRw, )
 
 [Jake VanderPlas: Fast Numerical Computing with NumPy](https://speakerdeck.com/jakevdp/losing-your-loops-fast-numerical-computing-with-numpy-pycon-2015)
 
-[Scott Shell:](https://sites.engineering.ucsb.edu/~shell/che210d/numpy.pdf)
+[Scott Shell](https://sites.engineering.ucsb.edu/~shell/che210d/numpy.pdf)
+
+Pandas
+
+[Easier data analysis in Python with pandas (video series)](https://www.dataschool.io/easier-data-analysis-with-pandas/)
 
 Machine learning
 

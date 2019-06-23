@@ -15,6 +15,8 @@ Machine learning
 
 [github: Machine-Learning-A-Z-Udemy](https://github.com/tanvirrazin/Machine-Learning-A-Z-Udemy)
 
+[Introduction to machine learning with scikit-learn](https://github.com/justmarkham/scikit-learn-videos)
+
 ### Articles/Blogs/Tutorials
 
 [Top-down learning path: Machine Learning for Software Engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)

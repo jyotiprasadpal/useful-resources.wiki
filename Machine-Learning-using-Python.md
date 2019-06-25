@@ -24,6 +24,7 @@ Python
 [nptel- Programming, Data Structures and Algorithms in Python](https://nptel.ac.in/courses/106106145/)
 
 NumPy
+
 [Jake VanderPlas: Fast Numerical Computing with NumPy](https://www.youtube.com/watch?v=EEUXKG97YRw, )
 
 [Jake VanderPlas: Fast Numerical Computing with NumPy](https://speakerdeck.com/jakevdp/losing-your-loops-fast-numerical-computing-with-numpy-pycon-2015)
@@ -45,6 +46,8 @@ Machine learning
 [Machine Learning A-Z: Download Practice Datasets](https://www.superdatascience.com/pages/machine-learning)
 
 [github: Machine-Learning-A-Z-Udemy](https://github.com/tanvirrazin/Machine-Learning-A-Z-Udemy)
+
+[github: Machine Learning in Python with scikit-learn](https://github.com/justmarkham/scikit-learn-videos)
 
 [Machine Learning in Python with scikit-learn](https://www.youtube.com/playlist?list=PL5-da3qGB5ICeMbQuqbbCOQWcS6OYBr5A)
 

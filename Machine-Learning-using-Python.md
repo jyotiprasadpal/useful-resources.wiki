@@ -1,12 +1,18 @@
-### Articles/Blogs/Tutorials
+### Articles/Blogs/Tutorials/github
 
 [Top-down learning path: Machine Learning for Software Engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)
 
+[machinelearningmastery - start-here](https://machinelearningmastery.com/start-here/)
+
+[How to Learn Machine Learning, The Self-Starter Way in 90 Days? June, 2019](https://favouriteblog.com/learn-machine-learning/)
+
+[How to Learn Machine Learning - The Self-Starter Way](https://elitedatascience.com/learn-machine-learning)
+
 [UCI Machine Learning datasets](https://archive.ics.uci.edu/ml/datasets.php)
 
-[uci-machine-learning](https://github.com/topics/uci-machine-learning)
+[github: uci-machine-learning](https://github.com/topics/uci-machine-learning)
 
-[Machine learning sample projects](https://github.com/saife245/MACHINE-LEARNING-PROJECTS)
+[github: Machine learning sample projects](https://github.com/saife245/MACHINE-LEARNING-PROJECTS)
 
 ### Video series
 Python
@@ -30,11 +36,17 @@ Pandas
 
 Machine learning
 
+[Machine Learning|Lecture Collection - Andrew Ng](https://www.youtube.com/view_play_list?p=A89DCFA6ADACE599)
+
+[Machine Learning - Andrew Ng](https://www.coursera.org/learn/machine-learning?authMode=login)
+
 [Machine Learning A-Z™: Hands-On Python & R In Data Science](https://www.udemy.com/machinelearning/)
 
 [Machine Learning A-Z: Download Practice Datasets](https://www.superdatascience.com/pages/machine-learning)
 
 [github: Machine-Learning-A-Z-Udemy](https://github.com/tanvirrazin/Machine-Learning-A-Z-Udemy)
+
+[Machine Learning in Python with scikit-learn](https://www.youtube.com/playlist?list=PL5-da3qGB5ICeMbQuqbbCOQWcS6OYBr5A)
 
 [Machine Learning with Text in Python](https://www.dataschool.io/learn/)
 

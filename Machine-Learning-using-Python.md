@@ -33,6 +33,8 @@ NumPy
 
 Pandas
 
+[Top 8 resources for learning data analysis with pandas](https://www.dataschool.io/best-python-pandas-resources/)
+
 [Easier data analysis in Python with pandas (video series)](https://www.dataschool.io/easier-data-analysis-with-pandas/)
 
 Machine learning
@@ -40,6 +42,8 @@ Machine learning
 [Machine Learning|Lecture Collection - Andrew Ng](https://www.youtube.com/view_play_list?p=A89DCFA6ADACE599)
 
 [Machine Learning - Andrew Ng](https://www.coursera.org/learn/machine-learning?authMode=login)
+
+[In-depth introduction to machine learning in 15 hours of expert videos](https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/)
 
 [Machine Learning A-Z™: Hands-On Python & R In Data Science](https://www.udemy.com/machinelearning/)
 

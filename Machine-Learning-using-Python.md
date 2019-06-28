@@ -14,6 +14,19 @@
 
 [github: Machine learning sample projects](https://github.com/saife245/MACHINE-LEARNING-PROJECTS)
 
+Data analysis
+[Example - data analysis of iris data set](https://www.kaggle.com/danalexandru/simple-analysis-of-iris-dataset)
+
+[Data Visualization for Beginners-Part 3](https://www.hackerearth.com/blog/developers/data-visualization-for-beginners-part-3/)
+
+Metrics:
+
+[How To Compare Machine Learning Algorithms in Python with scikit-learn](https://machinelearningmastery.com/metrics-evaluate-machine-learning-algorithms-python/)
+
+[Simple guide to confusion matrix terminology](https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/)
+
+[Assessing and Comparing Classifier Performance with ROC Curves](https://machinelearningmastery.com/assessing-comparing-classifier-performance-roc-curves-2/)
+
 ### Video series
 Python
 

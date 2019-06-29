@@ -34,13 +34,13 @@ Metrics:
 
 Mathematics
 
-[Video, pdf, slides - Mathematics for Machine Learning Specialization](https://www.coursera.org/specializations/mathematics-machine-learning)
+[Video, pdf, slides - An Introduction to Statistical Learning](https://www-bcf.usc.edu/~gareth/ISL/)
 
 [MIT - Linear Algebra](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/video-lectures/)
 
-[pdf - Mathematics for Machine Learning](https://mml-book.github.io/)
+[Mathematics for Machine Learning Specialization](https://www.coursera.org/specializations/mathematics-machine-learning)
 
-[pdf - An Introduction to Statistical Learning](https://www-bcf.usc.edu/~gareth/ISL/)
+[pdf - Mathematics for Machine Learning](https://mml-book.github.io/)
 
 Python
 

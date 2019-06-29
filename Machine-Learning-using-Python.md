@@ -17,6 +17,7 @@
 [Commonly used Machine Learning Algorithms (with Python and R Codes)](https://www.analyticsvidhya.com/blog/2017/09/common-machine-learning-algorithms/)
 
 Data analysis
+
 [Example - data analysis of iris data set](https://www.kaggle.com/danalexandru/simple-analysis-of-iris-dataset)
 
 [Data Visualization for Beginners-Part 3](https://www.hackerearth.com/blog/developers/data-visualization-for-beginners-part-3/)
@@ -33,7 +34,7 @@ Metrics:
 
 Mathematics
 
-[Mathematics for Machine Learning Specialization](https://www.coursera.org/specializations/mathematics-machine-learning)
+[Video, pdf, slides - Mathematics for Machine Learning Specialization](https://www.coursera.org/specializations/mathematics-machine-learning)
 
 [MIT - Linear Algebra](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/video-lectures/)
 

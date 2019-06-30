@@ -8,6 +8,8 @@
 
 [How to Learn Machine Learning - The Self-Starter Way](https://elitedatascience.com/learn-machine-learning)
 
+[Machine Learning Tutorials - Chun's](https://chunml.github.io/tutorials/)
+
 [UCI Machine Learning datasets](https://archive.ics.uci.edu/ml/datasets.php)
 
 [github: uci-machine-learning](https://github.com/topics/uci-machine-learning)

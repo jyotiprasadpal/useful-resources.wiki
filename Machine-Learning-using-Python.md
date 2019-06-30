@@ -38,6 +38,8 @@ Mathematics
 
 [MIT - Linear Algebra](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/video-lectures/)
 
+[Online free courses - Khan Academy](https://www.khanacademy.org/)
+
 [Mathematics for Machine Learning Specialization](https://www.coursera.org/specializations/mathematics-machine-learning)
 
 [pdf - Mathematics for Machine Learning](https://mml-book.github.io/)

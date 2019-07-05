@@ -36,7 +36,9 @@ Metrics:
 
 Mathematics
 
-[Video, pdf, slides - An Introduction to Statistical Learning](https://www-bcf.usc.edu/~gareth/ISL/)
+[Introduction to Probability, Statistics, and Random Processes by Hossein Pishro-Nik](https://www.probabilitycourse.com/)
+
+[MIT - Probability](https://www.youtube.com/playlist?list=PLUl4u3cNGP60A3XMwZ5sep719_nh95qOe)
 
 [MIT - Linear Algebra](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/video-lectures/)
 
@@ -73,6 +75,8 @@ Machine learning
 [Machine Learning|Lecture Collection - Andrew Ng](https://www.youtube.com/view_play_list?p=A89DCFA6ADACE599)
 
 [Machine Learning - Andrew Ng](https://www.coursera.org/learn/machine-learning?authMode=login)
+
+[Video, pdf, slides - An Introduction to Statistical Learning](https://www-bcf.usc.edu/~gareth/ISL/)
 
 [In-depth introduction to machine learning in 15 hours of expert videos](https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/)
 

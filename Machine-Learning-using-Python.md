@@ -36,7 +36,7 @@ Metrics:
 
 Mathematics
 
-[Introduction to Probability, Statistics, and Random Processes by Hossein Pishro-Nik](https://www.probabilitycourse.com/)
+[Video, Book: Introduction to Probability, Statistics, and Random Processes by Hossein Pishro-Nik](https://www.probabilitycourse.com/)
 
 [MIT - Probability](https://www.youtube.com/playlist?list=PLUl4u3cNGP60A3XMwZ5sep719_nh95qOe)
 

@@ -56,6 +56,8 @@ Python
 
 [nptel- Programming, Data Structures and Algorithms in Python](https://nptel.ac.in/courses/106106145/)
 
+[pdf - Python For Data Science Cheat Sheet](http://www.utc.fr/~jlaforet/Suppl/python-cheatsheets.pdf)
+
 NumPy
 
 [Jake VanderPlas: Fast Numerical Computing with NumPy](https://www.youtube.com/watch?v=EEUXKG97YRw, )
@@ -64,11 +66,17 @@ NumPy
 
 [Scott Shell](https://sites.engineering.ucsb.edu/~shell/che210d/numpy.pdf)
 
+[github: 100 numpy exercises](https://github.com/rougier/numpy-100)
+
+[NumPy Exercises, Practice, Solution](https://www.w3resource.com/python-exercises/numpy/index.php)
+
 Pandas
 
 [Top 8 resources for learning data analysis with pandas](https://www.dataschool.io/best-python-pandas-resources/)
 
 [Easier data analysis in Python with pandas (video series)](https://www.dataschool.io/easier-data-analysis-with-pandas/)
+
+[pdf - Data Wrangling with pandas Cheat Sheet](https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf)
 
 Machine learning
 

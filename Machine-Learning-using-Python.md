@@ -78,6 +78,8 @@ Pandas
 
 [pdf - Data Wrangling with pandas Cheat Sheet](https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf)
 
+[github - Pandas Exercises](https://github.com/guipsamora/pandas_exercises)
+
 Machine learning
 
 [Machine Learning|Lecture Collection - Andrew Ng](https://www.youtube.com/view_play_list?p=A89DCFA6ADACE599)

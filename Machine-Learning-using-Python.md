@@ -64,6 +64,8 @@ NumPy
 
 [Jake VanderPlas: Fast Numerical Computing with NumPy](https://speakerdeck.com/jakevdp/losing-your-loops-fast-numerical-computing-with-numpy-pycon-2015)
 
+[Intro to Numerical Computing with NumPy (Beginner) | SciPy 2018 Tutorial | Alex Chabot-Leclerc](https://www.youtube.com/watch?v=V0D2mhVt7NE)
+
 [Scott Shell](https://sites.engineering.ucsb.edu/~shell/che210d/numpy.pdf)
 
 [github: 100 numpy exercises](https://github.com/rougier/numpy-100)

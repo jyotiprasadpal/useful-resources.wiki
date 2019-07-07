@@ -66,6 +66,10 @@ NumPy
 
 [Intro to Numerical Computing with NumPy (Beginner) | SciPy 2018 Tutorial | Alex Chabot-Leclerc](https://www.youtube.com/watch?v=V0D2mhVt7NE)
 
+[GitHub - Intro to Numerical Computing with NumPy (Beginner) | SciPy 2018 Tutorial | Alex Chabot-Leclerc](https://github.com/enthought/Numpy-Tutorial-SciPyConf-2018)
+
+[presentation - Intro to Numerical Computing with NumPy (Beginner) | SciPy 2018 Tutorial | Alex Chabot-Leclerc](https://scipy2018.scipy.org/ehome/299527/648136/index9a04.html?%26)
+
 [Scott Shell](https://sites.engineering.ucsb.edu/~shell/che210d/numpy.pdf)
 
 [github: 100 numpy exercises](https://github.com/rougier/numpy-100)

@@ -1,0 +1,122 @@
+### Prerequisites
+
+* Mathematics
+
+  [Video, Book: Introduction to Probability, Statistics, and Random Processes by Hossein Pishro-Nik](https://www.probabilitycourse.com/)
+
+  [MIT - Probability](https://www.youtube.com/playlist?list=PLUl4u3cNGP60A3XMwZ5sep719_nh95qOe)
+
+  [MIT - Linear Algebra](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/video-lectures/)
+
+  [Online free courses - Khan Academy](https://www.khanacademy.org/)
+
+  [Mathematics for Machine Learning Specialization](https://www.coursera.org/specializations/mathematics-machine-learning)
+
+  [pdf - Mathematics for Machine Learning](https://mml-book.github.io/)
+
+* Python
+
+  [Complete-python-bootcamp](https://www.udemy.com/complete-python-bootcamp/)
+
+  [github - Complete-Python-3-Bootcamp](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp)
+
+  [nptel- Programming, Data Structures and Algorithms in Python](https://nptel.ac.in/courses/106106145/)
+
+  [pdf - Python For Data Science Cheat Sheet](http://www.utc.fr/~jlaforet/Suppl/python-cheatsheets.pdf)
+
+* NumPy
+
+  [Video-Jake VanderPlas: Fast Numerical Computing with NumPy](https://www.youtube.com/watch?v=EEUXKG97YRw, )
+
+  [presentation-Jake VanderPlas: Fast Numerical Computing with NumPy](https://speakerdeck.com/jakevdp/losing-your-loops-fast-numerical-computing-with-numpy-pycon-2015)
+
+  [Video-Intro to Numerical Computing with NumPy (Beginner) | SciPy 2018 Tutorial | Alex Chabot-Leclerc](https://www.youtube.com/watch?v=V0D2mhVt7NE)
+
+  [GitHub - Intro to Numerical Computing with NumPy (Beginner) | SciPy 2018 Tutorial | Alex Chabot-Leclerc](https://github.com/enthought/Numpy-Tutorial-SciPyConf-2018)
+
+  [Presentation - Intro to Numerical Computing with NumPy (Beginner) | SciPy 2018 Tutorial | Alex Chabot-Leclerc](https://scipy2018.scipy.org/ehome/299527/648136/index9a04.html?%26)
+
+  [Pdf: Scott Shell](https://sites.engineering.ucsb.edu/~shell/che210d/numpy.pdf)
+
+  [Github: 100 numpy exercises](https://github.com/rougier/numpy-100)
+
+  [NumPy Exercises, Practice, Solution](https://www.w3resource.com/python-exercises/numpy/index.php)
+
+* Pandas
+
+  [Top 8 resources for learning data analysis with pandas](https://www.dataschool.io/best-python-pandas-resources/)
+
+  [Video-Easier data analysis in Python with pandas (video series)](https://www.dataschool.io/easier-data-analysis-with-pandas/)
+
+  [Pdf - Data Wrangling with pandas Cheat Sheet](https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf)
+
+  [Github - Pandas Exercises](https://github.com/guipsamora/pandas_exercises)
+
+* Matplotlib
+
+  [video-Anatomy of Matplotlib (Beginner Level) | SciPy 2018 Tutorial | Benjamin Root & Hannah Aizenman](https://www.youtube.com/watch?v=6gdNUDs6QPc&t=2608s)
+
+  [github-Anatomy of Matplotlib -- tutorial developed for the SciPy conference](https://github.com/matplotlib/AnatomyOfMatplotlib)
+
+  [github-Matplotlib tutorial](https://github.com/rougier/matplotlib-tutorial)
+
+### Machine learning
+
+  [Machine Learning|Lecture Collection - Andrew Ng](https://www.youtube.com/view_play_list?p=A89DCFA6ADACE599)
+
+  [Machine Learning - Andrew Ng](https://www.coursera.org/learn/machine-learning?authMode=login)
+
+  [Video, pdf, slides - An Introduction to Statistical Learning](https://www-bcf.usc.edu/~gareth/ISL/)
+
+  [In-depth introduction to machine learning in 15 hours of expert videos](https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/)
+
+  [Machine Learning A-Z™: Hands-On Python & R In Data Science](https://www.udemy.com/machinelearning/)
+
+  [Machine Learning A-Z: Download Practice Datasets](https://www.superdatascience.com/pages/machine-learning)
+
+  [github: Machine-Learning-A-Z-Udemy](https://github.com/tanvirrazin/Machine-Learning-A-Z-Udemy)
+
+  [github: Machine Learning in Python with scikit-learn](https://github.com/justmarkham/scikit-learn-videos)
+
+  [Machine Learning in Python with scikit-learn](https://www.youtube.com/playlist?list=PL5-da3qGB5ICeMbQuqbbCOQWcS6OYBr5A)
+
+  [Machine Learning with Text in Python](https://www.dataschool.io/learn/)
+
+### Articles/Blogs/Tutorials/github
+
+  [Top-down learning path: Machine Learning for Software Engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)
+
+  [machinelearningmastery - start-here](https://machinelearningmastery.com/start-here/)
+
+  [How to Learn Machine Learning, The Self-Starter Way in 90 Days? June, 2019](https://favouriteblog.com/learn-machine-learning/)
+
+  [How to Learn Machine Learning - The Self-Starter Way](https://elitedatascience.com/learn-machine-learning)
+
+  [Machine Learning Tutorials - Chun's](https://chunml.github.io/tutorials/)
+
+  [UCI Machine Learning datasets](https://archive.ics.uci.edu/ml/datasets.php)
+
+  [github: uci-machine-learning](https://github.com/topics/uci-machine-learning)
+
+  [github: Machine learning sample projects](https://github.com/saife245/MACHINE-LEARNING-PROJECTS)
+
+  [Commonly used Machine Learning Algorithms (with Python and R Codes)](https://www.analyticsvidhya.com/blog/2017/09/common-machine-learning-algorithms/)
+
+### Data analysis
+
+  [Example - data analysis of iris data set](https://www.kaggle.com/danalexandru/simple-analysis-of-iris-dataset)
+
+  [Data Visualization for Beginners-Part 3](https://www.hackerearth.com/blog/developers/data-visualization-for-beginners-part-3/)
+
+### Metrics:
+
+[How To Compare Machine Learning Algorithms in Python with scikit-learn](https://machinelearningmastery.com/metrics-evaluate-machine-learning-algorithms-python/)
+
+[Simple guide to confusion matrix terminology](https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/)
+
+[Assessing and Comparing Classifier Performance with ROC Curves](https://machinelearningmastery.com/assessing-comparing-classifier-performance-roc-curves-2/)
+
+### Practice links
+
+[repl.it](https://repl.it/@jyotiprasadpal)
+

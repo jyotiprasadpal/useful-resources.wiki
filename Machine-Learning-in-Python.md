@@ -3,8 +3,8 @@
 **Mathematics**
  - [Video - Algebra, Statistics, Calculus - Professor Leonard](https://www.youtube.com/user/professorleonard57)
  - [Video, Book: Introduction to Probability, Statistics, and Random Processes by Hossein Pishro-Nik](https://www.probabilitycourse.com/)
- - [Video - MIT - Probability](https://www.youtube.com/playlist?list=PLUl4u3cNGP60A3XMwZ5sep719_nh95qOe)
- - [Video - MIT - Linear Algebra](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/video-lectures/)
+ - [Video - Probability (MIT)](https://www.youtube.com/playlist?list=PLUl4u3cNGP60A3XMwZ5sep719_nh95qOe)
+ - [Video - Linear Algebra (MIT) - Gilbert Strang](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/video-lectures/)
  - [Online free courses - Khan Academy](https://www.khanacademy.org/)
  - [Mathematics for Machine Learning Specialization](https://www.coursera.org/specializations/mathematics-machine-learning)
  - [pdf - Mathematics for Machine Learning](https://mml-book.github.io/)

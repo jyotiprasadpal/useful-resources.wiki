@@ -59,6 +59,7 @@
  - [github: uci-machine-learning](https://github.com/topics/uci-machine-learning)
  - [github: Machine learning sample projects](https://github.com/saife245/MACHINE-LEARNING-PROJECTS)
  - [Commonly used Machine Learning Algorithms (with Python and R Codes)](https://www.analyticsvidhya.com/blog/2017/09/common-machine-learning-algorithms/)
+ - [The best resources for Deep Learning from beginner to advance](https://www.kaggle.com/getting-started/37999)
 
 ### Data analysis
  - [Example - data analysis of iris data set](https://www.kaggle.com/danalexandru/simple-analysis-of-iris-dataset)

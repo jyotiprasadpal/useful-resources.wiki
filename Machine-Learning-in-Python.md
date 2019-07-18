@@ -64,6 +64,7 @@
   * [The Hundred-Page Machine Learning Book - Andriy Burkov](https://www.amazon.in/Hundred-Page-Machine-Learning-Book/dp/1999579542/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1563418939&sr=1-3)
   * [Neural Networks and Deep Learning - Michael Nielsen](http://neuralnetworksanddeeplearning.com/index.html)
   * [Deep Learning - Ian Goodfellow and Yoshua Bengio and Aaron Courville](https://www.deeplearningbook.org/)
+  * [Pattern Recognition and Machine Learning (Information Science and Statistics) -  Christopher M. Bishop](https://www.amazon.in/Pattern-Recognition-Learning-Information-Statistics/dp/0387310738)
   * [Deep Learning with python - Francois Chollet](https://www.amazon.com/Deep-Learning-Python-Francois-Chollet/dp/1617294438/ref=cm_cr_arp_d_product_top?ie=UTF8)
   * [Hands-on Machine Learning with Scikit-Learn and TensorFlow](https://github.com/ageron/handson-ml)
         

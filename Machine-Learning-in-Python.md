@@ -38,36 +38,31 @@
  - [github-Matplotlib tutorial](https://github.com/rougier/matplotlib-tutorial)
 
 ### Machine learning
-      
-   Machine Learning - Andrew Ng
-    
-    - [Machine Learning|Lecture Collection - Andrew Ng](https://www.youtube.com/view_play_list?p=A89DCFA6ADACE599)
-    - [Machine Learning - Andrew Ng](https://www.coursera.org/learn/machine-learning?authMode=login)   
 
-   Machine Learning A-Z™: Hands-On Python & R In Data Science - Udemy
-    
-    - [Machine Learning A-Z™: Hands-On Python & R In Data Science](https://www.udemy.com/machinelearning/)
-    - [Machine Learning A-Z: Download Practice Datasets](https://www.superdatascience.com/pages/machine-learning)
-    - [github: Machine-Learning-A-Z-Udemy](https://github.com/tanvirrazin/Machine-Learning-A-Z-Udemy)
+**Machine Learning - Andrew Ng**
+  * [Machine Learning|Lecture Collection - Andrew Ng](https://www.youtube.com/view_play_list?p=A89DCFA6ADACE599)
+  * [Machine Learning - Andrew Ng](https://www.coursera.org/learn/machine-learning?authMode=login)   
+
+**Machine Learning A-Z™: Hands-On Python & R In Data Science - Udemy**
+  * [Machine Learning A-Z™: Hands-On Python & R In Data Science](https://www.udemy.com/machinelearning/)
+  * [Machine Learning A-Z: Download Practice Datasets](https://www.superdatascience.com/pages/machine-learning)
+  * [github: Machine-Learning-A-Z-Udemy](https://github.com/tanvirrazin/Machine-Learning-A-Z-Udemy)
    
-   Data school - Kevin
-    
-    - [In-depth introduction to machine learning in 15 hours of expert videos](https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/)
-    - [Video-github: Machine Learning in Python with scikit-learn](https://github.com/justmarkham/scikit-learn-videos)
-    - [Video-Machine Learning in Python with scikit-learn](https://www.youtube.com/playlist?list=PL5-da3qGB5ICeMbQuqbbCOQWcS6OYBr5A)    
-    - [Video-Machine Learning with Text in Python](https://www.dataschool.io/learn/)
+**Data school - Kevin**  
+  * [In-depth introduction to machine learning in 15 hours of expert videos](https://www.dataschool.io/15-hours-of-expert-machine-learning-videos/)
+  * [Video-github: Machine Learning in Python with scikit-learn](https://github.com/justmarkham/scikit-learn-videos)
+  * [Video-Machine Learning in Python with scikit-learn](https://www.youtube.com/playlist?list=PL5-da3qGB5ICeMbQuqbbCOQWcS6OYBr5A)    
+  * [Video-Machine Learning with Text in Python](https://www.dataschool.io/learn/)
 
-   NPTEL
+**NPTEL**
+  * [Deep Learning - Mitesh M. Khapra](https://nptel.ac.in/noc/individual_course.php?id=noc18-cs41)
 
-    - [Deep Learning - Mitesh M. Khapra](https://nptel.ac.in/noc/individual_course.php?id=noc18-cs41)
-
-   Books
-   
-    - [Video, pdf, slides - An Introduction to Statistical Learning](https://www-bcf.usc.edu/~gareth/ISL/)
-    - [Neural Networks and Deep Learning - Michael Nielsen](http://neuralnetworksanddeeplearning.com/index.html)
-    - [Deep Learning - Ian Goodfellow and Yoshua Bengio and Aaron Courville](https://www.deeplearningbook.org/)
-    - [Deep Learning with python - Francois Chollet](https://www.amazon.com/Deep-Learning-Python-Francois-Chollet/dp/1617294438/ref=cm_cr_arp_d_product_top?ie=UTF8)
-    - [Hands-on Machine Learning with Scikit-Learn and TensorFlow](https://github.com/ageron/handson-ml)
+**Books**
+  * [Video, pdf, slides - An Introduction to Statistical Learning](https://www-bcf.usc.edu/~gareth/ISL/)
+  * [Neural Networks and Deep Learning - Michael Nielsen](http://neuralnetworksanddeeplearning.com/index.html)
+  * [Deep Learning - Ian Goodfellow and Yoshua Bengio and Aaron Courville](https://www.deeplearningbook.org/)
+  * [Deep Learning with python - Francois Chollet](https://www.amazon.com/Deep-Learning-Python-Francois-Chollet/dp/1617294438/ref=cm_cr_arp_d_product_top?ie=UTF8)
+  * [Hands-on Machine Learning with Scikit-Learn and TensorFlow](https://github.com/ageron/handson-ml)
         
 ### Articles/Blogs/Tutorials/github
  - [Top-down learning path: Machine Learning for Software Engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)

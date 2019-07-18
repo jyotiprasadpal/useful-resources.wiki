@@ -55,7 +55,9 @@
   * [Video-Machine Learning with Text in Python](https://www.dataschool.io/learn/)
 
 **NPTEL**
-  * [Deep Learning - Mitesh M. Khapra](https://nptel.ac.in/noc/individual_course.php?id=noc18-cs41)
+  * [Introduction to Machine Learning - Prof. Balaraman Ravindran,IIT Madras](https://nptel.ac.in/courses/106106139/)
+  * [Introduction to Machine Learning - Prof. Sudeshna Sarkar,IIT Kharagpur](https://nptel.ac.in/courses/106106139/)
+  * [Deep Learning - Mitesh M. Khapra, IIT Madras](https://nptel.ac.in/noc/individual_course.php?id=noc18-cs41)
 
 **Books**
   * [An Introduction to Statistical Learning - Video, pdf, slides](https://www-bcf.usc.edu/~gareth/ISL/)

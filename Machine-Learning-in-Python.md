@@ -61,7 +61,7 @@
 
 **Books**
   * [An Introduction to Statistical Learning - Video, pdf, slides](https://www-bcf.usc.edu/~gareth/ISL/)
-  * [The Hundred-Page Machine Learning Book - Andriy Burkov](https://www.amazon.in/Hundred-Page-Machine-Learning-Book/dp/1999579542/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1563418939&sr=1-3)
+  * [The Hundred-Page Machine Learning Book - Andriy Burkov](http://themlbook.com/)
   * [Neural Networks and Deep Learning - Michael Nielsen - html](http://neuralnetworksanddeeplearning.com/index.html)
   * [Neural Networks and Deep Learning - Michael Nielsen - pdf](http://static.latexstudio.net/article/2018/0912/neuralnetworksanddeeplearning.pdf)
   * [Deep Learning - Ian Goodfellow and Yoshua Bengio and Aaron Courville](https://www.deeplearningbook.org/)

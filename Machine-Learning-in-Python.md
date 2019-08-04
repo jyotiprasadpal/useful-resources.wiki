@@ -2,6 +2,8 @@
 
 **Mathematics**
  - [Video - Mathematics - Professor Leonard](https://www.youtube.com/user/professorleonard57)
+ - [Video - 3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw)
+ - [Video - Khan Academy](https://www.youtube.com/channel/UC4a-Gbdw7vOaccHmFo40b9g)
  - [Video - Mathematics, Physics, Chemistry, Astronomy - Michel van Biezen](https://www.youtube.com/user/ilectureonline)
  - [Video, Book: Introduction to Probability, Statistics, and Random Processes by Hossein Pishro-Nik](https://www.probabilitycourse.com/)
  - [Video - Probability (MIT)](https://www.youtube.com/playlist?list=PLUl4u3cNGP60A3XMwZ5sep719_nh95qOe)
@@ -59,6 +61,10 @@
   * [Introduction to Machine Learning - Prof. Balaraman Ravindran,IIT Madras](https://nptel.ac.in/courses/106106139/)
   * [Deep Learning - Mitesh M. Khapra, IIT Madras](https://nptel.ac.in/noc/individual_course.php?id=noc18-cs41)
 
+**codebasics**
+  * [Youtube - codebasics](https://www.youtube.com/channel/UCh9nVJoWXmFb7sLApWGcLPQ)
+  * [github - codebasics](https://github.com/codebasics/py)
+
 **Books**
   * [An Introduction to Statistical Learning - Video, pdf, slides](https://www-bcf.usc.edu/~gareth/ISL/)
   * [The Hundred-Page Machine Learning Book - Andriy Burkov](http://themlbook.com/)
@@ -81,6 +87,9 @@
  - [Commonly used Machine Learning Algorithms (with Python and R Codes)](https://www.analyticsvidhya.com/blog/2017/09/common-machine-learning-algorithms/)
  - [The best resources for Deep Learning from beginner to advance](https://www.kaggle.com/getting-started/37999)
  - [SOME RESOURCES FOR GRAPHICAL MODELS](http://thegrandjanitor.com/2017/07/14/some-resources-for-graphical-models/)
+ - [Keep it simple! How to understand Gradient Descent algorithm](https://www.kdnuggets.com/2017/04/simple-understand-gradient-descent-algorithm.html)
+ - [Machine Learning - Gradient Descent](https://www.codeproject.com/Articles/1196024/Machine-Learning-Gradient-Descent)
+ - [developers.google.com - machine-learning](https://developers.google.com/machine-learning/crash-course/)
 
 ### Data analysis
  - [Example - data analysis of iris data set](https://www.kaggle.com/danalexandru/simple-analysis-of-iris-dataset)

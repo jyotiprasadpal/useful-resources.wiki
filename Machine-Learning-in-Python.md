@@ -65,6 +65,9 @@
   * [Youtube - codebasics](https://www.youtube.com/channel/UCh9nVJoWXmFb7sLApWGcLPQ)
   * [github - codebasics](https://github.com/codebasics/py)
 
+**SciPy**
+  * [Getting Started with TensorFlow and Deep Learning | SciPy 2018 Tutorial | Josh Gordon](https://www.youtube.com/watch?v=tYYVSEHq-io)
+
 **Books**
   * [An Introduction to Statistical Learning - Video, pdf, slides](https://www-bcf.usc.edu/~gareth/ISL/)
   * [The Hundred-Page Machine Learning Book - Andriy Burkov](http://themlbook.com/)

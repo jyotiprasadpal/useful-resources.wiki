@@ -31,6 +31,7 @@
 **Pandas**
  - [Top 8 resources for learning data analysis with pandas](https://www.dataschool.io/best-python-pandas-resources/)
  - [Video-Easier data analysis in Python with pandas (video series)](https://www.dataschool.io/easier-data-analysis-with-pandas/)
+ - [Video - pycon-2019-tutorial](https://github.com/justmarkham/pycon-2019-tutorial)
  - [Pdf - Data Wrangling with pandas Cheat Sheet](https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf)
  - [Github - Pandas Exercises](https://github.com/guipsamora/pandas_exercises)
 
@@ -81,6 +82,7 @@
 ### Articles/Blogs/Tutorials/github
  - [Top-down learning path: Machine Learning for Software Engineers](https://github.com/ZuzooVn/machine-learning-for-software-engineers)
  - [machinelearningmastery - start-here](https://machinelearningmastery.com/start-here/)
+ - [Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials - TarrySingh](https://github.com/jyotiprasadpal/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials)
  - [How to Learn Machine Learning, The Self-Starter Way in 90 Days? June, 2019](https://favouriteblog.com/learn-machine-learning/)
  - [How to Learn Machine Learning - The Self-Starter Way](https://elitedatascience.com/learn-machine-learning)
  - [Machine Learning Tutorials - Chun's](https://chunml.github.io/tutorials/)

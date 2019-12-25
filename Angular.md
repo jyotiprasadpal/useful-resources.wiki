@@ -24,6 +24,7 @@
    Dependency Injection
    - [What you always wanted to know about Angular Dependency Injection tree](https://blog.angularindepth.com/angular-dependency-injection-and-tree-shakeable-tokens-4588a8f70d5d)
    - [Dependency Injection in Angular 2 by Pascal Precht - Videp](https://www.youtube.com/watch?v=ZefFBqBncOM)
+   - [Understanding provider scope in Angular](https://itnext.io/understanding-provider-scope-in-angular-4c2589de5bc)
    - [Angular Services do NOT have to be Singletons](https://netbasal.com/angular-services-do-not-have-to-be-singletons-ffa879e62082)
    
    DOM manipulation

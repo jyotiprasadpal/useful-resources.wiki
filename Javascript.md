@@ -132,7 +132,7 @@
 * How do you implement encapsulation in JS?
 * What are the different ways of reusing code in JS?
 * What are mixins? Why are they important?
-* What are the different ways to
+* What is the most efficient way to deep clone an object in JavaScript?
 * What is a JS event loop?
 * What is event bubbling?
 * How GC happens in JS? Is GC automatic in JS?

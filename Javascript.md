@@ -104,36 +104,36 @@
 
 # Questions
 
-Is JS an interpreted or a compiler based language or is it both?
-Is JS an object oriented language or functional language or both?
-How are JavaScript, ECMAScript and TypeScript related?
-What are the primitive types in JS?
-GIve example of reference types.
-How are primitive types different from reference types?
-What is the difference between == and ===?
-What do you mean by the scope of a variable?
-Is JS a function scoped or a block scoped language or both?
-What is a closure? How closures work? What is the relation between scope and closure?
-What is 'this' keyword in JavaScript?
-What are the rules to determine value of this?
-What is an arrow function? How does it differ from normal functions? How value of this is decided inside arrow function?
-What are generator functions and how does it differ from normal functions?
-What are you going to to make an object iterable so that you can use constructs such as for-of loop?
-What are the differences between for-of, for-in, foreach and for loop? Which one should be used and under what circumstances?
-How do var, const and let keyword differ?
-Is function an object? Explain how?
-Describe the properties of an anonymous function in JavaScript?
-Can you explain how .apply, .call, .bind is available to any function?
-How .call, .apply and .bind function differ from one another? When should they be used?
-What is a prototype?
-What is the diference between classical and prototypical inheritance?
-What is an IIFE? When should it be used?
-What is a module? How do you create modules in JS? Why should you create a module?
-How do you implement encapsulation in JS?
-What are the different ways of reusing code in JS?
-What are mixins? Why are they important?
-What are the different ways to
-What is a JS event loop?
-What is event bubbling?
-How GC happens in JS? Is GC automatic in JS?
-Explain the working of timers (setTimeout, setInterval and clearInterval) in JavaScript? Also elucidate the drawbacks of using the timer, if any?
+* Is JS an interpreted or a compiler based language or is it both?
+* Is JS an object oriented language or functional language or both?
+* How are JavaScript, ECMAScript and TypeScript related?
+* What are the primitive types in JS?
+* GIve example of reference types.
+* How are primitive types different from reference types?
+* What is the difference between == and ===?
+* What do you mean by the scope of a variable?
+* Is JS a function scoped or a block scoped language or both?
+* What is a closure? How closures work? What is the relation between scope and closure?
+* What is 'this' keyword in JavaScript?
+* What are the rules to determine value of this?
+* What is an arrow function? How does it differ from normal functions? How value of this is decided inside arrow function?
+* What are generator functions and how does it differ from normal functions?
+* What are you going to to make an object iterable so that you can use constructs such as for-of loop?
+* What are the differences between for-of, for-in, foreach and for loop? Which one should be used and under what circumstances?
+* How do var, const and let keyword differ?
+* Is function an object? Explain how?
+* Describe the properties of an anonymous function in JavaScript?
+* Can you explain how .apply, .call, .bind is available to any function?
+* How .call, .apply and .bind function differ from one another? When should they be used?
+* What is a prototype?
+* What is the diference between classical and prototypical inheritance?
+* What is an IIFE? When should it be used?
+* What is a module? How do you create modules in JS? Why should you create a module?
+* How do you implement encapsulation in JS?
+* What are the different ways of reusing code in JS?
+* What are mixins? Why are they important?
+* What are the different ways to
+* What is a JS event loop?
+* What is event bubbling?
+* How GC happens in JS? Is GC automatic in JS?
+* Explain the working of timers (setTimeout, setInterval and clearInterval) in JavaScript? Also elucidate the drawbacks of using the timer, if any?

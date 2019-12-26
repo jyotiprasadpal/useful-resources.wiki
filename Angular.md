@@ -26,6 +26,7 @@
    - [Dependency Injection in Angular 2 by Pascal Precht - Videp](https://www.youtube.com/watch?v=ZefFBqBncOM)
    - [Understanding provider scope in Angular](https://itnext.io/understanding-provider-scope-in-angular-4c2589de5bc)
    - [Angular Services do NOT have to be Singletons](https://netbasal.com/angular-services-do-not-have-to-be-singletons-ffa879e62082)
+   - [NgModule.providers vs Component.providers vs Component.viewProviders](https://codecraft.tv/courses/angular/dependency-injection-and-providers/ngmodule-providers-vs-component-providers-vs-component-viewproviders/)
    
    DOM manipulation
    - [The mechanics of DOM updates in Angular - Max Koretskyi aka Wizard](https://blog.angularindepth.com/the-mechanics-of-dom-updates-in-angular-3b2970d5c03d)

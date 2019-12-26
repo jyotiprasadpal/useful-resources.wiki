@@ -41,9 +41,12 @@
    
    Change Detection       
    - [ANGULAR CHANGE DETECTION EXPLAINED - Pascal Precht](https://blog.thoughtram.io/angular/2016/02/22/angular-2-change-detection-explained.html)
-   - [Change Detection in Angular](https://vsavkin.com/change-detection-in-angular-2-4f216b855d4c)
+   - [Change Detection Reinvented Victor Savkin](https://www.youtube.com/watch?v=jvKGQSFQf10)
+   - [Change Detection in Angular - Victor Savkin](https://vsavkin.com/change-detection-in-angular-2-4f216b855d4c)
+   - [Angular Change Detection - How Does It Really Work?](https://blog.angular-university.io/how-does-angular-2-change-detection-really-work/)
    - [NG-NL 2016: Pascal Precht - Angular 2 Change Detection Explained - Video](https://www.youtube.com/watch?v=CUxD91DWkGM)
    - [NG-NL 2016: Pascal Precht - Angular 2 Change Detection Explained - Slides](https://pascalprecht.github.io/slides/angular-2-change-detection-explained/#/)
+   - [angular2-change-detection-demos - Pascal Precht](https://github.com/thoughtram/angular2-change-detection-demos)
    - [These 5 articles will make you an Angular Change Detection expert - Max Koretskyi aka Wizard](https://blog.angularindepth.com/these-5-articles-will-make-you-an-angular-change-detection-expert-ed530d28930)
    - [A gentle introduction into change detection in Angular - Max Koretskyi aka Wizard](https://blog.angularindepth.com/a-gentle-introduction-into-change-detection-in-angular-33f9ffff6f10)
    - [ZONES IN ANGULAR - Pascal Precht](https://blog.thoughtram.io/angular/2016/02/01/zones-in-angular-2.html)

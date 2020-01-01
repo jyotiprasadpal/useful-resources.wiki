@@ -22,6 +22,11 @@
   
   - ### RxJS
     - [Learn to combine RxJs sequences with super intuitive interactive diagrams](https://blog.angularindepth.com/learn-to-combine-rxjs-sequences-with-super-intuitive-interactive-diagrams-20fce8e6511)
+    - [Hot vs Cold Observables - Ben Lesh](https://medium.com/@benlesh/hot-vs-cold-observables-f8094ed53339)
+    - [RxJs 6 In Practice (with FREE E-Book) - Udemy](https://www.udemy.com/course/rxjs-course/)
+    - [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
+    - [Egghead.io - Introduction to Reactive Programming](https://egghead.io/lessons/rxjs-understand-reactive-programming-using-rxjs)    
+    - [Understanding Reactive Programming and RxJS](https://auth0.com/blog/understanding-reactive-programming-and-rxjs/)
 
   - ### Books
     - [Functional-Light-JS - Kyle Simpson](https://github.com/getify/Functional-Light-JS)

@@ -21,6 +21,7 @@
      - [Understanding Immutability - By Waqqas Sheikh](https://medium.com/tribalscale/understanding-immutability-fdd627b66e58)
   
   - ### RxJS
+    - [understanding-rxjs - academind - Maximilian Schwarzmüller](https://www.academind.com/learn/javascript/understanding-rxjs/)
     - [Learn to combine RxJs sequences with super intuitive interactive diagrams](https://blog.angularindepth.com/learn-to-combine-rxjs-sequences-with-super-intuitive-interactive-diagrams-20fce8e6511)
     - [Hot vs Cold Observables - Ben Lesh](https://medium.com/@benlesh/hot-vs-cold-observables-f8094ed53339)
     - [RxJs 6 In Practice (with FREE E-Book) - Udemy](https://www.udemy.com/course/rxjs-course/)

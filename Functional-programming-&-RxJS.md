@@ -31,6 +31,7 @@
     - [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
     - [Egghead.io - Introduction to Reactive Programming](https://egghead.io/lessons/rxjs-understand-reactive-programming-using-rxjs)    
     - [Understanding Reactive Programming and RxJS](https://auth0.com/blog/understanding-reactive-programming-and-rxjs/)
+    - [10 Need-to-Know RxJS Functions with Examples](https://www.sitepoint.com/rxjs-functions-with-examples/)
 
   - ### Books
     - [Functional-Light-JS - Kyle Simpson](https://github.com/getify/Functional-Light-JS)

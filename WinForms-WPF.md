@@ -109,35 +109,21 @@ After arranging its children, an element should know its actual size. The value 
 
 The WPF threading model dictates that all code execution will occur within a succinct execution block. We call these blocks _dispatcher operations_. Each dispatcher operation is queued for execution at a specific priority. The queue is continuously processed by executing the highest priority operations first. The available dispatcher priorities are given by the following enum:
 
-public enum DispatcherPriority
-
-{
-
-Invalid = -1,
-
-Inactive = 0,
-
-SystemIdle = 1,
-
-ApplicationIdle = 2,
-
-ContextIdle = 3,
-
-Background = 4,
-
-Input = 5,
-
-Loaded = 6,
-
-Render = 7,
-
-DataBind = 8,
-
-Normal = 9,
-
-Send = 10
-
-}
+`public enum DispatcherPriority`
+`{`
+`Invalid = -1,`
+`Inactive = 0,`
+`SystemIdle = 1,`
+`ApplicationIdle = 2,`
+`ContextIdle = 3,`
+`Background = 4,`
+`Input = 5,`
+`Loaded = 6,`
+`Render = 7,`
+`DataBind = 8,`
+`Normal = 9,`
+`Send = 10`
+`}`
 
 Layout and rendering go hand in hand. After the 2-pass layout cycle, the element tree is rendered. As a result, you may hear the terms &quot;render pass&quot; and &quot;layout pass&quot; used interchangeably. And indeed, the layout cycle and UI rendering actually occur within the same dispatcher operation. This operation typically occurs at Render priority. The exception to this rule is that the initial layout cycle and rendering (when a Page or Window is first loaded) actually occur at Loaded priority.
 

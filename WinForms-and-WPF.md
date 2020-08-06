@@ -47,10 +47,83 @@
 - **Pixel Shaders**
 - **Purpose of Freezables**
 
-## Questions
+### Questions
 - [What are routed events?](#what-are-routed-events?)
 - [What are Value Converters?](#what-are-value-converters?)
 - [What is the difference between X:name and x:key?](#what-is-the-difference-between-x:name-and-x:key?)
+* What is layout?
+* How does layout work?
+* What is a panel?
+
+### WPF Basics
+
+* Explain WPF's 2-Pass layout engine?
+* What is WPF?
+* What are the core WPF assemblies?
+* Explain Logical- and Visual Tree with example.
+* Why do we need two different kinds of trees?
+* How to programmatically find an Ancestor in the Visual Tree?
+* Control class of WPF is derived from which class?
+* The core classes for User Interface are located in which namespace?
+* Compare WPF vs. Windows Forms
+* What is the need of WPF when we had GDI, GDI+ and DirectX?
+* How does hardware acceleration work with WPF?
+* Does that mean WPF has replaced DirectX?
+* So can we define WPF in a precise way?
+* Can you explain the overall architecture of WPF?
+* Can explain the different elements involved in WPF application practically?
+* What is SilverLight?
+* Can SilverLight run in other platforms other than window?
+* Come on, even WPF runs under browser why SilverLight?
+* What is the relationship between Silver Light, WPF and XAML?
+* Can you explain SilverLight architecture?
+* What are the various basic steps to make a simple Silver Light application?
+
+
+### XAML
+
+* What is XAML?
+* How to XML is different from XAML?
+* How to define a button USING XAML?
+* What is the use of "System.Windows.Markup" namespace in WPF?
+* What are XBAP'S?
+* Are XAML file compiled or built on runtime?
+* Can you explain how we can separate code and XAML?
+* What is XAML?
+* So, is XAML meant only for WPF?
+
+
+* How should I create an ItemsControl (and derived classes) ControlTemplate?
+* Explain the relationship between ItemsControl, ItemsPanel and ItemsPresenter.
+* What is the difference between CollectionView and CollectionViewSource?
+* What is the difference between ContentPresenter and ContentControl?
+* What are the 3 Ways to build an ImageButton?
+
+
+### Dependency property
+
+* What is a dependency property?
+* How is DP different from CLR property?
+* When do you implement a property as DP?
+* When Should You Implement a Dependency Property?
+* Can we override DP in derived classes?
+* What are the different functionalties provided by DP?
+* Give an overview of dependency properties in WPF.
+* Give an example of the DP value resolution process being used, to gain a clearer understanding of how it works.
+
+
+### Attached Properties
+
+* What is an Attached Property?
+* What is the most elegant way to implement drag and drop?
+* How do you explain meaning of attached property in simple terms?
+* Why Use Attached Properties?
+* When to create an Attached Property?
+* How to create an attached property?
+* What happens if you omit the attached property's get accessor?
+* How attached property is different from dependency property and normal .NET property? Give an overview of attached property in WPF.
+
+### Events
 
 
 **What are routed events?**

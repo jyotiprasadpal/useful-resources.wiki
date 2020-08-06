@@ -47,7 +47,13 @@
 - **Pixel Shaders**
 - **Purpose of Freezables**
 
-**What is routed events?**
+## Questions
+- [What are routed events?](#what-are-routed-events?)
+- [What are Value Converters?](#what-are-value-converters?)
+- [What is the difference between X:name and x:key?](#what-is-the-difference-between-x:name-and-x:key?)
+
+
+**What are routed events?**
 
 Routed events are events which navigate up or down the visual tree according to their RoutingStrategy. The routing strategy can be bubble, tunnel or direct. You can hook up event handlers on the element that raises the event or also on other elements above or below it by using the attached event syntax: Button.Click=&quot;Button\_Click&quot;. Routed events normally appear as pair. The first is a tunneling event called PreviewMouseDown and the second is the bubbling called MouseDown. They don&#39;t stop routing if the reach an event handler. To stop routing then you have to set e.Handled = true;
 
@@ -196,17 +202,17 @@ The core WPF assemblies are,
 
 _Elements of a WPF user interface are hierarchically related. This relation is called the_ _ **LogicalTree** __.__ The template of one element consists of multiple visual elements. This tree is called the_ _ **VisualTree** __._ WPF differs between those two trees, because for some problems you only need the logical elements and for other problems you want all elements.
 
-\&lt;Window\&gt;
+```
 
-\&lt;Grid\&gt;
+<Window>
+    <Grid>
+        <Label Content="Label" />
+        <Button Content="Button" />
+    </Grid>
+</Window>
 
-\&lt;Label Content=&quot;Label&quot; /\&gt;
 
-\&lt;Button Content=&quot;Button&quot; /\&gt;
-
-\&lt;/Grid\&gt;
-
-\&lt;/Window\&gt;
+```
 
 ##
 
@@ -250,33 +256,25 @@ If you are a child element of a user interface and you want to access data from 
 
 This helper does excactly this. You can use almost the same code to navigate through the logical tree.
 
-**public**** static ****class** VisualTreeHelperExtensions
+```
 
-{
+ public static class VisualTreeHelperExtensions
+ {
+    public static T FindAncestor<T>(DependencyObject dependencyObject)
+        where T : class
+    {
+        DependencyObject target = dependencyObject;
+        do
+        {
+            target = VisualTreeHelper.GetParent(target);
+        }
+        while (target != null && !(target is T));
+        return target as T;
+    }
+ }
 
-**public**** static** T FindAncestor\&lt;T\&gt;(DependencyObject dependencyObject)
 
-where T : **class**
-
-{
-
-DependencyObject target = dependencyObject;
-
-**do**
-
-{
-
-target = VisualTreeHelper.GetParent(target);
-
-}
-
-**while** (target != **null** &amp;&amp;!(target [**is**](http://www.google.com/search?q=is+msdn.microsoft.com) T));
-
-**return** target **as** T;
-
-}
-
-}
+```
 
 The following example shows how to use the helper. It starts at this and navigates up the visual tree until it finds an element of type Grid. If the helper reaches the root element of the tree, it returns null.
 

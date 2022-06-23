@@ -23,11 +23,11 @@
 
 ### Repository and Unit of Work pattern:
 * [Video - Repository Pattern with C# and Entity Framework, Done Right | Mosh](https://www.youtube.com/watch?v=rtXpYpZdOzM)
-* [Implementing the Repository and Unit of Work Patterns](https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application)
 * [4 Common Mistakes with the Repository Pattern| Mosh](https://programmingwithmosh.com/net/common-mistakes-with-the-repository-pattern/)
+* [Implementing the Repository and Unit of Work Patterns](https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application)
 * [Repository Pattern in ASP.NET Core REST API| pragimtech](https://www.pragimtech.com/blog/blazor/rest-api-repository-pattern/)
 * [Unit of Work + Repository Pattern in MVC5 and Web API 2 with Fluent NHibernate and Ninject| Jason Watmore](https://jasonwatmore.com/post/2015/01/28/unit-of-work-repository-pattern-in-mvc5-and-web-api-2-with-fluent-nhibernate-and-ninject)
 * [Implement Unit Of Work And Generic Repository pattern in a Web API .NET Core Project Using EF| c-sharpcorner](https://www.c-sharpcorner.com/article/implement-unit-of-work-and-generic-repository-pattern-in-a-web-api-net-core-pro/)
-* [Repository Pattern and Unit of Work with ASP.NET Core Web API| [Yohan Malshika](https://enlear.academy/repository-pattern-and-unit-of-work-with-asp-net-core-web-api-6802e1aa4f78)
+* [Repository Pattern and Unit of Work with ASP.NET Core Web API| Yohan Malshika](https://enlear.academy/repository-pattern-and-unit-of-work-with-asp-net-core-web-api-6802e1aa4f78)
 
 

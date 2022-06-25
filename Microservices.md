@@ -5,5 +5,6 @@
 * [Pattern: Microservice Architecture](https://microservices.io/patterns/microservices.html)
 * [FTGO example application - Microservice patterns book](https://github.com/microservices-patterns/ftgo-application)
 
+* [.NET Microservices: Architecture for Containerized .NET Applications](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/)
 * [Create microservices with .NET and ASP.NET Core](https://docs.microsoft.com/en-us/learn/paths/create-microservices-with-dotnet/?WT.mc_id=friends-0000-NANIL)
 * [Sample Bounded Contexts for C#.NET from the book "Implementing Domain-Driven Design" by Vaughn Vernon](https://github.com/VaughnVernon/IDDD_Samples_NET)

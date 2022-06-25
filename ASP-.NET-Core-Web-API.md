@@ -22,8 +22,11 @@
 * [MIDDLEWARE in ASP.NET Core | Getting Started With ASP.NET Core Series](https://www.youtube.com/watch?v=5eifH7LEnGo&list=PL59L9XrzUa-nqfCHIKazYMFRKapPNI4sP&index=1)
 * [Write custom ASP.NET Core middleware](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/write?view=aspnetcore-6.0)
 
+### Exception Handling
+
+
 ### Logging
-* [LOGGING in ASP.NET Core - Video- Rahul Nath](https://www.youtube.com/watch?v=dxBlBltEDRs)
+* [LOGGING in ASP.NET Core | Getting Started With ASP.NET Core Series](https://www.youtube.com/watch?v=dxBlBltEDRs)
 * [Logging in .NET Core and ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-6.0)
 * [Logging with ILogger in .NET: Recommendations and best practices](https://blog.rsuter.com/logging-with-ilogger-recommendations-and-best-practices/)
 

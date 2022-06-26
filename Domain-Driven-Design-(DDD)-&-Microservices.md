@@ -16,4 +16,4 @@
 * [Sample Bounded Contexts for C#.NET from the book "Implementing Domain-Driven Design" by Vaughn Vernon](https://github.com/VaughnVernon/IDDD_Samples_NET)
 
 ### Clean Architecture
-* [ASP.NET Web API - Amichai Mantinband](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)
+* [Clean Architecture - ASP.NET Web API - Amichai Mantinband | Video](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)

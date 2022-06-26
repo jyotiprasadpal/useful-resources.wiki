@@ -10,7 +10,6 @@
 * [ASP.NET Web API tutorial for beginners - kudvenkat](https://www.youtube.com/playlist?list=PL6n9fhu94yhW7yoUOGNOfHurUE6bpOO2b)
 * [Web APIs for Beginners](https://www.youtube.com/playlist?list=PLdo4fOcmZ0oVjOKgzsWqdFVvzGL2_d72v)
 * [ASP.NET Core - Rahul Nath](https://www.youtube.com/playlist?list=PL59L9XrzUa-nqfCHIKazYMFRKapPNI4sP)
-* [ASP.NET Web API - Amichai Mantinband](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)
 
 ### Return types
 * [Controller action return types](https://docs.microsoft.com/en-us/aspnet/core/web-api/action-return-types?view=aspnetcore-6.0#actionresultt-type)
@@ -24,6 +23,8 @@
 
 ### Exception Handling
 
+### Configuration
+[Options pattern in ASP.NET Core | Microsoft](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/options?view=aspnetcore-6.0)
 
 ### Logging
 * [LOGGING in ASP.NET Core | Getting Started With ASP.NET Core Series](https://www.youtube.com/watch?v=dxBlBltEDRs)

@@ -4,6 +4,8 @@
 * [Free Domain-Driven Design Learning Resources](https://github.com/ddd-crew/free-ddd-learning-resources)
 * [Pattern: Microservice Architecture](https://microservices.io/patterns/microservices.html)
 * [FTGO example application - Microservice patterns book | Github](https://github.com/microservices-patterns/ftgo-application)
+* https://www.dotnetcurry.com/microsoft-azure/microservices-architecture
+* https://docs.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/microservice-application-design
 
 ### Books
 * [5 best books](https://towardsdatascience.com/5-best-microservices-book-db981ef9c433)
@@ -16,5 +18,10 @@
 * [Domain-Driven Design in ASP.NET Core applications](https://enlabsoftware.com/development/domain-driven-design-in-asp-net-core-applications.html)
 * [Sample Bounded Contexts for C#.NET from the book "Implementing Domain-Driven Design" by Vaughn Vernon](https://github.com/VaughnVernon/IDDD_Samples_NET)
 
+### CQRS
+* [CQRS](https://martinfowler.com/bliki/CQRS.html)
+
+
 ### Clean Architecture
 * [Clean Architecture - ASP.NET Web API - Amichai Mantinband | Video](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)
+* https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html

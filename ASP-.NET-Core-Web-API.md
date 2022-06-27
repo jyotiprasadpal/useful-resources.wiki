@@ -26,6 +26,8 @@
 * [Write custom ASP.NET Core middleware](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/write?view=aspnetcore-6.0)
 
 ### Exception Handling
+* [.NET 6.0 - Global Error Handler Tutorial with Example](https://jasonwatmore.com/post/2022/01/17/net-6-global-error-handler-tutorial-with-example)
+* [Handle errors in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/error-handling?view=aspnetcore-6.0)
 
 ### Configuration
 * [Configuration in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-6.0)

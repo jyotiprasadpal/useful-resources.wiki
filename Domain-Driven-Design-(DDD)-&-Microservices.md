@@ -13,6 +13,7 @@
 * [.NET Microservices: Architecture for Containerized .NET Applications](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/)
 * [dotnet-architecture / eShopOnContainers | Github](https://github.com/dotnet-architecture/eShopOnContainers)
 * [Create microservices with .NET and ASP.NET Core](https://docs.microsoft.com/en-us/learn/paths/create-microservices-with-dotnet/?WT.mc_id=friends-0000-NANIL)
+* [Domain-Driven Design in ASP.NET Core applications](https://enlabsoftware.com/development/domain-driven-design-in-asp-net-core-applications.html)
 * [Sample Bounded Contexts for C#.NET from the book "Implementing Domain-Driven Design" by Vaughn Vernon](https://github.com/VaughnVernon/IDDD_Samples_NET)
 
 ### Clean Architecture

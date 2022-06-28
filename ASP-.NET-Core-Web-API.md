@@ -15,7 +15,8 @@
 * [Controller action return types](https://docs.microsoft.com/en-us/aspnet/core/web-api/action-return-types?view=aspnetcore-6.0#actionresultt-type)
 
 ### Dependency Injection
-* [Dependency injection](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/dependency-injection?view=aspnetcore-6.0)
+* [Dependency injection | Microsoft](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/dependency-injection?view=aspnetcore-6.0)
+* [DEPENDENCY INJECTION in ASP.NET Core | Getting Started With ASP.NET Core Series | Rahul Nath](https://www.youtube.com/watch?v=YR6HkvNBpX4)
 
 ### Routing
 
@@ -51,4 +52,6 @@
 * [Implement Unit Of Work And Generic Repository pattern in a Web API .NET Core Project Using EF| c-sharpcorner](https://www.c-sharpcorner.com/article/implement-unit-of-work-and-generic-repository-pattern-in-a-web-api-net-core-pro/)
 * [Repository Pattern and Unit of Work with ASP.NET Core Web API| Yohan Malshika](https://enlear.academy/repository-pattern-and-unit-of-work-with-asp-net-core-web-api-6802e1aa4f78)
 
+### Books
+* [Dependency Injection in .NET Core](https://www.amazon.com.au/Dependency-Injection-Net-Second-Seemann/dp/161729473X/ref=as_li_ss_tl?crid=SATGZFHQ1AQW&dchild=1&keywords=dependency+injection+principles,+practices,+and+patterns&qid=1596681530&sprefix=dependency+inject,aps,341&sr=8-1&linkCode=sl1&tag=rahulpnath-22&linkId=cefff397c615b1f68b8492c6b15be9c8&language=en_AU)
 

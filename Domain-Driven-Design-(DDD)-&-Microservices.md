@@ -33,3 +33,8 @@
 * [Implement the Circuit Breaker pattern](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/implement-circuit-breaker-pattern)
 * [Retry & Circuit Breaker Patterns in C# with Polly](https://medium.com/@therealjordanlee/retry-circuit-breaker-patterns-in-c-with-polly-9aa24c5fe23a)
 * [C# – Circuit breaker with Polly](https://makolyte.com/csharp-circuit-breaker-with-polly/)
+
+### Twelve-Factor Methodology
+* [The Twelve-Factor App](https://12factor.net/)
+* [Twelve-Factor Methodology in a Spring Boot Microservice](https://www.baeldung.com/spring-boot-12-factor)
+* [Using the 12-Factor Approach for Microservices](https://blog.clearscale.com/12-factor-approach-for-microservices/)

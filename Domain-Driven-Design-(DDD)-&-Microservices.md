@@ -21,6 +21,11 @@
 ### Bounded Context
 * [BoundedContext](https://martinfowler.com/bliki/BoundedContext.html)
 
+### Aggregate Pattern
+* [Why Your Microservices Architecture Needs Aggregates](https://betterprogramming.pub/why-your-microservices-architecture-needs-aggregates-342b16dd9b6d)
+* [Developing Transactional Microservices Using Aggregates, Event Sourcing and CQRS - Part 1](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-1-richardson/)
+* [Aggregate pattern](https://badia-kharroubi.gitbooks.io/microservices-architecture/content/patterns/tactical-patterns/aggregate-pattern.html)
+
 ### CQRS
 * [CQRS](https://martinfowler.com/bliki/CQRS.html)
 

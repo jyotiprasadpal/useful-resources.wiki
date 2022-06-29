@@ -30,6 +30,6 @@
 * https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
 
 ### Retry & Circuit Breaker Patterns
-* (Implement the Circuit Breaker pattern)[https://docs.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/implement-circuit-breaker-pattern]
-* (Retry & Circuit Breaker Patterns in C# with Polly)[https://medium.com/@therealjordanlee/retry-circuit-breaker-patterns-in-c-with-polly-9aa24c5fe23a]
-* (C# – Circuit breaker with Polly)[https://makolyte.com/csharp-circuit-breaker-with-polly/]
+* [Implement the Circuit Breaker pattern](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/implement-circuit-breaker-pattern)
+* [Retry & Circuit Breaker Patterns in C# with Polly](https://medium.com/@therealjordanlee/retry-circuit-breaker-patterns-in-c-with-polly-9aa24c5fe23a)
+* [C# – Circuit breaker with Polly](https://makolyte.com/csharp-circuit-breaker-with-polly/)

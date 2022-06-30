@@ -43,3 +43,6 @@
 * [The Twelve-Factor App](https://12factor.net/)
 * [Twelve-Factor Methodology in a Spring Boot Microservice](https://www.baeldung.com/spring-boot-12-factor)
 * [Using the 12-Factor Approach for Microservices](https://blog.clearscale.com/12-factor-approach-for-microservices/)
+
+### Micro frontends
+* [Micro Frontends](https://martinfowler.com/articles/micro-frontends.html)

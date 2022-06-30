@@ -18,8 +18,9 @@
 * [Domain-Driven Design in ASP.NET Core applications](https://enlabsoftware.com/development/domain-driven-design-in-asp-net-core-applications.html)
 * [Sample Bounded Contexts for C#.NET from the book "Implementing Domain-Driven Design" by Vaughn Vernon](https://github.com/VaughnVernon/IDDD_Samples_NET)
 
-### Bounded Context
+### Domain, Subdomain, Bounded Context
 * [BoundedContext](https://martinfowler.com/bliki/BoundedContext.html)
+* [Domain, Subdomain, Bounded Context, Problem/Solution Space in DDD: Clearly Defined](https://medium.com/nick-tune-tech-strategy-blog/domains-subdomain-problem-solution-space-in-ddd-clearly-defined-e0b49c7b586c)
 
 ### Aggregate Pattern
 * [Why Your Microservices Architecture Needs Aggregates](https://betterprogramming.pub/why-your-microservices-architecture-needs-aggregates-342b16dd9b6d)
@@ -28,7 +29,6 @@
 
 ### CQRS
 * [CQRS](https://martinfowler.com/bliki/CQRS.html)
-
 
 ### Clean Architecture
 * [Clean Architecture - ASP.NET Web API - Amichai Mantinband | Video](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)

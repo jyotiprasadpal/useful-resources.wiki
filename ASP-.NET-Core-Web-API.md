@@ -2,6 +2,7 @@
 * [ASP.NET documentation](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-6.0)
 * [ASP.NET Core 6](https://docs.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-6.0)
 * [aspnetcore - github](https://github.com/dotnet/aspnetcore)
+* [JASON WATMORE'S BLOG | A WEB DEVELOPER IN SYDNEY](https://jasonwatmore.com/search?q=.net%206)
 * [Learn ASP.NET Web API - TutorialsTeacher](https://www.tutorialsteacher.com/webapi)
 * [Learn ASP.NET Core - TutorialsTeacher](https://www.tutorialsteacher.com/core)
 * [ASP.NET WEB API – Basics - dotnettutorials](https://dotnettutorials.net/lesson/web-api-architecture/)

@@ -30,6 +30,13 @@
 ### CQRS
 * [CQRS](https://martinfowler.com/bliki/CQRS.html)
 
+### Transactional patterns
+* [Pattern: Saga](https://microservices.io/patterns/data/saga.html)
+* [Distributed Transaction in C# Microservices using SAGA Pattern](https://www.c-sharpcorner.com/article/distributed-transaction-in-c-sharp-microservices-using-saga-pattern/)
+* [Distributed Transactions Manager | Github](https://github.com/dtm-labs/dtm)
+* [Orchestration-based Saga on Serverless](https://github.com/Azure-Samples/saga-orchestration-serverless)
+* [choreography-saga-dotnet](https://github.com/GokGokalp/choreography-saga-dotnet)
+
 ### Clean Architecture
 * [Clean Architecture - ASP.NET Web API - Amichai Mantinband | Video](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)
 * https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html

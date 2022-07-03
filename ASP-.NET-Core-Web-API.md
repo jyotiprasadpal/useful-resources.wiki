@@ -49,6 +49,7 @@
 * [.NET 6.0 - User Registration and Login Tutorial with Example API](https://jasonwatmore.com/post/2022/01/07/net-6-user-registration-and-login-tutorial-with-example-api)
 * [.NET 6.0 - JWT Authentication with Refresh Tokens Tutorial with Example API](https://jasonwatmore.com/post/2022/01/24/net-6-jwt-authentication-with-refresh-tokens-tutorial-with-example-api)
 * [.NET 6.0 - Boilerplate API Tutorial with Email Sign Up, Verification, Authentication & Forgot Password](https://jasonwatmore.com/post/2022/02/26/net-6-boilerplate-api-tutorial-with-email-sign-up-verification-authentication-forgot-password)
+* [Secure Applications with OAuth2 and OpenID Connect in ASP.NET Core 5 – Complete Guide](https://procodeguide.com/programming/oauth2-and-openid-connect-in-aspnet-core/)
 
 ### Repository and Unit of Work pattern:
 * [Video - Repository Pattern with C# and Entity Framework, Done Right | Mosh](https://www.youtube.com/watch?v=rtXpYpZdOzM)

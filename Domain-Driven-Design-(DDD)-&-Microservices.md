@@ -29,6 +29,7 @@
 
 ### CQRS
 * [CQRS](https://martinfowler.com/bliki/CQRS.html)
+* [CQRS Pattern Using MediatR In .NET 5](https://www.c-sharpcorner.com/article/cqrs-pattern-using-mediatr-in-net-5/)
 
 ### Transactional patterns
 * [Pattern: Saga](https://microservices.io/patterns/data/saga.html)
@@ -39,7 +40,11 @@
 
 ### Clean Architecture
 * [Clean Architecture - ASP.NET Web API - Amichai Mantinband | Video](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)
-* https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
+* [The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+
+### Onion Architecture
+* [The Onion Architecture : part 1](https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/)
+* [How to Build Microservices Using Onion Architecture: Hands-On Experience](https://www.sam-solutions.com/blog/building-microservice-with-onion-architecture/#:~:text=The%20idea%20of%20the%20Onion,core%2C%20which%20is%20the%20domain.)
 
 ### Retry & Circuit Breaker Patterns
 * [Implement the Circuit Breaker pattern](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/implement-circuit-breaker-pattern)

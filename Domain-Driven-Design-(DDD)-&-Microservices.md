@@ -29,6 +29,7 @@
 
 ### CQRS
 * [CQRS](https://martinfowler.com/bliki/CQRS.html)
+* [Architectural Microservices Patterns: SAGA, Outbox and CQRS with Kafka | Ali Gelenler](https://medium.com/@ali.gelenler/architectural-microservices-patterns-saga-outbox-and-cqrs-with-kafka-25469d75c18c)
 * [CQRS Pattern Using MediatR In .NET 5](https://www.c-sharpcorner.com/article/cqrs-pattern-using-mediatr-in-net-5/)
 
 ### Transactional patterns

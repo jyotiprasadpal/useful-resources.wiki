@@ -64,3 +64,7 @@
 
 ### Websocket in microservices
 * [Building a WebSocket Server in a Microservice Architecture](https://betterprogramming.pub/building-a-websocket-server-in-a-microservice-architecture-50c6c6432e2b)
+
+### Kafka message broker
+* [Using Apache Kafka with .NET](https://www.red-gate.com/simple-talk/development/dotnet-development/using-apache-kafka-with-net/)
+* [Working with Apache Kafka in ASP.NET 6 Core](https://www.codemag.com/Article/2201061/Working-with-Apache-Kafka-in-ASP.NET-6-Core)

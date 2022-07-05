@@ -61,3 +61,6 @@
 
 ### Micro frontends
 * [Micro Frontends](https://martinfowler.com/articles/micro-frontends.html)
+
+### Websocket in microservices
+* [Building a WebSocket Server in a Microservice Architecture](https://betterprogramming.pub/building-a-websocket-server-in-a-microservice-architecture-50c6c6432e2b)

@@ -27,6 +27,14 @@
 * [Developing Transactional Microservices Using Aggregates, Event Sourcing and CQRS - Part 1](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-1-richardson/)
 * [Aggregate pattern](https://badia-kharroubi.gitbooks.io/microservices-architecture/content/patterns/tactical-patterns/aggregate-pattern.html)
 
+### Event Sourcing Pattern
+* [Event Sourcing Example & Explained in plain English](https://codeopinion.com/event-sourcing-example-explained-in-plain-english/)
+* [Event Sourcing Example & Explained in plain English | Video](https://www.youtube.com/watch?v=AUj4M-st3ic&t=903s)
+* [Event Sourcing with Examples in Node.js](https://blog.risingstack.com/event-sourcing-with-examples-node-js-at-scale/#:~:text=Good%20examples%20for%20Event%20Sourcing,and%20events%20are%20your%20commits.)
+* [Event Sourcing Pattern in Microservices Architectures](https://medium.com/design-microservices-architecture-with-patterns/event-sourcing-pattern-in-microservices-architectures-e72bf0fc9274)
+* [CQRS and Event Sourcing in Java| baeldung.com](https://www.baeldung.com/cqrs-event-sourcing-java)
+* [Event Sourcing | Martin Fowler](https://martinfowler.com/eaaDev/EventSourcing.html)
+
 ### CQRS
 * [CQRS](https://martinfowler.com/bliki/CQRS.html)
 * [Architectural Microservices Patterns: SAGA, Outbox and CQRS with Kafka | Ali Gelenler](https://medium.com/@ali.gelenler/architectural-microservices-patterns-saga-outbox-and-cqrs-with-kafka-25469d75c18c)

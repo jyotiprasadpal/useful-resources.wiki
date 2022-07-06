@@ -29,7 +29,7 @@
 
 ### Event Sourcing Pattern
 * [Event Sourcing Example & Explained in plain English](https://codeopinion.com/event-sourcing-example-explained-in-plain-english/)
-* [Event Sourcing Example & Explained in plain English | Video](https://www.youtube.com/watch?v=AUj4M-st3ic&t=903s)
+* [Event Sourcing | Videos | CodeOpinion](https://www.youtube.com/playlist?list=PLThyvG1mlMzkRKJnhzvxtSAbY8oxENLUQ)
 * [Event Sourcing with Examples in Node.js](https://blog.risingstack.com/event-sourcing-with-examples-node-js-at-scale/#:~:text=Good%20examples%20for%20Event%20Sourcing,and%20events%20are%20your%20commits.)
 * [Event Sourcing Pattern in Microservices Architectures](https://medium.com/design-microservices-architecture-with-patterns/event-sourcing-pattern-in-microservices-architectures-e72bf0fc9274)
 * [CQRS and Event Sourcing in Java| baeldung.com](https://www.baeldung.com/cqrs-event-sourcing-java)

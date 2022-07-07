@@ -27,6 +27,12 @@
 * [Developing Transactional Microservices Using Aggregates, Event Sourcing and CQRS - Part 1](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-1-richardson/)
 * [Aggregate pattern](https://badia-kharroubi.gitbooks.io/microservices-architecture/content/patterns/tactical-patterns/aggregate-pattern.html)
 
+### Aggregator pattern
+* [Service Aggregator Pattern | Mehmet Ozkaya](https://medium.com/design-microservices-architecture-with-patterns/service-aggregator-pattern-e87561a47ac6)
+* [Aggregator Pattern](https://itabok.iasaglobal.org/aggregator-pattern/)
+* [Microservices Integration Aggregators](https://dzone.com/articles/microservices-integration-aggregators)
+* [Aggregator Microservices](https://java-design-patterns.com/patterns/aggregator-microservices/)
+
 ### Event Sourcing Pattern
 * [Event Sourcing Example & Explained in plain English](https://codeopinion.com/event-sourcing-example-explained-in-plain-english/)
 * [Event Sourcing | Videos | CodeOpinion](https://www.youtube.com/playlist?list=PLThyvG1mlMzkRKJnhzvxtSAbY8oxENLUQ)

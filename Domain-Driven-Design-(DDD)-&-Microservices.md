@@ -55,11 +55,9 @@
 * [Orchestration-based Saga on Serverless](https://github.com/Azure-Samples/saga-orchestration-serverless)
 * [choreography-saga-dotnet](https://github.com/GokGokalp/choreography-saga-dotnet)
 
-### Clean Architecture
+### Clean, Hexagonal and Onion Architecture
 * [Clean Architecture - ASP.NET Web API - Amichai Mantinband | Video](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)
 * [The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
-
-### Onion Architecture
 * [The Onion Architecture : part 1](https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/)
 * [How to Build Microservices Using Onion Architecture: Hands-On Experience](https://www.sam-solutions.com/blog/building-microservice-with-onion-architecture/#:~:text=The%20idea%20of%20the%20Onion,core%2C%20which%20is%20the%20domain.)
 
@@ -76,8 +74,11 @@
 ### Micro frontends
 * [Micro Frontends](https://martinfowler.com/articles/micro-frontends.html)
 
-### Websocket in microservices
+### Websocket server and angular client 
 * [Building a WebSocket Server in a Microservice Architecture](https://betterprogramming.pub/building-a-websocket-server-in-a-microservice-architecture-50c6c6432e2b)
+* [Spring Boot + Angular 8 + WebSocket Example Tutorial](https://www.javaguides.net/2019/06/spring-boot-angular-8-websocket-example-tutorial.html)
+* [STOMP Over WebSocket](http://jmesnil.net/stomp-websocket/doc/)
+* [Using WebSocket to build an interactive web application](https://spring.io/guides/gs/messaging-stomp-websocket/)
 
 ### Kafka message broker
 * [Using Apache Kafka with .NET](https://www.red-gate.com/simple-talk/development/dotnet-development/using-apache-kafka-with-net/)

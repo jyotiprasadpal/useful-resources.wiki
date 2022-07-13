@@ -52,6 +52,12 @@
 * [Secure Applications with OAuth2 and OpenID Connect in ASP.NET Core 5 – Complete Guide](https://procodeguide.com/programming/oauth2-and-openid-connect-in-aspnet-core/)
 * [ASP.NET Core Identity Series – OAuth 2.0, OpenID Connect & IdentityServer](https://chsakell.com/2019/03/11/asp-net-core-identity-series-oauth-2-0-openid-connect-identityserver/)
 * [An introduction to OpenID Connect in ASP.NET Core](https://andrewlock.net/an-introduction-to-openid-connect-in-asp-net-core/)
+https://www.youtube.com/watch?v=rTzlF-U9Y6Y
+https://www.youtube.com/watch?v=CPbvxxslDTU
+https://www.youtube.com/watch?v=3pZ3Nh8tgTE
+https://www.youtube.com/watch?v=0oBIgPaFYOg
+https://www.youtube.com/watch?v=TsH3BzIPzeU
+https://www.youtube.com/watch?v=O8sgkKRIZyo
 
 ### Repository and Unit of Work pattern:
 * [Video - Repository Pattern with C# and Entity Framework, Done Right | Mosh](https://www.youtube.com/watch?v=rtXpYpZdOzM)

@@ -55,6 +55,9 @@
 * [Orchestration-based Saga on Serverless](https://github.com/Azure-Samples/saga-orchestration-serverless)
 * [choreography-saga-dotnet](https://github.com/GokGokalp/choreography-saga-dotnet)
 
+### Architecture Patterns
+* [10 Best Software Architecture Patterns You Must Know About](https://www.favtuts.com/10-best-software-architecture-patterns-you-must-know-about/)
+
 ### Clean, Hexagonal and Onion Architecture
 * [Clean Architecture - ASP.NET Web API - Amichai Mantinband | Video](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)
 * [The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)

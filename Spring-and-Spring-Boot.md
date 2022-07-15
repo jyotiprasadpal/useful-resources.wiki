@@ -5,8 +5,10 @@
    
 - ### Video courses
      - [Spring Boot Quick Start | JavaBrains](https://www.youtube.com/watch?v=msXL2oDexqw&list=PLqq-6Pq4lTTbx8p2oCgcAQGQyqN8XeA1x)](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTbx8p2oCgcAQGQyqN8XeA1x)
+
 ### Spring Security  
 * [Spring Security Basics | JavaBrains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTYTEooakHchTGglSvkZAjnE)
+* [OAuth 2.0 and OpenID Connect (in plain English) | Youtube](https://www.youtube.com/watch?v=996OiexHze0)
 * [Angular 8 + Spring Boot: JWT Authentication with Spring Security example](https://www.bezkoder.com/angular-spring-boot-jwt-auth/) 
 * [Spring Boot OAuth2 Google Login Tutorial | youtube](https://www.youtube.com/watch?v=GNKxGHVD1Eg)
 * [Spring Boot OAuth2 Login with Google Example](https://www.codejava.net/frameworks/spring-boot/oauth2-login-with-google-example)

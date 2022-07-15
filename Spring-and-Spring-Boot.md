@@ -1,16 +1,18 @@
-   - ### Blogs/Artilces/Tutorials
+- ### Blogs/Articles/Tutorials     
      - [Spring Tutorial] | tutorialspoint(https://www.tutorialspoint.com/spring/)
      - [Spring Boot Tutorial | tutorialspoint](https://www.tutorialspoint.com/spring_boot/index.htm)
      - [Spring Boot Tutorial | javatpoint](https://www.javatpoint.com/spring-boot-tutorial)
    
+- ### Video courses
+     - [Spring Boot Quick Start | JavaBrains](https://www.youtube.com/watch?v=msXL2oDexqw&list=PLqq-6Pq4lTTbx8p2oCgcAQGQyqN8XeA1x)](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTbx8p2oCgcAQGQyqN8XeA1x)
 ### Spring Security  
+* [Spring Security Basics | JavaBrains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTYTEooakHchTGglSvkZAjnE)
 * [Angular 8 + Spring Boot: JWT Authentication with Spring Security example](https://www.bezkoder.com/angular-spring-boot-jwt-auth/) 
 * [Spring Boot OAuth2 Google Login Tutorial | youtube](https://www.youtube.com/watch?v=GNKxGHVD1Eg)
 * [Spring Boot OAuth2 Login with Google Example](https://www.codejava.net/frameworks/spring-boot/oauth2-login-with-google-example)
 * [Spring REST API + OAuth2 + Angular](https://www.baeldung.com/rest-api-spring-oauth2-angular)
   
-   - ### Video courses
-        
+
          
    - ### Books
 

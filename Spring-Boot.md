@@ -8,6 +8,8 @@
 * [Spring Boot Quick Start | JavaBrains](https://www.youtube.com/watch?v=msXL2oDexqw&list=PLqq-6Pq4lTTbx8p2oCgcAQGQyqN8XeA1x)
 * [Spring & Hibernate for Beginners (includes Spring Boot) | Udemy | Chad Darby](https://www.udemy.com/course/spring-hibernate-tutorial/)
 * [Introducing Spring Boot | Udemy](https://www.udemy.com/course/draft/760202/learn/lecture/4538362?start=0#overview)
+* [Deploy Java Spring Apps Online to Amazon Cloud (AWS) | Udemy | Chad Darby & Harinath](https://www.udemy.com/course/full-stack-angular-spring-boot-tutorial/)
+* [Full Stack: Angular and Java Spring Boot E-Commerce Website | Udemy | Chad Darby & Harinath](https://www.udemy.com/course/full-stack-angular-spring-boot-tutorial/)
 
 ### Spring Security  
 * [Spring Security Basics | JavaBrains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTYTEooakHchTGglSvkZAjnE)

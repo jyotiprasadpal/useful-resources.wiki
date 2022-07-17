@@ -19,7 +19,13 @@
      
 ### Video courses
 * [Data Structures and Algorithms: Deep Dive Using Java | Udemy](https://www.udemy.com/course/data-structures-and-algorithms-deep-dive-using-java/?LSNPUBID=JVFxdTr9V80&ranEAID=JVFxdTr9V80&ranMID=39197&ranSiteID=JVFxdTr9V80-QJKcMrc55VuXe3FIIYq4AQ&utm_medium=udemyads&utm_source=aff-campaign)
-              
+* [JavaScript Algorithms and Data Structures Masterclass | Udemy](https://www.udemy.com/course/js-algorithms-and-data-structures-masterclass/?LSNPUBID=JVFxdTr9V80&ranEAID=JVFxdTr9V80&ranMID=39197&ranSiteID=JVFxdTr9V80-GbYDSNPFjk333ryvFbSaKg&utm_medium=udemyads&utm_source=aff-campaign)
+* [Master the Coding Interview: Data Structures + Algorithms | Udemy | Andrei Neagoie](https://www.udemy.com/course/master-the-coding-interview-data-structures-algorithms/)](https://www.udemy.com/course/master-the-coding-interview-data-structures-algorithms/learn/lecture/12246362?start=0#overview)
+* [The Coding Interview Bootcamp: Algorithms + Data Structures | Udemy | Stephen Grider](https://www.udemy.com/course/coding-interview-bootcamp-algorithms-and-data-structure/)
+* [Practical Data Structures & Algorithms in Java + HW](https://www.udemy.com/course/practical-data-structures-algorithms-in-java/)
+* [Recursion, Backtracking and Dynamic Programming in Java](https://www.udemy.com/course/algorithmic-problems-in-java/)
+* [Advanced Algorithms (Graph Algorithms) in Java](https://www.udemy.com/course/advanced-algorithms-in-java/)
+             
    - ### Books
      - [Data Structures and Algorithms Made Easy in Java: Data Structure and Algorithmic Puzzles](https://www.amazon.in/Data-Structures-Algorithms-Made-Easy-ebook/dp/B01N32J05C/ref=sr_1_1?s=digital-text&ie=UTF8&qid=1549697476&sr=1-1&keywords=data+structures+and+algorithms+made+easy+in+java)
          

@@ -1,14 +1,16 @@
-   - ### Blogs/Artilces/Tutorials
-     - [Java Tutorial](https://www.tutorialspoint.com/java/)         
-     - [luv2code - Chad Darby](http://www.luv2code.com/)
+### Blogs/Artilces/Tutorials
+* [Java Tutorial](https://www.tutorialspoint.com/java/)         
+* [luv2code - Chad Darby](http://www.luv2code.com/)
+* [Guide to the Java 8 forEach | Baeldung](https://www.baeldung.com/foreach-java)
+
          
-   - ### Video courses
+### Video courses
         
          
-   - ### Books
-     - [Core Java Volume I--Fundamentals - Cay S. Horstmann](https://www.amazon.com/Core-Java-I--Fundamentals-10th/dp/0134177304/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1453087521&sr=1-1&keywords=core+java&linkCode=sl1&tag=luv2code-20&linkId=6713661f03fe019a58dd60877819b8e6)
-     - [Core Java, Volume II--Advanced Features - Cay S. Horstmann](https://www.amazon.com/Core-Java-II--Advanced-Features-9th/dp/013708160X/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1453087563&sr=1-1&keywords=core+java+volume+ii&linkCode=sl1&tag=luv2code-20&linkId=dbaa37937d0a9a37dde4fb12d176e531)
-     - [Java Concurrency in Practice - Brian Goetz](https://www.amazon.com/Java-Concurrency-Practice-Brian-Goetz/dp/0321349601/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1453086702&sr=1-1&keywords=java+concurrency&linkCode=sl1&tag=luv2code-20&linkId=ea2d7fe7e39d5125d5302517c5d72c15)
+### Books
+* [Core Java Volume I--Fundamentals - Cay S. Horstmann](https://www.amazon.com/Core-Java-I--Fundamentals-10th/dp/0134177304/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1453087521&sr=1-1&keywords=core+java&linkCode=sl1&tag=luv2code-20&linkId=6713661f03fe019a58dd60877819b8e6)
+* [Core Java, Volume II--Advanced Features - Cay S. Horstmann](https://www.amazon.com/Core-Java-II--Advanced-Features-9th/dp/013708160X/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1453087563&sr=1-1&keywords=core+java+volume+ii&linkCode=sl1&tag=luv2code-20&linkId=dbaa37937d0a9a37dde4fb12d176e531)
+* [Java Concurrency in Practice - Brian Goetz](https://www.amazon.com/Java-Concurrency-Practice-Brian-Goetz/dp/0321349601/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1453086702&sr=1-1&keywords=java+concurrency&linkCode=sl1&tag=luv2code-20&linkId=ea2d7fe7e39d5125d5302517c5d72c15)
 
-# Questions
+### Questions
 What is the use of .class file?

@@ -1,5 +1,5 @@
 ### Blogs/Articles/Tutorials     
-* [Spring Tutorial] | tutorialspoint(https://www.tutorialspoint.com/spring/)
+* [Spring Tutorial] | tutorialspoint](https://www.tutorialspoint.com/spring/)
 * [Spring Boot Tutorial | tutorialspoint](https://www.tutorialspoint.com/spring_boot/index.htm)
 * [Spring Boot Tutorial | javatpoint](https://www.javatpoint.com/spring-boot-tutorial)
    

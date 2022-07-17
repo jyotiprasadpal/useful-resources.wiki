@@ -14,9 +14,13 @@
 * [Spring Boot OAuth2 Login with Google Example](https://www.codejava.net/frameworks/spring-boot/oauth2-login-with-google-example)
 * [Spring REST API + OAuth2 + Angular](https://www.baeldung.com/rest-api-spring-oauth2-angular)
   
+### Spring JPA
+* [Joining Tables With Spring Data JPA Specifications | Baeldung](https://www.baeldung.com/spring-jpa-joining-tables)
 
-         
-   - ### Books
+### Embedded in-memory database
+* [Getting Started With Apache Derby | Baeldung](https://www.baeldung.com/java-apache-derby)
+        
+### Books
 
 # Questions
 What are the advantages of spring boot over using spring?

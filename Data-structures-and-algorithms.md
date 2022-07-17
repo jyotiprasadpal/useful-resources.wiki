@@ -17,7 +17,9 @@
      
      Backtracking
      
-   - ### Video courses              
+### Video courses
+* [Data Structures and Algorithms: Deep Dive Using Java | Udemy](https://www.udemy.com/course/data-structures-and-algorithms-deep-dive-using-java/?LSNPUBID=JVFxdTr9V80&ranEAID=JVFxdTr9V80&ranMID=39197&ranSiteID=JVFxdTr9V80-QJKcMrc55VuXe3FIIYq4AQ&utm_medium=udemyads&utm_source=aff-campaign)
+              
    - ### Books
      - [Data Structures and Algorithms Made Easy in Java: Data Structure and Algorithmic Puzzles](https://www.amazon.in/Data-Structures-Algorithms-Made-Easy-ebook/dp/B01N32J05C/ref=sr_1_1?s=digital-text&ie=UTF8&qid=1549697476&sr=1-1&keywords=data+structures+and+algorithms+made+easy+in+java)
          

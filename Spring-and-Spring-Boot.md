@@ -1,10 +1,10 @@
-- ### Blogs/Articles/Tutorials     
-     - [Spring Tutorial] | tutorialspoint(https://www.tutorialspoint.com/spring/)
-     - [Spring Boot Tutorial | tutorialspoint](https://www.tutorialspoint.com/spring_boot/index.htm)
-     - [Spring Boot Tutorial | javatpoint](https://www.javatpoint.com/spring-boot-tutorial)
+### Blogs/Articles/Tutorials     
+* [Spring Tutorial] | tutorialspoint(https://www.tutorialspoint.com/spring/)
+* [Spring Boot Tutorial | tutorialspoint](https://www.tutorialspoint.com/spring_boot/index.htm)
+* [Spring Boot Tutorial | javatpoint](https://www.javatpoint.com/spring-boot-tutorial)
    
-- ### Video courses
-     - [Spring Boot Quick Start | JavaBrains](https://www.youtube.com/watch?v=msXL2oDexqw&list=PLqq-6Pq4lTTbx8p2oCgcAQGQyqN8XeA1x)](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTbx8p2oCgcAQGQyqN8XeA1x)
+### Video courses
+* [Spring Boot Quick Start | JavaBrains](https://www.youtube.com/watch?v=msXL2oDexqw&list=PLqq-6Pq4lTTbx8p2oCgcAQGQyqN8XeA1x)
 
 ### Spring Security  
 * [Spring Security Basics | JavaBrains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTYTEooakHchTGglSvkZAjnE)

@@ -13,4 +13,5 @@
 * [Java Concurrency in Practice - Brian Goetz](https://www.amazon.com/Java-Concurrency-Practice-Brian-Goetz/dp/0321349601/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1453086702&sr=1-1&keywords=java+concurrency&linkCode=sl1&tag=luv2code-20&linkId=ea2d7fe7e39d5125d5302517c5d72c15)
 
 ### Questions
+* [Top 70+ Core Java Interview Questions Answered for Freshers and Experienced in 2022 | simplilearn](https://www.simplilearn.com/tutorials/java-tutorial/java-interview-questions)
 What is the use of .class file?

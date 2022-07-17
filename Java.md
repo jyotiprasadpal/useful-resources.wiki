@@ -2,10 +2,10 @@
 * [Java Tutorial](https://www.tutorialspoint.com/java/)         
 * [luv2code - Chad Darby](http://www.luv2code.com/)
 * [Guide to the Java 8 forEach | Baeldung](https://www.baeldung.com/foreach-java)
-
          
 ### Video courses
-        
+* [Java Programming Masterclass covering Java 11 & Java 17 | Udemy | Team Buchalka](https://www.udemy.com/course/java-the-complete-java-developer-course/)
+* [Maven Crash Course | Udemy | Bharath Thippireddy ](https://www.udemy.com/course/mavencrashcourse/)    
          
 ### Books
 * [Core Java Volume I--Fundamentals - Cay S. Horstmann](https://www.amazon.com/Core-Java-I--Fundamentals-10th/dp/0134177304/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1453087521&sr=1-1&keywords=core+java&linkCode=sl1&tag=luv2code-20&linkId=6713661f03fe019a58dd60877819b8e6)

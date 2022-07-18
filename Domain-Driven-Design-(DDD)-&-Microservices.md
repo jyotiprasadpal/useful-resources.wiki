@@ -75,6 +75,7 @@
 ### Retry & Circuit Breaker Patterns
 * [Implement the Circuit Breaker pattern](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/implement-circuit-breaker-pattern)
 * [Retry & Circuit Breaker Patterns in C# with Polly](https://medium.com/@therealjordanlee/retry-circuit-breaker-patterns-in-c-with-polly-9aa24c5fe23a)
+* [C# – How to use Polly to do retries](https://makolyte.com/csharp-how-to-use-polly-to-do-retries/)
 * [C# – Circuit breaker with Polly](https://makolyte.com/csharp-circuit-breaker-with-polly/)
 * [How To Integrate Circuit Breaker And Retry In A Spring Boot Application Using Resilience4J | youtube](https://www.youtube.com/watch?v=RZFJLeHf5kw)
 * [Circuit Breaker And Retry with Spring Cloud Resiliance4j](https://refactorfirst.com/spring-cloud-resiliance4j-circuitbreaker-and-retry.html)

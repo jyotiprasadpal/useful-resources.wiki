@@ -7,6 +7,13 @@
 * https://www.dotnetcurry.com/microsoft-azure/microservices-architecture
 * https://docs.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/microservice-application-design
 
+### Videos
+* [Microservices: Clean Architecture, DDD, SAGA, Outbox & Kafka | Udemy | Ali Gelenler](https://www.udemy.com/course/microservices-clean-architecture-ddd-saga-outbox-kafka-kubernetes/)
+* [Spring Boot Microservices Level 1: Communication and Discovery | Youtube | Java Brains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTZSKAFG6aCDVDP86Qx4lNas)
+* [Spring Boot Microservices Level 2: Fault Tolerance and Resilience | Youtube | Java Brains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTbXZY_elyGv7IkKrfkSrX5e)
+* [Spring Boot Microservices Level 3: Microservice configuration | Youtube | Java Brains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTaoaVoQVfRJPqvNTCjcTvJB)
+* [Top 25 Microservice Interview Questions Answered - Java Brains | Youtube](https://www.youtube.com/watch?v=o36vWQCRrp0&t=21s)
+
 ### Books
 * [5 best books](https://towardsdatascience.com/5-best-microservices-book-db981ef9c433)
 * [Microservices book - Saw Newman](https://learning.oreilly.com/library/view/building-microservices-2nd/9781492034018/ch02.html#idm45112649291336)
@@ -68,6 +75,8 @@
 * [Implement the Circuit Breaker pattern](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/implement-circuit-breaker-pattern)
 * [Retry & Circuit Breaker Patterns in C# with Polly](https://medium.com/@therealjordanlee/retry-circuit-breaker-patterns-in-c-with-polly-9aa24c5fe23a)
 * [C# – Circuit breaker with Polly](https://makolyte.com/csharp-circuit-breaker-with-polly/)
+* [How To Integrate Circuit Breaker And Retry In A Spring Boot Application Using Resilience4J | youtube](https://www.youtube.com/watch?v=RZFJLeHf5kw)
+* [Circuit Breaker And Retry with Spring Cloud Resiliance4j](https://refactorfirst.com/spring-cloud-resiliance4j-circuitbreaker-and-retry.html)
 
 ### Twelve-Factor Methodology
 * [The Twelve-Factor App](https://12factor.net/)

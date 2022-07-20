@@ -22,6 +22,10 @@
 ### Spring JPA
 * [Joining Tables With Spring Data JPA Specifications | Baeldung](https://www.baeldung.com/spring-jpa-joining-tables)
 
+### Swagger
+* [How to add Swagger to Spring Boot - Brain Bytes | Youtube](https://www.youtube.com/watch?v=gduKpLW_vdY&t=544s)
+* [How to configure Swagger in Spring Boot - Brain Bytes | Youtube](https://www.youtube.com/watch?v=8s9I1G4tXhA)
+
 ### Embedded in-memory database
 * [Getting Started With Apache Derby | Baeldung](https://www.baeldung.com/java-apache-derby)
         

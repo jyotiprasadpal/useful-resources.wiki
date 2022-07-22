@@ -14,4 +14,7 @@
 
 ### Questions
 * [Top 70+ Core Java Interview Questions Answered for Freshers and Experienced in 2022 | simplilearn](https://www.simplilearn.com/tutorials/java-tutorial/java-interview-questions)
-What is the use of .class file?
+* [50 Senior Java Developer Interview Questions (ANSWERED) To Know](https://www.fullstack.cafe/blog/senior-java-developer-interview-questions)
+
+
+* What is the use of .class file?

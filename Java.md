@@ -1,4 +1,6 @@
 ### Blogs/Artilces/Tutorials
+* [The Java™ Tutorials | Oracle](https://docs.oracle.com/javase/tutorial/index.html)
+* [Lesson: Concurrency | Oracle](https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html)
 * [Java Tutorial](https://www.tutorialspoint.com/java/)         
 * [luv2code - Chad Darby](http://www.luv2code.com/)
 * [Guide to the Java 8 forEach | Baeldung](https://www.baeldung.com/foreach-java)

@@ -19,5 +19,49 @@
 * [Top 70+ Core Java Interview Questions Answered for Freshers and Experienced in 2022 | simplilearn](https://www.simplilearn.com/tutorials/java-tutorial/java-interview-questions)
 * [50 Senior Java Developer Interview Questions (ANSWERED) To Know](https://www.fullstack.cafe/blog/senior-java-developer-interview-questions)
 
+### Java basics
+If we don't override hashCode and override only equals then what happen.
+reference types and value types
 
-* What is the use of .class file?
+### Arrays
+Variable Args in Java
+Variable Array In java
+
+### Strings
+Why String in immutable?
+What is the minimum iteration needed to reverse the String - String Swap.
+String permutations and combinations example "abcde" create possible P & C
+
+### OOPS concepts
+* Can we have private constructors? What are the uses of private constructors?
+  Like any method we can provide access specifier to the constructor. If it’s made private, then it can only be accessed inside the class. There are 
+  various scenarios where we can use private constructors. The major ones are
+Internal Constructor chaining
+Singleton class design pattern
+
+### Generics
+generic vs Inheritance
+Why Generics
+
+### Collections
+Number addition and subtraction in parallel streams
+Methods in streams
+2 level sorting in java
+How to create a Ordered HashSet - LinkedHashSet
+Linked List vs Array 
+How to create your own concurrentHashMap
+Implement hashtable/HashMap in java
+bracket Problem in java - Stack
+
+### Concurrency
+Reentrantlock - Java 8
+BlockingQueue and Semaphores
+2 thread of same object accessing same non static method (synchronized).
+
+### Lambda and functional & reactive programming
+Reactive programming
+
+### Garbage collections
+Garbage collector type and details
+How Mark and Sweep works
+Parts of Heap Memory (JVM Architecture)

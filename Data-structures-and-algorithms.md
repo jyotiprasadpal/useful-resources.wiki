@@ -49,6 +49,11 @@ Backtracking
 #### Reverse a string
 #### Is recursion good or bad?
 https://stackoverflow.com/questions/41469031/is-recursion-a-bad-practice-in-general
+#### Find all permutations of a string.
+https://www.geeksforgeeks.org/print-all-permutations-of-a-string-in-java/
+#### Find the first non-repeating element in a given array of integers.
+https://www.geeksforgeeks.org/non-repeating-element/?ref=lbp
+#### Find the kth largest element in a given array of integers.
 
 #### Design a hashtable, linkedlist and make them iterable so that one can use foreach in C# and for-of loop construct.
 * https://levelup.gitconnected.com/leetcode-706-design-hashmap-march-leetcoding-challenge-2021-fdae1a4adbc?gi=fad43ca9391

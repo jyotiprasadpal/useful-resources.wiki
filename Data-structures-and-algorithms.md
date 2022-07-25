@@ -1,23 +1,30 @@
-   - ### Blogs/Artilces/Tutorials
-     Divide and Conquer
-     - [Divide and Conquer - geeksforgeeks](https://www.geeksforgeeks.org/divide-and-conquer-algorithm-introduction/)
+### Blogs/Articles/Tutorials
+* [Hashing Tutorials | GeeksforGeeks | Youtube](https://www.youtube.com/playlist?list=PLqM7alHXFySGwXaessYMemAnITqlZdZVE)
+
+Divide and Conquer
+* [Divide and Conquer - geeksforgeeks](https://www.geeksforgeeks.org/divide-and-conquer-algorithm-introduction/)
+    
+Recursion
+* [Recursion | leetcode](https://leetcode.com/explore/learn/card/recursion-i/)
+* [Become Master In Recursion | leetcode](https://leetcode.com/discuss/study-guide/1733447/Become-Master-In-Recursion)
+
+Dynamic programming
+* [Dynamic Programming - geeksforgeeks](https://www.geeksforgeeks.org/overlapping-subproblems-property-in-dynamic-programming-dp-1/)
      
-     Dynamic programming
-     - [Dynamic Programming - geeksforgeeks](https://www.geeksforgeeks.org/overlapping-subproblems-property-in-dynamic-programming-dp-1/)
+Greedy algorithms
+* [Greedy Algorithms - geeksforgeeks](https://www.geeksforgeeks.org/greedy-algorithms/)
      
-     Greedy algorithms
-     - [Greedy Algorithms - geeksforgeeks](https://www.geeksforgeeks.org/greedy-algorithms/)
-     
-     Two pointer technique
-     - [Two pointer technique - leetcode](https://leetcode.com/articles/two-pointer-technique/)
-     - [Two pointer technique - geeksforgeeks](https://www.geeksforgeeks.org/two-pointers-technique/)
-     - [Two pointer technique - hackerrank](https://www.hackerrank.com/challenges/pairs/topics)
+Two pointer technique
+* [Two pointer technique - leetcode](https://leetcode.com/articles/two-pointer-technique/)
+* [Two pointer technique - geeksforgeeks](https://www.geeksforgeeks.org/two-pointers-technique/)
+* [Two pointer technique - hackerrank](https://www.hackerrank.com/challenges/pairs/topics)
          
-     Frequency counter technique
+Frequency counter technique
      
-     Backtracking
+Backtracking
      
 ### Video courses
+* [Aditya Verma | Youtube](https://www.youtube.com/c/AdityaVermaTheProgrammingLord/playlists?app=desktop)
 * [Data Structures and Algorithms: Deep Dive Using Java | Udemy](https://www.udemy.com/course/data-structures-and-algorithms-deep-dive-using-java/?LSNPUBID=JVFxdTr9V80&ranEAID=JVFxdTr9V80&ranMID=39197&ranSiteID=JVFxdTr9V80-QJKcMrc55VuXe3FIIYq4AQ&utm_medium=udemyads&utm_source=aff-campaign)
 * [JavaScript Algorithms and Data Structures Masterclass | Udemy](https://www.udemy.com/course/js-algorithms-and-data-structures-masterclass/?LSNPUBID=JVFxdTr9V80&ranEAID=JVFxdTr9V80&ranMID=39197&ranSiteID=JVFxdTr9V80-GbYDSNPFjk333ryvFbSaKg&utm_medium=udemyads&utm_source=aff-campaign)
 * [Master the Coding Interview: Data Structures + Algorithms | Udemy | Andrei Neagoie](https://www.udemy.com/course/master-the-coding-interview-data-structures-algorithms/learn/lecture/12246362?start=0#overview)

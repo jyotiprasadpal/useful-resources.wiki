@@ -51,5 +51,5 @@ Backtracking
 https://stackoverflow.com/questions/41469031/is-recursion-a-bad-practice-in-general
 
 #### Design a hashtable, linkedlist and make them iterable so that one can use foreach in C# and for-of loop construct.
-https://levelup.gitconnected.com/leetcode-706-design-hashmap-march-leetcoding-challenge-2021-fdae1a4adbc?gi=fad43ca9391
-https://www.codingninjas.com/codestudio/library/implementation-of-hashmap
+* https://levelup.gitconnected.com/leetcode-706-design-hashmap-march-leetcoding-challenge-2021-fdae1a4adbc?gi=fad43ca9391
+* https://www.codingninjas.com/codestudio/library/implementation-of-hashmap

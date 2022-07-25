@@ -4,7 +4,10 @@
 * [Java Tutorial](https://www.tutorialspoint.com/java/)         
 * [luv2code - Chad Darby](http://www.luv2code.com/)
 * [Guide to the Java 8 forEach | Baeldung](https://www.baeldung.com/foreach-java)
-         
+
+### Garbage collection
+* [Java Garbage Collection Basics](https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html)
+    
 ### Video courses
 * [Java Programming Masterclass covering Java 11 & Java 17 | Udemy | Team Buchalka](https://www.udemy.com/course/java-the-complete-java-developer-course/)
 * [Maven Crash Course | Udemy | Bharath Thippireddy ](https://www.udemy.com/course/mavencrashcourse/)    

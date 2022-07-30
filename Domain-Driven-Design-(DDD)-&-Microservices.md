@@ -13,6 +13,7 @@
 * [Spring Boot Microservices Level 1: Communication and Discovery | Youtube | Java Brains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTZSKAFG6aCDVDP86Qx4lNas)
 * [Spring Boot Microservices Level 2: Fault Tolerance and Resilience | Youtube | Java Brains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTbXZY_elyGv7IkKrfkSrX5e)
 * [Spring Boot Microservices Level 3: Microservice configuration | Youtube | Java Brains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTaoaVoQVfRJPqvNTCjcTvJB)
+* [Microservices using SpringBoot | Full Example | Youtube](https://www.youtube.com/watch?v=BnknNTN8icw)
 * [Top 25 Microservice Interview Questions Answered - Java Brains | Youtube](https://www.youtube.com/watch?v=o36vWQCRrp0&t=21s)
 
 ### Books
@@ -30,6 +31,55 @@
 * [BoundedContext](https://martinfowler.com/bliki/BoundedContext.html)
 * [Domain, Subdomain, Bounded Context, Problem/Solution Space in DDD: Clearly Defined](https://medium.com/nick-tune-tech-strategy-blog/domains-subdomain-problem-solution-space-in-ddd-clearly-defined-e0b49c7b586c)
 
+### Application architecture patterns - Clean, Hexagonal and Onion Architecture
+* [Clean Architecture - ASP.NET Web API - Amichai Mantinband | Video](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)
+* [The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+* [The Onion Architecture : part 1](https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/)
+* [How to Build Microservices Using Onion Architecture: Hands-On Experience](https://www.sam-solutions.com/blog/building-microservice-with-onion-architecture/#:~:text=The%20idea%20of%20the%20Onion,core%2C%20which%20is%20the%20domain.)
+* [10 Best Software Architecture Patterns You Must Know About](https://www.favtuts.com/10-best-software-architecture-patterns-you-must-know-about/)
+
+### Decomposition
+
+### Data management
+#### Transactional patterns
+* [Pattern: Saga](https://microservices.io/patterns/data/saga.html)
+* [Distributed Transaction in C# Microservices using SAGA Pattern](https://www.c-sharpcorner.com/article/distributed-transaction-in-c-sharp-microservices-using-saga-pattern/)
+* [Distributed Transactions Manager | Github](https://github.com/dtm-labs/dtm)
+* [Orchestration-based Saga on Serverless](https://github.com/Azure-Samples/saga-orchestration-serverless)
+* [choreography-saga-dotnet](https://github.com/GokGokalp/choreography-saga-dotnet)
+
+#### Event Sourcing Pattern
+* [Event Sourcing Example & Explained in plain English](https://codeopinion.com/event-sourcing-example-explained-in-plain-english/)
+* [Event Sourcing | Videos | CodeOpinion](https://www.youtube.com/playlist?list=PLThyvG1mlMzkRKJnhzvxtSAbY8oxENLUQ)
+* [Event Sourcing with Examples in Node.js](https://blog.risingstack.com/event-sourcing-with-examples-node-js-at-scale/#:~:text=Good%20examples%20for%20Event%20Sourcing,and%20events%20are%20your%20commits.)
+* [Event Sourcing Pattern in Microservices Architectures](https://medium.com/design-microservices-architecture-with-patterns/event-sourcing-pattern-in-microservices-architectures-e72bf0fc9274)
+* [CQRS and Event Sourcing in Java| baeldung.com](https://www.baeldung.com/cqrs-event-sourcing-java)
+* [Event Sourcing | Martin Fowler](https://martinfowler.com/eaaDev/EventSourcing.html)
+
+#### CQRS
+* [CQRS](https://martinfowler.com/bliki/CQRS.html)
+* [Architectural Microservices Patterns: SAGA, Outbox and CQRS with Kafka | Ali Gelenler](https://medium.com/@ali.gelenler/architectural-microservices-patterns-saga-outbox-and-cqrs-with-kafka-25469d75c18c)
+* [CQRS Pattern Using MediatR In .NET 5](https://www.c-sharpcorner.com/article/cqrs-pattern-using-mediatr-in-net-5/)
+* [Make a real-time query across multiple microservices using Kafka](https://medium.com/nerd-for-tech/make-a-real-time-query-across-multiple-microservices-using-kafka-ecd46d651acd)
+* [Microservices With CQRS and Event Sourcing](https://dzone.com/articles/microservices-with-cqrs-and-event-sourcing)
+
+### Deployment patterns
+
+### External API
+
+### Service discovery
+
+### Reliability - Retry & Circuit Breaker Patterns
+* [Implement the Circuit Breaker pattern](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/implement-circuit-breaker-pattern)
+* [Retry & Circuit Breaker Patterns in C# with Polly](https://medium.com/@therealjordanlee/retry-circuit-breaker-patterns-in-c-with-polly-9aa24c5fe23a)
+* [C# – How to use Polly to do retries](https://makolyte.com/csharp-how-to-use-polly-to-do-retries/)
+* [C# – Circuit breaker with Polly](https://makolyte.com/csharp-circuit-breaker-with-polly/)
+* [How To Integrate Circuit Breaker And Retry In A Spring Boot Application Using Resilience4J | youtube](https://www.youtube.com/watch?v=RZFJLeHf5kw)
+* [Circuit Breaker And Retry with Spring Cloud Resiliance4j](https://refactorfirst.com/spring-cloud-resiliance4j-circuitbreaker-and-retry.html)
+
+### Security
+
+
 ### Aggregate Pattern
 * [Why Your Microservices Architecture Needs Aggregates](https://betterprogramming.pub/why-your-microservices-architecture-needs-aggregates-342b16dd9b6d)
 * [Developing Transactional Microservices Using Aggregates, Event Sourcing and CQRS - Part 1](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-1-richardson/)
@@ -41,45 +91,6 @@
 * [Microservices Integration Aggregators](https://dzone.com/articles/microservices-integration-aggregators)
 * [Aggregator Microservices](https://java-design-patterns.com/patterns/aggregator-microservices/)
 
-### Event Sourcing Pattern
-* [Event Sourcing Example & Explained in plain English](https://codeopinion.com/event-sourcing-example-explained-in-plain-english/)
-* [Event Sourcing | Videos | CodeOpinion](https://www.youtube.com/playlist?list=PLThyvG1mlMzkRKJnhzvxtSAbY8oxENLUQ)
-* [Event Sourcing with Examples in Node.js](https://blog.risingstack.com/event-sourcing-with-examples-node-js-at-scale/#:~:text=Good%20examples%20for%20Event%20Sourcing,and%20events%20are%20your%20commits.)
-* [Event Sourcing Pattern in Microservices Architectures](https://medium.com/design-microservices-architecture-with-patterns/event-sourcing-pattern-in-microservices-architectures-e72bf0fc9274)
-* [CQRS and Event Sourcing in Java| baeldung.com](https://www.baeldung.com/cqrs-event-sourcing-java)
-* [Event Sourcing | Martin Fowler](https://martinfowler.com/eaaDev/EventSourcing.html)
-
-### CQRS
-* [CQRS](https://martinfowler.com/bliki/CQRS.html)
-* [Architectural Microservices Patterns: SAGA, Outbox and CQRS with Kafka | Ali Gelenler](https://medium.com/@ali.gelenler/architectural-microservices-patterns-saga-outbox-and-cqrs-with-kafka-25469d75c18c)
-* [CQRS Pattern Using MediatR In .NET 5](https://www.c-sharpcorner.com/article/cqrs-pattern-using-mediatr-in-net-5/)
-* [Make a real-time query across multiple microservices using Kafka](https://medium.com/nerd-for-tech/make-a-real-time-query-across-multiple-microservices-using-kafka-ecd46d651acd)
-* [Microservices With CQRS and Event Sourcing](https://dzone.com/articles/microservices-with-cqrs-and-event-sourcing)
-
-### Transactional patterns
-* [Pattern: Saga](https://microservices.io/patterns/data/saga.html)
-* [Distributed Transaction in C# Microservices using SAGA Pattern](https://www.c-sharpcorner.com/article/distributed-transaction-in-c-sharp-microservices-using-saga-pattern/)
-* [Distributed Transactions Manager | Github](https://github.com/dtm-labs/dtm)
-* [Orchestration-based Saga on Serverless](https://github.com/Azure-Samples/saga-orchestration-serverless)
-* [choreography-saga-dotnet](https://github.com/GokGokalp/choreography-saga-dotnet)
-
-### Architecture Patterns
-* [10 Best Software Architecture Patterns You Must Know About](https://www.favtuts.com/10-best-software-architecture-patterns-you-must-know-about/)
-
-### Clean, Hexagonal and Onion Architecture
-* [Clean Architecture - ASP.NET Web API - Amichai Mantinband | Video](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)
-* [The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
-* [The Onion Architecture : part 1](https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/)
-* [How to Build Microservices Using Onion Architecture: Hands-On Experience](https://www.sam-solutions.com/blog/building-microservice-with-onion-architecture/#:~:text=The%20idea%20of%20the%20Onion,core%2C%20which%20is%20the%20domain.)
-
-### Retry & Circuit Breaker Patterns
-* [Implement the Circuit Breaker pattern](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/implement-circuit-breaker-pattern)
-* [Retry & Circuit Breaker Patterns in C# with Polly](https://medium.com/@therealjordanlee/retry-circuit-breaker-patterns-in-c-with-polly-9aa24c5fe23a)
-* [C# – How to use Polly to do retries](https://makolyte.com/csharp-how-to-use-polly-to-do-retries/)
-* [C# – Circuit breaker with Polly](https://makolyte.com/csharp-circuit-breaker-with-polly/)
-* [How To Integrate Circuit Breaker And Retry In A Spring Boot Application Using Resilience4J | youtube](https://www.youtube.com/watch?v=RZFJLeHf5kw)
-* [Circuit Breaker And Retry with Spring Cloud Resiliance4j](https://refactorfirst.com/spring-cloud-resiliance4j-circuitbreaker-and-retry.html)
-
 ### Twelve-Factor Methodology
 * [The Twelve-Factor App](https://12factor.net/)
 * [Twelve-Factor Methodology in a Spring Boot Microservice](https://www.baeldung.com/spring-boot-12-factor)
@@ -87,6 +98,9 @@
 
 ### Micro frontends
 * [Micro Frontends](https://martinfowler.com/articles/micro-frontends.html)
+* [How To Implement Micro-Frontend Architecture With Angular](https://medium.com/bb-tutorials-and-thoughts/how-to-implement-micro-frontend-architecture-with-angular-e6828a0a049c)
+* [Cross micro frontends communication](https://dev.to/luistak/cross-micro-frontends-communication-30m3)
+* [What is monorepo? (and should you use it?)](https://semaphoreci.com/blog/what-is-monorepo#:~:text=A%20monorepo%20is%20a%20version,Monorepos%20can%20reach%20colossal%20sizes.)
 
 ### Websocket server and angular client 
 * [Building a WebSocket Server in a Microservice Architecture](https://betterprogramming.pub/building-a-websocket-server-in-a-microservice-architecture-50c6c6432e2b)

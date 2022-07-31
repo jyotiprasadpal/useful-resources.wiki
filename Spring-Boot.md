@@ -18,6 +18,8 @@
 * [Spring Boot OAuth2 Google Login Tutorial | youtube](https://www.youtube.com/watch?v=GNKxGHVD1Eg)
 * [Spring Boot OAuth2 Login with Google Example](https://www.codejava.net/frameworks/spring-boot/oauth2-login-with-google-example)
 * [Spring REST API + OAuth2 + Angular](https://www.baeldung.com/rest-api-spring-oauth2-angular)
+* [OAuth 2 Introduction](https://www.techgeeknext.com/spring-boot-security/oauth2-introduction)
+* [OAuth2 - Google Authorization Server](https://www.techgeeknext.com/spring-boot-security/google-oauth2)
   
 ### Spring JPA
 * [Joining Tables With Spring Data JPA Specifications | Baeldung](https://www.baeldung.com/spring-jpa-joining-tables)

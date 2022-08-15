@@ -42,6 +42,7 @@
 * [Java Interview Questions|interviewbit](https://www.interviewbit.com/java-interview-questions/)
 * [300 Core Java Interview Questions | Set 1 | javatpoint](https://www.javatpoint.com/corejava-interview-questions)
 * [Top Core Java Interview Questions for Freshers and Experienced in 2022 | edureka](https://www.edureka.co/blog/interview-questions/java-interview-questions/)
+* [Java Interview Questions| Learn code with Durgesh](https://www.youtube.com/watch?v=hbXpzOER270&list=PL0zysOflRCen9SPmMO2XN1I2S9m96G_dx)
 
 ### Java basics
 If we don't override hashCode and override only equals then what happen.

@@ -5,8 +5,24 @@
 * [luv2code - Chad Darby](http://www.luv2code.com/)
 * [Guide to the Java 8 forEach | Baeldung](https://www.baeldung.com/foreach-java)
 
+### Strings
+
+### Exception Handling
+* [Java Exception Handling in one Video | Learn Exception Handling in one video | Hindi | Learn Code With Durgesh](https://www.youtube.com/watch?v=XwbNGtvJsOA&t=1518s)
+
+### Collections
+* [Collection Framework Basics in One Video | Hindi | Learn Code With Durgesh](https://www.youtube.com/watch?v=BMzp_U6IkoY)
+
+### Lambda expressions
+* [Master Lambda Expression in one Video | Learn Lambda Expression in one video step by step in Hindi |Learn Code With Durgesh](https://www.youtube.com/watch?v=tCwg16PUZyo)
+
+### Streams
+* [Master Stream API | Java Stream API in one video | All basics step by step in Hindi |Learn Code With Durgesh](https://www.youtube.com/watch?v=CwOfjXPL6-Q)
+
 ### Garbage collection
 * [Java Garbage Collection Basics](https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html)
+* [Garbage Collection Interview Questions and Answers in Java | With Live Demo | Code Decode | youtube](https://www.youtube.com/watch?v=EeRFOVMf7rE)
+* [Garbage Collection Interview Questions and Answers in Java - Part 2 | Fresher + Exp (With Live Demo) | youtube](https://www.youtube.com/watch?v=bu12JCTeWOo&t=21s)
     
 ### Video courses
 * [Java Programming Masterclass covering Java 11 & Java 17 | Udemy | Team Buchalka](https://www.udemy.com/course/java-the-complete-java-developer-course/)
@@ -21,6 +37,9 @@
 ### Questions
 * [Top 70+ Core Java Interview Questions Answered for Freshers and Experienced in 2022 | simplilearn](https://www.simplilearn.com/tutorials/java-tutorial/java-interview-questions)
 * [50 Senior Java Developer Interview Questions (ANSWERED) To Know](https://www.fullstack.cafe/blog/senior-java-developer-interview-questions)
+* [Java Interview Questions|interviewbit](https://www.interviewbit.com/java-interview-questions/)
+* [300 Core Java Interview Questions | Set 1 | javatpoint](https://www.javatpoint.com/corejava-interview-questions)
+* [Top Core Java Interview Questions for Freshers and Experienced in 2022 | edureka](https://www.edureka.co/blog/interview-questions/java-interview-questions/)
 
 ### Java basics
 If we don't override hashCode and override only equals then what happen.

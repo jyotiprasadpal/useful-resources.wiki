@@ -17,12 +17,15 @@
 * [Java Concurrency in Practice - Brian Goetz](https://www.amazon.com/Java-Concurrency-Practice-Brian-Goetz/dp/0321349601/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1453086702&sr=1-1&keywords=java+concurrency&linkCode=sl1&tag=luv2code-20&linkId=ea2d7fe7e39d5125d5302517c5d72c15)
 
 ### Strings
+* [What is the concept of String Pool in java? | edureka](https://www.edureka.co/blog/java-string-pool/)
 
 ### Exception Handling
 * [Java Exception Handling in one Video | Learn Exception Handling in one video | Hindi | Learn Code With Durgesh](https://www.youtube.com/watch?v=XwbNGtvJsOA&t=1518s)
 
 ### Collections
 * [Collection Framework Basics in One Video | Hindi | Learn Code With Durgesh](https://www.youtube.com/watch?v=BMzp_U6IkoY)
+* [Internal Working of HashMap in Java | geeksforgeeks](https://www.geeksforgeeks.org/internal-working-of-hashmap-java/)
+* [Comparable vs Comparator in Java | geeksforgeeks](https://www.geeksforgeeks.org/comparable-vs-comparator-in-java/)
 
 ### Lambda expressions
 * [Master Lambda Expression in one Video | Learn Lambda Expression in one video step by step in Hindi |Learn Code With Durgesh](https://www.youtube.com/watch?v=tCwg16PUZyo)
@@ -42,7 +45,7 @@
 * [Java Interview Questions|interviewbit](https://www.interviewbit.com/java-interview-questions/)
 * [300 Core Java Interview Questions | Set 1 | javatpoint](https://www.javatpoint.com/corejava-interview-questions)
 * [Top Core Java Interview Questions for Freshers and Experienced in 2022 | edureka](https://www.edureka.co/blog/interview-questions/java-interview-questions/)
-* [Java Interview Questions| Learn code with Durgesh](https://www.youtube.com/watch?v=hbXpzOER270&list=PL0zysOflRCen9SPmMO2XN1I2S9m96G_dx)
+* [Java Interview Questions| Learn code with Durgesh | youtube](https://www.youtube.com/watch?v=hbXpzOER270&list=PL0zysOflRCen9SPmMO2XN1I2S9m96G_dx)
 
 ### Java basics
 If we don't override hashCode and override only equals then what happen.

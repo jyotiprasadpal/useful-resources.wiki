@@ -8,8 +8,9 @@
 * https://docs.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/microservice-application-design
 
 ### Videos
-* [REST API following CLEAN ARCHITECTURE & DDD Tutorial | Youtube | Amichai Mantinband](https://www.youtube.com/playlist?list=PLzYkqgWkHPKBcDIP5gzLfASkQyTdy0t4k)
-* [Microservices: Clean Architecture, DDD, SAGA, Outbox & Kafka | Udemy | Ali Gelenler](https://www.udemy.com/course/microservices-clean-architecture-ddd-saga-outbox-kafka-kubernetes/)
+* [REST API following CLEAN ARCHITECTURE & DDD Tutorial | Amichai Mantinband | Youtube](https://www.youtube.com/playlist?list=PLzYkqgWkHPKBcDIP5gzLfASkQyTdy0t4k)
+* [Microservices: Clean Architecture, DDD, SAGA, Outbox & Kafka | Ali Gelenler | Udemy](https://www.udemy.com/course/microservices-clean-architecture-ddd-saga-outbox-kafka-kubernetes/)
+* [Event-Driven Microservices: Spring Boot, Kafka and Elastic | Ali Gelenler | Udemy](https://www.udemy.com/course/event-driven-microservices-spring-boot-kafka-and-elasticsearch/)
 * [Spring Boot Microservices Level 1: Communication and Discovery | Youtube | Java Brains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTZSKAFG6aCDVDP86Qx4lNas)
 * [Spring Boot Microservices Level 2: Fault Tolerance and Resilience | Youtube | Java Brains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTbXZY_elyGv7IkKrfkSrX5e)
 * [Spring Boot Microservices Level 3: Microservice configuration | Youtube | Java Brains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTaoaVoQVfRJPqvNTCjcTvJB)

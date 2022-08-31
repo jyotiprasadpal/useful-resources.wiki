@@ -32,6 +32,12 @@
 * [BoundedContext](https://martinfowler.com/bliki/BoundedContext.html)
 * [Domain, Subdomain, Bounded Context, Problem/Solution Space in DDD: Clearly Defined](https://medium.com/nick-tune-tech-strategy-blog/domains-subdomain-problem-solution-space-in-ddd-clearly-defined-e0b49c7b586c)
 
+#### Questions
+* How will you determine boundary of bounded context?
+* What is context map? How is it useful?
+* What is aggregate pattern?
+
+
 ## Application architecture patterns - Clean, Hexagonal and Onion Architecture, Decomposition strategies
 * [Clean Architecture - ASP.NET Web API - Amichai Mantinband | Video](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)
 * [The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
@@ -46,6 +52,7 @@
 * What are the challenges in designing microservices? logging, inter communication, tracing issues, if one service is down request can't be processed.
 * What are the differences in layered, onion, hexagonal and clean architecture patterns?
 * what are the challenges you may face while decomposing application into microservices?
+* What is the difference between SOA and microservice architecture?
 
 ## Interprocess communication in a microservices architecture
 #### Communicating using the synchronous Remote procedure invocation pattern
@@ -80,6 +87,7 @@
 * Why hard coded urls are bad and instead use discovery server? Ans: Changes require code updates, Dynamic URL's in the cloud, Load balancing, multiple environments
 * What is service discovery? What are the pros and cons of client side vs server side discovery?
  --https://www.baeldung.com/spring-cloud-netflix-eureka
+* How can you implement retry & circuit breaker? 
 
 ## Managing transactions with sagas
 #### Transactional patterns
@@ -122,6 +130,7 @@
 
 ## External API patterns
 
+
 #### Questions
 * What is the difference between aggregator and API gateway pattern? - https://stackoverflow.com/questions/68044745/api-gateway-pattern-vs-aggregator-pattern-in-the-context-of-microservices#:~:text=The%20API%20Gateway%20usually%20is,respond%20(similarly%20to%20an%20aggregator)
 
@@ -131,11 +140,17 @@
 #### Log aggregation pattern
 #### Distributed tracing pattern
 
+#### Questions
+* How can you secure communication between 2 microservices?
+* If you api gateway level security do that then how you can secure communication between 2 microservices?
+* How do you trace logs in a distributed architecture?
+
 ## Deploying microservices
 
 #### Questions
 * What is API first design?
 * What is server less deployment?
+* How do you deploy RESTful service using AWS Lambda and AWS gateway?
 
 ## Aggregator pattern
 * [Service Aggregator Pattern | Mehmet Ozkaya](https://medium.com/design-microservices-architecture-with-patterns/service-aggregator-pattern-e87561a47ac6)

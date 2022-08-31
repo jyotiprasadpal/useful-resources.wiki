@@ -1,4 +1,4 @@
-### DDD & Microservices - Articles, Blogs, Github
+## DDD & Microservices - Articles, Blogs, Github
 * [Microservices - Martin](https://martinfowler.com/articles/microservices.html)
 * [Implementing Domain-Driven Design for Microservice Architecture | Github](https://github.com/ernesen/DDD)
 * [Free Domain-Driven Design Learning Resources](https://github.com/ddd-crew/free-ddd-learning-resources)
@@ -7,7 +7,7 @@
 * https://www.dotnetcurry.com/microsoft-azure/microservices-architecture
 * https://docs.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/microservice-application-design
 
-### Videos
+## Videos
 * [REST API following CLEAN ARCHITECTURE & DDD Tutorial | Amichai Mantinband | Youtube](https://www.youtube.com/playlist?list=PLzYkqgWkHPKBcDIP5gzLfASkQyTdy0t4k)
 * [Microservices: Clean Architecture, DDD, SAGA, Outbox & Kafka | Ali Gelenler | Udemy](https://www.udemy.com/course/microservices-clean-architecture-ddd-saga-outbox-kafka-kubernetes/)
 * [Event-Driven Microservices: Spring Boot, Kafka and Elastic | Ali Gelenler | Udemy](https://www.udemy.com/course/event-driven-microservices-spring-boot-kafka-and-elasticsearch/)
@@ -17,29 +17,37 @@
 * [Microservices using SpringBoot | Full Example | Youtube](https://www.youtube.com/watch?v=BnknNTN8icw)
 * [Top 25 Microservice Interview Questions Answered - Java Brains | Youtube](https://www.youtube.com/watch?v=o36vWQCRrp0&t=21s)
 
-### Books
+## Books
 * [5 best books](https://towardsdatascience.com/5-best-microservices-book-db981ef9c433)
 * [Microservices book - Saw Newman](https://learning.oreilly.com/library/view/building-microservices-2nd/9781492034018/ch02.html#idm45112649291336)
 
-### .NET Microservices
+## .NET Microservices
 * [.NET Microservices: Architecture for Containerized .NET Applications](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/)
 * [dotnet-architecture / eShopOnContainers | Github](https://github.com/dotnet-architecture/eShopOnContainers)
 * [Create microservices with .NET and ASP.NET Core](https://docs.microsoft.com/en-us/learn/paths/create-microservices-with-dotnet/?WT.mc_id=friends-0000-NANIL)
 * [Domain-Driven Design in ASP.NET Core applications](https://enlabsoftware.com/development/domain-driven-design-in-asp-net-core-applications.html)
 * [Sample Bounded Contexts for C#.NET from the book "Implementing Domain-Driven Design" by Vaughn Vernon](https://github.com/VaughnVernon/IDDD_Samples_NET)
 
-### Domain, Subdomain, Bounded Context
+## Domain, Subdomain, Bounded Context
 * [BoundedContext](https://martinfowler.com/bliki/BoundedContext.html)
 * [Domain, Subdomain, Bounded Context, Problem/Solution Space in DDD: Clearly Defined](https://medium.com/nick-tune-tech-strategy-blog/domains-subdomain-problem-solution-space-in-ddd-clearly-defined-e0b49c7b586c)
 
-### Application architecture patterns - Clean, Hexagonal and Onion Architecture, Decomposition strategies
+## Application architecture patterns - Clean, Hexagonal and Onion Architecture, Decomposition strategies
 * [Clean Architecture - ASP.NET Web API - Amichai Mantinband | Video](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)
 * [The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
 * [The Onion Architecture : part 1](https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/)
 * [How to Build Microservices Using Onion Architecture: Hands-On Experience](https://www.sam-solutions.com/blog/building-microservice-with-onion-architecture/#:~:text=The%20idea%20of%20the%20Onion,core%2C%20which%20is%20the%20domain.)
 * [10 Best Software Architecture Patterns You Must Know About](https://www.favtuts.com/10-best-software-architecture-patterns-you-must-know-about/)
 
-### Interprocess communication in a microservices architecture
+#### Questions:
+* What would be the architecture of your microservice?  What are the different ways to implement a microservices architecture pattern? 
+  -API REST-based topology, application REST-based topology, and the centralized messaging topology
+  -https://learning.oreilly.com/library/view/software-architecture-patterns/9781491971437/ch04.html#idm46407727554064
+* What are the challenges in designing microservices? logging, inter communication, tracing issues, if one service is down request can't be processed.
+* What are the differences in layered, onion, hexagonal and clean architecture patterns?
+* what are the challenges you may face while decomposing application into microservices?
+
+## Interprocess communication in a microservices architecture
 #### Communicating using the synchronous Remote procedure invocation pattern
 ##### REST, gRPC 
 ##### Fault tolerance and resilience - Handling partial failure using Retry & Circuit Breaker Patterns
@@ -65,7 +73,15 @@
 * [STOMP Over WebSocket](http://jmesnil.net/stomp-websocket/doc/)
 * [Using WebSocket to build an interactive web application](https://spring.io/guides/gs/messaging-stomp-websocket/)
 
-### Managing transactions with sagas
+## Questions
+* API first pattern or ui, which one will you design first?
+* REST, gRPC, graphQL, kafka/rabbitMQ message broker
+* How do you handle security when communicating with other microservices? Ans: use https or authentication
+* Why hard coded urls are bad and instead use discovery server? Ans: Changes require code updates, Dynamic URL's in the cloud, Load balancing, multiple environments
+* What is service discovery? What are the pros and cons of client side vs server side discovery?
+ --https://www.baeldung.com/spring-cloud-netflix-eureka
+
+## Managing transactions with sagas
 #### Transactional patterns
 * [Pattern: Saga](https://microservices.io/patterns/data/saga.html)
 * [Distributed Transaction in C# Microservices using SAGA Pattern](https://www.c-sharpcorner.com/article/distributed-transaction-in-c-sharp-microservices-using-saga-pattern/)
@@ -73,13 +89,13 @@
 * [Orchestration-based Saga on Serverless](https://github.com/Azure-Samples/saga-orchestration-serverless)
 * [choreography-saga-dotnet](https://github.com/GokGokalp/choreography-saga-dotnet)
 
-### Designing business logic in a microservice architecture
+## Designing business logic in a microservice architecture
 #### Aggregate Pattern
 * [Why Your Microservices Architecture Needs Aggregates](https://betterprogramming.pub/why-your-microservices-architecture-needs-aggregates-342b16dd9b6d)
 * [Developing Transactional Microservices Using Aggregates, Event Sourcing and CQRS - Part 1](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-1-richardson/)
 * [Aggregate pattern](https://badia-kharroubi.gitbooks.io/microservices-architecture/content/patterns/tactical-patterns/aggregate-pattern.html)
 
-### Developing business logic with event sourcing
+## Developing business logic with event sourcing
 #### Event Sourcing Pattern
 * [Event Sourcing Example & Explained in plain English](https://codeopinion.com/event-sourcing-example-explained-in-plain-english/)
 * [Event Sourcing | Videos | CodeOpinion](https://www.youtube.com/playlist?list=PLThyvG1mlMzkRKJnhzvxtSAbY8oxENLUQ)
@@ -88,7 +104,7 @@
 * [CQRS and Event Sourcing in Java| baeldung.com](https://www.baeldung.com/cqrs-event-sourcing-java)
 * [Event Sourcing | Martin Fowler](https://martinfowler.com/eaaDev/EventSourcing.html)
 
-### Implementing queries in a microservice architecture
+## Implementing queries in a microservice architecture
 #### CQRS
 * [CQRS](https://martinfowler.com/bliki/CQRS.html)
 * [Architectural Microservices Patterns: SAGA, Outbox and CQRS with Kafka | Ali Gelenler](https://medium.com/@ali.gelenler/architectural-microservices-patterns-saga-outbox-and-cqrs-with-kafka-25469d75c18c)
@@ -96,32 +112,36 @@
 * [Make a real-time query across multiple microservices using Kafka](https://medium.com/nerd-for-tech/make-a-real-time-query-across-multiple-microservices-using-kafka-ecd46d651acd)
 * [Microservices With CQRS and Event Sourcing](https://dzone.com/articles/microservices-with-cqrs-and-event-sourcing)
 
-### External API patterns
+## External API patterns
 
-### Developing production ready services
+## Developing production ready services
 #### Security
 #### Log aggregation pattern
 #### Distributed tracing pattern
 
-### Deploying microservices
+## Deploying microservices
 
 
-### Aggregator pattern
+## Aggregator pattern
 * [Service Aggregator Pattern | Mehmet Ozkaya](https://medium.com/design-microservices-architecture-with-patterns/service-aggregator-pattern-e87561a47ac6)
 * [Aggregator Pattern](https://itabok.iasaglobal.org/aggregator-pattern/)
 * [Microservices Integration Aggregators](https://dzone.com/articles/microservices-integration-aggregators)
 * [Aggregator Microservices](https://java-design-patterns.com/patterns/aggregator-microservices/)
 
-### Twelve-Factor Methodology
+## Twelve-Factor Methodology
 * [The Twelve-Factor App](https://12factor.net/)
 * [Twelve-Factor Methodology in a Spring Boot Microservice](https://www.baeldung.com/spring-boot-12-factor)
 * [Using the 12-Factor Approach for Microservices](https://blog.clearscale.com/12-factor-approach-for-microservices/)
 
-### Micro frontends
+## Micro frontends
 * [Micro Frontends](https://martinfowler.com/articles/micro-frontends.html)
 * [How To Implement Micro-Frontend Architecture With Angular](https://medium.com/bb-tutorials-and-thoughts/how-to-implement-micro-frontend-architecture-with-angular-e6828a0a049c)
 * [Cross micro frontends communication](https://dev.to/luistak/cross-micro-frontends-communication-30m3)
 * [What is monorepo? (and should you use it?)](https://semaphoreci.com/blog/what-is-monorepo#:~:text=A%20monorepo%20is%20a%20version,Monorepos%20can%20reach%20colossal%20sizes.)
+
+
+************************************************************QUESTIONS*********************************************
+
 
 
 

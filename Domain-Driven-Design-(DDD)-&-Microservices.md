@@ -73,7 +73,7 @@
 * [STOMP Over WebSocket](http://jmesnil.net/stomp-websocket/doc/)
 * [Using WebSocket to build an interactive web application](https://spring.io/guides/gs/messaging-stomp-websocket/)
 
-## Questions
+#### Questions
 * API first pattern or ui, which one will you design first?
 * REST, gRPC, graphQL, kafka/rabbitMQ message broker
 * How do you handle security when communicating with other microservices? Ans: use https or authentication
@@ -112,7 +112,19 @@
 * [Make a real-time query across multiple microservices using Kafka](https://medium.com/nerd-for-tech/make-a-real-time-query-across-multiple-microservices-using-kafka-ecd46d651acd)
 * [Microservices With CQRS and Event Sourcing](https://dzone.com/articles/microservices-with-cqrs-and-event-sourcing)
 
+#### Questions
+* When to use CQRS and when not to use CQRS? Give examples.
+* What are the differences between Saga and CQRS?
+* Why CQRS and event sourcing be used together?
+* What are projections in Event Sourcing?
+* Why should we use event sourcing and CQRS together?
+* Give a real life scenario to explain where you will use event sourcing.
+
 ## External API patterns
+
+#### Questions
+* What is the difference between aggregator and API gateway pattern? - https://stackoverflow.com/questions/68044745/api-gateway-pattern-vs-aggregator-pattern-in-the-context-of-microservices#:~:text=The%20API%20Gateway%20usually%20is,respond%20(similarly%20to%20an%20aggregator)
+
 
 ## Developing production ready services
 #### Security
@@ -121,12 +133,18 @@
 
 ## Deploying microservices
 
+#### Questions
+* What is API first design?
+* What is server less deployment?
 
 ## Aggregator pattern
 * [Service Aggregator Pattern | Mehmet Ozkaya](https://medium.com/design-microservices-architecture-with-patterns/service-aggregator-pattern-e87561a47ac6)
 * [Aggregator Pattern](https://itabok.iasaglobal.org/aggregator-pattern/)
 * [Microservices Integration Aggregators](https://dzone.com/articles/microservices-integration-aggregators)
 * [Aggregator Microservices](https://java-design-patterns.com/patterns/aggregator-microservices/)
+
+#### Questions
+* What is aggregator pattern? How will you implement aggregator pattern using branch pattern?
 
 ## Twelve-Factor Methodology
 * [The Twelve-Factor App](https://12factor.net/)

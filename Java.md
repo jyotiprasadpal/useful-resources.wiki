@@ -56,40 +56,44 @@ Variable Args in Java
 Variable Array In java
 
 ### Strings
-Why String in immutable?
-What is the minimum iteration needed to reverse the String - String Swap.
-String permutations and combinations example "abcde" create possible P & C
+* Why String in immutable?
+* What is the minimum iteration needed to reverse the String - String Swap.
+* String permutations and combinations example "abcde" create possible P & C
 
 ### OOPS concepts
 * Can we have private constructors? What are the uses of private constructors?
-  Like any method we can provide access specifier to the constructor. If it’s made private, then it can only be accessed inside the class. There are 
+* Like any method we can provide access specifier to the constructor. If it’s made private, then it can only be accessed inside the class. There are 
   various scenarios where we can use private constructors. The major ones are
-Internal Constructor chaining
-Singleton class design pattern
+* Internal Constructor chaining
+* Singleton class design pattern
 
 ### Generics
 generic vs Inheritance
 Why Generics
 
 ### Collections
-Number addition and subtraction in parallel streams
-Methods in streams
-2 level sorting in java
-How to create a Ordered HashSet - LinkedHashSet
-Linked List vs Array 
-How to create your own concurrentHashMap
-Implement hashtable/HashMap in java
-bracket Problem in java - Stack
+* Number addition and subtraction in parallel streams
+* Methods in streams
+* 2 level sorting in java
+* How to create a Ordered HashSet - LinkedHashSet
+* Linked List vs Array 
+* How to create your own concurrentHashMap
+* Implement hashtable/HashMap in java
+* bracket Problem in java - Stack
 
 ### Concurrency
-Reentrantlock - Java 8
-BlockingQueue and Semaphores
-2 thread of same object accessing same non static method (synchronized).
+* Reentrantlock - Java 8
+* BlockingQueue and Semaphores
+* 2 thread of same object accessing same non static method (synchronized).
 
 ### Lambda and functional & reactive programming
-Reactive programming
+* Reactive programming
+* Argument of Predicate
+* Name some of the functional interface
+* Predicate functional interface methid and argument
+* What do you mean by captured variable?
 
 ### Garbage collections
-Garbage collector type and details
-How Mark and Sweep works
-Parts of Heap Memory (JVM Architecture)
+* Garbage collector type and details
+* How Mark and Sweep works
+* Parts of Heap Memory (JVM Architecture)

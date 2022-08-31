@@ -142,6 +142,7 @@
 
 #### Questions
 * How can you secure communication between 2 microservices?
+https://www.okta.com/resources/whitepaper/8-ways-to-secure-your-microservices-architecture/
 * If you api gateway level security do that then how you can secure communication between 2 microservices?
 * How do you trace logs in a distributed architecture?
 

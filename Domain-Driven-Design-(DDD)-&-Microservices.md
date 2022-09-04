@@ -119,6 +119,7 @@
 * [CQRS Pattern Using MediatR In .NET 5](https://www.c-sharpcorner.com/article/cqrs-pattern-using-mediatr-in-net-5/)
 * [Make a real-time query across multiple microservices using Kafka](https://medium.com/nerd-for-tech/make-a-real-time-query-across-multiple-microservices-using-kafka-ecd46d651acd)
 * [Microservices With CQRS and Event Sourcing](https://dzone.com/articles/microservices-with-cqrs-and-event-sourcing)
+* [Event sourcing, CQRS, stream processing and Apache Kafka: What’s the connection?](https://www.confluent.io/blog/event-sourcing-cqrs-stream-processing-apache-kafka-whats-connection/)
 
 #### Questions
 * When to use CQRS and when not to use CQRS? Give examples.

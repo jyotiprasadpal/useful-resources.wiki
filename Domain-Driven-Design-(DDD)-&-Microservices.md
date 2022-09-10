@@ -116,6 +116,7 @@
 #### CQRS
 * [CQRS](https://martinfowler.com/bliki/CQRS.html)
 * [Architectural Microservices Patterns: SAGA, Outbox and CQRS with Kafka | Ali Gelenler](https://medium.com/@ali.gelenler/architectural-microservices-patterns-saga-outbox-and-cqrs-with-kafka-25469d75c18c)
+* [CQRS Design Pattern in Microservices Architectures | Mehmet Ozkaya](https://medium.com/design-microservices-architecture-with-patterns/cqrs-design-pattern-in-microservices-architectures-5d41e359768c)
 * [CQRS Pattern Using MediatR In .NET 5](https://www.c-sharpcorner.com/article/cqrs-pattern-using-mediatr-in-net-5/)
 * [Make a real-time query across multiple microservices using Kafka](https://medium.com/nerd-for-tech/make-a-real-time-query-across-multiple-microservices-using-kafka-ecd46d651acd)
 * [Microservices With CQRS and Event Sourcing](https://dzone.com/articles/microservices-with-cqrs-and-event-sourcing)

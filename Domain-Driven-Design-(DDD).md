@@ -1,4 +1,4 @@
-## DDD - Articles, Blogs, Github
+## Articles, Blogs, Github
 * [Free Domain-Driven Design Learning Resources](https://github.com/ddd-crew/free-ddd-learning-resources)
 * [Domain-Driven Design in ASP.NET Core applications](https://enlabsoftware.com/development/domain-driven-design-in-asp-net-core-applications.html)
 * [Sample Bounded Contexts for C#.NET from the book "Implementing Domain-Driven Design" by Vaughn Vernon](https://github.com/VaughnVernon/IDDD_Samples_NET)

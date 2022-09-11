@@ -39,6 +39,10 @@
 * [Value Objects to the rescue!](https://medium.com/swlh/value-objects-to-the-rescue-28c563ad97c6)
 * [Domain-Driven Design: Entities, Value Objects, and How To Distinguish Them](https://blog.jannikwempe.com/domain-driven-design-entities-value-objects)
 
+## Event sourcing
+* [What is Event Sourcing?](https://www.eventstore.com/blog/what-is-event-sourcing)
+* [A Beginner’s Guide to Event Sourcing](https://www.eventstore.com/event-sourcing)
+
 #### Questions
 * What is context map? How is it useful?
 * What is aggregate pattern?

@@ -1,11 +1,14 @@
-## DDD & Microservices - Articles, Blogs, Github
+## Microservices - Articles, Blogs, Github
 * [Microservices - Martin](https://martinfowler.com/articles/microservices.html)
 * [Implementing Domain-Driven Design for Microservice Architecture | Github](https://github.com/ernesen/DDD)
-* [Free Domain-Driven Design Learning Resources](https://github.com/ddd-crew/free-ddd-learning-resources)
 * [Pattern: Microservice Architecture](https://microservices.io/patterns/microservices.html)
 * [FTGO example application - Microservice patterns book | Github](https://github.com/microservices-patterns/ftgo-application)
 * https://www.dotnetcurry.com/microsoft-azure/microservices-architecture
 * https://docs.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/microservice-application-design
+
+## Books
+* [5 best books](https://towardsdatascience.com/5-best-microservices-book-db981ef9c433)
+* [Microservices book - Saw Newman](https://learning.oreilly.com/library/view/building-microservices-2nd/9781492034018/ch02.html#idm45112649291336)
 
 ## Videos
 * [REST API following CLEAN ARCHITECTURE & DDD Tutorial | Amichai Mantinband | Youtube](https://www.youtube.com/playlist?list=PLzYkqgWkHPKBcDIP5gzLfASkQyTdy0t4k)
@@ -18,26 +21,10 @@
 * [Microservices using SpringBoot | Full Example | Youtube](https://www.youtube.com/watch?v=BnknNTN8icw)
 * [Top 25 Microservice Interview Questions Answered - Java Brains | Youtube](https://www.youtube.com/watch?v=o36vWQCRrp0&t=21s)
 
-## Books
-* [5 best books](https://towardsdatascience.com/5-best-microservices-book-db981ef9c433)
-* [Microservices book - Saw Newman](https://learning.oreilly.com/library/view/building-microservices-2nd/9781492034018/ch02.html#idm45112649291336)
-
 ## .NET Microservices
 * [.NET Microservices: Architecture for Containerized .NET Applications](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/)
 * [dotnet-architecture / eShopOnContainers | Github](https://github.com/dotnet-architecture/eShopOnContainers)
 * [Create microservices with .NET and ASP.NET Core](https://docs.microsoft.com/en-us/learn/paths/create-microservices-with-dotnet/?WT.mc_id=friends-0000-NANIL)
-* [Domain-Driven Design in ASP.NET Core applications](https://enlabsoftware.com/development/domain-driven-design-in-asp-net-core-applications.html)
-* [Sample Bounded Contexts for C#.NET from the book "Implementing Domain-Driven Design" by Vaughn Vernon](https://github.com/VaughnVernon/IDDD_Samples_NET)
-
-## Domain, Subdomain, Bounded Context
-* [BoundedContext](https://martinfowler.com/bliki/BoundedContext.html)
-* [Domain, Subdomain, Bounded Context, Problem/Solution Space in DDD: Clearly Defined](https://medium.com/nick-tune-tech-strategy-blog/domains-subdomain-problem-solution-space-in-ddd-clearly-defined-e0b49c7b586c)
-
-#### Questions
-* How will you determine boundary of bounded context?
-* What is context map? How is it useful?
-* What is aggregate pattern?
-
 
 ## Application architecture patterns - Clean, Hexagonal and Onion Architecture, Decomposition strategies
 * [Clean Architecture - ASP.NET Web API - Amichai Mantinband | Video](https://www.youtube.com/channel/UClz49zOCnzsclUJY-t62lIw)

@@ -9,6 +9,7 @@
 
 ## Videos
 * [REST API following CLEAN ARCHITECTURE & DDD Tutorial | Amichai Mantinband | Youtube](https://www.youtube.com/playlist?list=PLzYkqgWkHPKBcDIP5gzLfASkQyTdy0t4k)
+* [Clean Architecture & DDD Series | Milan Jovanović | Youtube](https://www.youtube.com/watch?v=tLk4pZZtiDY&list=PLYpjLpq5ZDGstQ5afRz-34o_0dexr1RGa)
 * [Microservices: Clean Architecture, DDD, SAGA, Outbox & Kafka | Ali Gelenler | Udemy](https://www.udemy.com/course/microservices-clean-architecture-ddd-saga-outbox-kafka-kubernetes/)
 * [Event-Driven Microservices: Spring Boot, Kafka and Elastic | Ali Gelenler | Udemy](https://www.udemy.com/course/event-driven-microservices-spring-boot-kafka-and-elasticsearch/)
 * [Spring Boot Microservices Level 1: Communication and Discovery | Youtube | Java Brains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTZSKAFG6aCDVDP86Qx4lNas)

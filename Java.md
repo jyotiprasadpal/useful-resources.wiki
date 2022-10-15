@@ -50,6 +50,21 @@
 ### Java basics
 If we don't override hashCode and override only equals then what happen.
 reference types and value types
+* Can we override/overload static method?
+* Can we override private method?
+* Can we reference instance from static method? if not why?
+* What will be the output of below code?
+* a)
+public class Test { public static void main(String[] args) {
+System.out.println(Math.min(Double.MIN_VALUE, 0.0d)); } }
+
+* b)
+public class Test{
+public static void main(String[] arr){
+System.out.println(0.1*3 == 0.3);
+System.out.println(0.1*2 == 0.2);
+}
+}
 
 ### Arrays
 Variable Args in Java
@@ -59,6 +74,12 @@ Variable Array In java
 * Why String in immutable?
 * What is the minimum iteration needed to reverse the String - String Swap.
 * String permutations and combinations example "abcde" create possible P & C
+* How many objects will be created?
+public class Test{
+public static void main(String[] args){
+String s = new String("Hello World");   //
+}
+}
 
 ### OOPS concepts
 * Can we have private constructors? What are the uses of private constructors?
@@ -80,6 +101,7 @@ Why Generics
 * How to create your own concurrentHashMap
 * Implement hashtable/HashMap in java
 * bracket Problem in java - Stack
+* what will happen if we add another element with same key in hashmap?
 
 ### Concurrency
 * Reentrantlock - Java 8
@@ -92,8 +114,11 @@ Why Generics
 * Name some of the functional interface
 * Predicate functional interface methid and argument
 * What do you mean by captured variable?
+* What are method references in Java? - https://www.geeksforgeeks.org/method-references-in-java-with-examples/
+* What are Intermediate operations(methods) in Java?
 
 ### Garbage collections
 * Garbage collector type and details
 * How Mark and Sweep works
 * Parts of Heap Memory (JVM Architecture)
+* What are memory leaks and garbage collection?

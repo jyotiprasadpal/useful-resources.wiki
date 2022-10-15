@@ -67,3 +67,47 @@ https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/
 #### Create a function that takes a Roman numeral as its argument and returns its value as a numeric decimal integer. You don't need to validate the form of the Roman numeral.
 Modern Roman numerals are written by expressing each decimal digit of the number to be encoded separately, starting with the leftmost digit and skipping any 0s. So 1990 is rendered "MCMXC" (1000 = M, 900 = CM, 90 = XC) and 2008 is rendered "MMVIII" (2000 = MM, 8 = VIII). The Roman numeral for 1666, "MDCLXVI", uses each letter in descending order.
 
+#### Write a function that takes a string input, and returns the first character that is not repeated anywhere in the string. Characters in strings consist of printable characters.
+As an added challenge, upper- and lowercase letters are considered the same character, but the function should return the correct case for the initial letter. For example, the input 'sTreSS' should return 'T'.
+If a string contains all repeating characters, it should return the empty string ("").
+
+`public static String firstNonRepeatingLetter(String str) {        `
+        `for(char i: str.toCharArray()){`
+          `if(str.indexOf(i) == str.lastIndexOf(i)){            `
+            `return String.valueOf(i);`
+          `}`
+        `}`
+        `return "";`
+    `}`
+
+#### If we list all the natural numbers below 10 that are multiples of 3 or 5, we get 3, 5, 6 and 9. The sum of these multiples is 23. Finish the solution so that it returns the sum of all the multiples of 3 or 5 below the number passed in.
+Find first repeating character in a string say "Hello". Time complexity?
+ 
+`public int solution(int number) {`
+    `//TODO: Code stuff here]    `
+    `int total = 0;`
+    `for(int i = 1; i < number; i++){`
+      `if(i % 3 == 0 || i % 5 == 0){`
+        `System.out.println(i);`
+        `total += i;`
+      `}`
+    `}`
+    `System.out.println(total);`
+    `return total;        `
+  `}`
+
+#### There are streams of data coming in. For example, stock prcies. You need to find greatest 3 numbers any time in optimal way? 
+Which data structure in Java would you use to store data?
+What is the time and space complexity?
+
+_Stock prices: 100, 200, 300, 400, 50_
+_Hint: Use SortedLinkedList (insertion sort) or TreeSet ()_
+
+`class MyCollection{`
+`getMax3Elements() {`
+`}`
+
+`add(n) {`
+`}`
+
+`}`

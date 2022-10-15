@@ -102,6 +102,12 @@ Why Generics
 * Implement hashtable/HashMap in java
 * bracket Problem in java - Stack
 * what will happen if we add another element with same key in hashmap?
+* What is hashing? How do we override hascode? What are the things to be taken care while implementing hashcode method?
+* Which linked list is used for HashMap implementation in Java? Is it singly or doubly linked list? - https://www.geeksforgeeks.org/hashtables-chaining-with-doubly-linked-lists/
+* If we have 2 employee objects with same id, name and DOB, how will you store in HashSet?  - https://www.codexpedia.com/java/java-set-and-hashset-with-custom-class/
+* Will it store both or 1 object in HashSet? Do we have to do anything in Employee object for this?
+* Given an array, write code to return new array with numbers less than k? Use streams api - filter
+* How HashMap works internally? If you've any custom object like Employee and you want to use that as key in hashmap, which two methods you will override?
 
 ### Concurrency
 * Reentrantlock - Java 8

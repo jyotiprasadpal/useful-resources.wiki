@@ -34,4 +34,9 @@
 ### Books
 
 # Questions
-What are the advantages of spring boot over using spring?
+* What are the advantages of spring boot over using spring?
+* What happens in background when we run springboot app?
+* what are devtools in springboot?
+* How can we add custom endpoint in spring boot actuator?
+* What is autoconfiguration? How do you disable autoconfiguration? 
+* What is the difference between RestController and RequestMapping annotation?

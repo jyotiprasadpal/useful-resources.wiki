@@ -116,9 +116,10 @@ Why Generics
 
 ### Lambda and functional & reactive programming
 * Reactive programming
+* What is functional interface? What is the difference between normal interface and functional interface?
 * Argument of Predicate
 * Name some of the functional interface
-* Predicate functional interface methid and argument
+* Predicate functional interface method and argument
 * What do you mean by captured variable?
 * What are method references in Java? - https://www.geeksforgeeks.org/method-references-in-java-with-examples/
 * What are Intermediate operations(methods) in Java?

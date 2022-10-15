@@ -44,7 +44,9 @@ Backtracking
 # Questions
 #### Write a method to add numbers in an array without using any loops or Linq.
 #### Find the duplicates in an array.
+#### Find duplicates in an array or list using java streams? - https://mkyong.com/java8/java-8-find-duplicate-elements-in-a-stream/#:~:text=In%20Java%208%20Stream%2C%20filter,stream()%20.
 #### Find the first recurring number in an array.
+#### Find the prime numbers between 1 to 100 and print in ascending order. - https://www.geeksforgeeks.org/program-to-print-first-n-prime-numbers/
 #### Find the most frequently occurring word in a paragraph.
 #### Reverse a string
 #### Is recursion good or bad?
@@ -61,3 +63,4 @@ https://www.geeksforgeeks.org/non-repeating-element/?ref=lbp
 
 #### Design a linked list and make them iterable so that one can use for loop construct.
 https://www.geeksforgeeks.org/java-implementing-iterator-and-iterable-interface/
+

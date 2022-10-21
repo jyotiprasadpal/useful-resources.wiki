@@ -53,6 +53,7 @@ reference types and value types
 * Can we override/overload static method?
 * Can we override private method?
 * Can we reference instance from static method? if not why?
+* Will a finally block execute after a return statement in a method in Java? - https://www.tutorialspoint.com/will-a-finally-block-execute-after-a-return-statement-in-a-method-in-java#:~:text=Yes%2C%20the%20finally%20block%20will,it%20will%20not%20be%20executed.
 * What will be the output of below code?
 * a)
 public class Test { public static void main(String[] args) {
@@ -121,7 +122,7 @@ Why Generics
 * Name some of the functional interface
 * Predicate functional interface method and argument
 * What do you mean by captured variable?
-* What are method references in Java? - https://www.geeksforgeeks.org/method-references-in-java-with-examples/
+* What are method references in Java? - https://www.geeksforgeeks.org/method-references-in-java-with-examples/  , https://www.javatpoint.com/java-8-method-reference
 * What are Intermediate operations(methods) in Java?
 
 ### Garbage collections

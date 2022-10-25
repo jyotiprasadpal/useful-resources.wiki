@@ -114,8 +114,8 @@ Why Generics
 * How to create your own concurrentHashMap
 * Implement hashtable/HashMap in java
 * bracket Problem in java - Stack
-* what will happen if we add another element with same key in hashmap?
-* What is hashing? How do we override hascode? What are the things to be taken care while implementing hashcode method?
+* what will happen if we add another element with same key in hashmap? - https://stackoverflow.com/questions/1669885/what-happens-when-a-duplicate-key-is-put-into-a-hashmap
+* What is hashing? How do we override hashcode? What are the things to be taken care while implementing hashcode method?
 * Which linked list is used for HashMap implementation in Java? Is it singly or doubly linked list? - https://www.geeksforgeeks.org/hashtables-chaining-with-doubly-linked-lists/
 * If we have 2 employee objects with same id, name and DOB, how will you store in HashSet?  - https://www.codexpedia.com/java/java-set-and-hashset-with-custom-class/
 * Will it store both or 1 object in HashSet? Do we have to do anything in Employee object for this?
@@ -136,6 +136,7 @@ Why Generics
 * What do you mean by captured variable?
 * What are method references in Java? - https://www.geeksforgeeks.org/method-references-in-java-with-examples/  , https://www.javatpoint.com/java-8-method-reference
 * What are Intermediate operations(methods) in Java?
+* [What is the difference between intermediate and terminal operations?](https://stackoverflow.com/questions/47688418/what-is-the-difference-between-intermediate-and-terminal-operations)
 
 ### Garbage collections
 * Garbage collector type and details

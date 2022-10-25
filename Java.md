@@ -133,7 +133,7 @@ Why Generics
 * Argument of Predicate
 * Name some of the functional interface
 * Predicate functional interface method and argument
-* What do you mean by captured variable?
+* What do you mean by captured variable? - https://www.geeksforgeeks.org/java-lambda-expression-variable-capturing-with-examples/
 * What are method references in Java? - https://www.geeksforgeeks.org/method-references-in-java-with-examples/  , https://www.javatpoint.com/java-8-method-reference
 * What are Intermediate operations(methods) in Java?
 * [What is the difference between intermediate and terminal operations?](https://stackoverflow.com/questions/47688418/what-is-the-difference-between-intermediate-and-terminal-operations)

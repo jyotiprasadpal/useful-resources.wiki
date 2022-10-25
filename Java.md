@@ -69,6 +69,16 @@ System.out.println(0.1*2 == 0.2);
 }
 }
 
+*c)
+public class Test
+{
+    public static void main(String[] args)
+    {
+        System.out.println(1.0 / 0.0);
+        System.out.println(1 / 0);
+    }
+}
+
 ### Arrays
 Variable Args in Java
 Variable Array In java

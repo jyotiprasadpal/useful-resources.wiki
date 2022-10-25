@@ -48,12 +48,14 @@
 * [Java Interview Questions| Learn code with Durgesh | youtube](https://www.youtube.com/watch?v=hbXpzOER270&list=PL0zysOflRCen9SPmMO2XN1I2S9m96G_dx)
 
 ### Java basics
-If we don't override hashCode and override only equals then what happen.
-reference types and value types
-* Can we override/overload static method?
-* Can we override private method?
-* Can we reference instance from static method? if not why?
+* If we don't override hashCode and override only equals then what happen? - https://www.geeksforgeeks.org/equals-hashcode-methods-java/
+* reference types and value types
+* Can we override/overload static method? - https://www.geeksforgeeks.org/can-we-overload-or-override-static-methods-in-java/
+* Can we override private method? - https://www.geeksforgeeks.org/can-override-private-methods-java/#:~:text=2)%20In%20Java%2C%20methods%20declared,fact%20bounded%20during%20compile%20time.
+* [What is the difference between == and equals() in Java?](https://stackoverflow.com/questions/7520432/what-is-the-difference-between-and-equals-in-java) - https://www.geeksforgeeks.org/difference-between-and-equals-method-in-java/
+* Can we reference instance variable from static method? if not why? - https://www.geeksforgeeks.org/java-program-to-check-the-accessibility-of-an-instance-variable-by-a-static-method/
 * Will a finally block execute after a return statement in a method in Java? - https://www.tutorialspoint.com/will-a-finally-block-execute-after-a-return-statement-in-a-method-in-java#:~:text=Yes%2C%20the%20finally%20block%20will,it%20will%20not%20be%20executed.
+* What is the meaning of public, static, void? - 12https://www.geeksforgeeks.org/replacing-public-with-private-in-main-in-java/?ref=lbp
 * What will be the output of below code?
 * a)
 public class Test { public static void main(String[] args) {

@@ -1,5 +1,4 @@
 ### ASP.NET Documentation, Blogs, GitHub and Tutorials
-* [REST API Tutorial](https://restfulapi.net/)
 * [ASP.NET documentation](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-6.0)
 * [ASP.NET Core 6](https://docs.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-6.0)
 * [aspnetcore - github](https://github.com/dotnet/aspnetcore)

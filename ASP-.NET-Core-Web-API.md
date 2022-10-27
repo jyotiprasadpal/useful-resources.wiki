@@ -9,7 +9,7 @@
 
 ### Videos:
 * [ASP.NET Web API tutorial for beginners - kudvenkat | Youtube](https://www.youtube.com/playlist?list=PL6n9fhu94yhW7yoUOGNOfHurUE6bpOO2b)
-* [Ultimate ASP.NET Core Web API Development Guide - Trevor Williams | Udemy] (https://www.udemy.com/course/ultimate-aspnet-5-web-api-development-guide/)
+* [Ultimate ASP.NET Core Web API Development Guide - Trevor Williams | Udemy](https://www.udemy.com/course/ultimate-aspnet-5-web-api-development-guide/)
 * [Web APIs for Beginners | Youtube](https://www.youtube.com/playlist?list=PLdo4fOcmZ0oVjOKgzsWqdFVvzGL2_d72v)
 * [ASP.NET Core - Rahul Nath | Youtube](https://www.youtube.com/playlist?list=PL59L9XrzUa-nqfCHIKazYMFRKapPNI4sP)
 

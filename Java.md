@@ -50,6 +50,7 @@
 ### Java basics
 * If we don't override hashCode and override only equals then what happen? - https://www.geeksforgeeks.org/equals-hashcode-methods-java/
 * reference types and value types
+* What are the annotations in java.lang package? - https://www.geeksforgeeks.org/annotations-in-java/
 * Can we override/overload static method? - https://www.geeksforgeeks.org/can-we-overload-or-override-static-methods-in-java/
 * Can we override private method? - https://www.geeksforgeeks.org/can-override-private-methods-java/#:~:text=2)%20In%20Java%2C%20methods%20declared,fact%20bounded%20during%20compile%20time.
 * [What is the difference between == and equals() in Java?](https://stackoverflow.com/questions/7520432/what-is-the-difference-between-and-equals-in-java) - https://www.geeksforgeeks.org/difference-between-and-equals-method-in-java/

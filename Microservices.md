@@ -84,6 +84,9 @@
 * [Distributed Transactions Manager | Github](https://github.com/dtm-labs/dtm)
 * [Orchestration-based Saga on Serverless](https://github.com/Azure-Samples/saga-orchestration-serverless)
 * [choreography-saga-dotnet](https://github.com/GokGokalp/choreography-saga-dotnet)
+* [Implementation of Choreography-based Saga in .NET Microservices](https://www.gokhan-gokalp.com/en/implementation-of-choreography-based-saga-in-dotnet-microservices/)
+* [Saga Pattern | Application Transactions Using Microservices – Part I](https://www.couchbase.com/blog/saga-pattern-implement-business-transactions-using-microservices-part/)
+* [Saga Pattern | How to Implement Business Transactions Using Microservices – Part II](https://www.couchbase.com/blog/saga-pattern-implement-business-transactions-using-microservices-part-2/)
 
 ## Designing business logic in a microservice architecture
 #### Aggregate Pattern

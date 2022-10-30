@@ -1,5 +1,6 @@
 ## System Design questions
 * https://leetcode.com/discuss/interview-question/object-oriented-design/259629/Design-OO-food-delivery-system
+* https://github.com/jyotiprasadpal/useful-resources/blob/master/Microservices/Assignment%20-%20Lead%20engineer%20_%20Principal%20Engineer%20role.pdf
 * Design a system with Order, Product and Payment.
 * Design microservice based architecture for stock portfolio app? UI, Microservices, DB
 

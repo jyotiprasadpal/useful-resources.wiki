@@ -120,6 +120,10 @@
 * What are projections in Event Sourcing?
 * Why should we use event sourcing and CQRS together?
 * Give a real life scenario to explain where you will use event sourcing.
+* What are the advatntages of using microservices?
+* What are the challenges?
+* How do you test 3 microservices when you develop?
+* How do identify performance issues in microservices?
 
 ## External API patterns
 

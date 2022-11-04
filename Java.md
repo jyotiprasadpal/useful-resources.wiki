@@ -88,6 +88,7 @@ Variable Array In java
 ### Strings
 * Why String in immutable?
 * What is the minimum iteration needed to reverse the String - String Swap.
+* Write a program to split a string and find out word count.
 * String permutations and combinations example "abcde" create possible P & C
 * How many objects will be created?
 public class Test{
@@ -123,6 +124,10 @@ Why Generics
 * Will it store both or 1 object in HashSet? Do we have to do anything in Employee object for this?
 * Given an array, write code to return new array with numbers less than k? Use streams api - filter
 * How HashMap works internally? If you've any custom object like Employee and you want to use that as key in hashmap, which two methods you will override?
+* How do you order data stored in hashmap?
+* How do you copy unique values from hashmap into arraylist
+* How do you desig custom collection and it should be iterable? Iterable vs Interator.
+* What is the difference between HashMap and TreeMap?
 
 ### Concurrency
 * Reentrantlock - Java 8
@@ -139,6 +144,9 @@ Why Generics
 * What are method references in Java? - https://www.geeksforgeeks.org/method-references-in-java-with-examples/  , https://www.javatpoint.com/java-8-method-reference
 * What are Intermediate operations(methods) in Java?
 * [What is the difference between intermediate and terminal operations?](https://stackoverflow.com/questions/47688418/what-is-the-difference-between-intermediate-and-terminal-operations)
+* Lamda expression, map, flatmap
+* What is the use of @FunctionalInterface, custom functional interface?
+* Name some of the built in functional interface.
 
 ### Garbage collections
 * Garbage collector type and details

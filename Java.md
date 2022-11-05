@@ -48,4 +48,4 @@
 * [Top Core Java Interview Questions for Freshers and Experienced in 2022 | edureka](https://www.edureka.co/blog/interview-questions/java-interview-questions/)
 * [Java Interview Questions| Learn code with Durgesh | youtube](https://www.youtube.com/watch?v=hbXpzOER270&list=PL0zysOflRCen9SPmMO2XN1I2S9m96G_dx)
 * [Java String Interview Questions | InterviewBit](https://www.interviewbit.com/java-string-interview-questions/)
-
+* [Top 25 Java Collection Framework Interview Questions Answers for Freshers and Experienced Programmers | Javarevisited](https://javarevisited.blogspot.com/2011/11/collection-interview-questions-answers.html)

@@ -2,6 +2,19 @@
 * https://leetcode.com/discuss/interview-question/object-oriented-design/259629/Design-OO-food-delivery-system
 * https://github.com/jyotiprasadpal/useful-resources/blob/master/Microservices/Assignment%20-%20Lead%20engineer%20_%20Principal%20Engineer%20role.pdf
 * Design a system with Order, Product and Payment.
+* There is a board, two players and holes on the board. The player who puts all four coins on same line
+will horizontally, vertically or diagonally wins the game. Create a system design for this board game.
+* Create system design for workflow management system. Workflow is set of tasks to be performed like task1, task2, task3.
+User should be able to login, create, execute and monitor workfows
+Identify the microservices and interaction. 
+LoginService --> register and login
+WorkflowService -> create, execute workflows
+NotificationService --> 
+
+* There are 3 different types of files - json, xml and csv. The incoming data is same while the format is different.
+The files are continuouly written to respective folders. Create a system design to read files and
+process them.
+
 * Design microservice based architecture for stock portfolio app? UI, Microservices, DB
 
 **--UI---------**

@@ -2,7 +2,10 @@
      - [Threading in C# - Joseph Albahari](http://www.albahari.com/threading/)
      - [Parallel Programming in .NET Framework 4: Getting Started -  Alexandra Rusina](https://blogs.msdn.microsoft.com/csharpfaq/2010/06/01/parallel-programming-in-net-framework-4-getting-started/)
      - [Parallel Programming in .NET](https://docs.microsoft.com/en-us/dotnet/standard/parallel-programming/)
-   
+
+   - ### Books
+     - [markjprice/cs10dotnet6](https://github.com/markjprice/cs10dotnet6/blob/main/book-links.md#signalr)
+
    - ### Tools
      - [Visual Studio](https://visualstudio.microsoft.com/)
      - [Regex](http://regexstorm.net/) 

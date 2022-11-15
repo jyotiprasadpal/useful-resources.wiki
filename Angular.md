@@ -81,20 +81,3 @@
    - [5 Tips Before Deploying your Angular Apps to Production - Rik de Vos](https://medium.com/@rikdevos/5-tips-before-deploying-your-angular-apps-to-production-8313d87600ce)
 
 # Questions
-* How DOM updates or manipulations happen in angular?
-* How are ViewChildren, ViewChild, ContentChildren, ContentChild different?
-* What are the different component lifecycle hooks?
-* Why do you need ngOnit when you have constructor in angular component class?
-* What is a directive? Is component a directive?
-* What are the different ways of communcation among parent, child and grand child components?
-* What is Dependency Injection? How DI work in angular?
-* What are the differences between JS module and angular module (NgModule)?
-* Why do we need NgModule? Do components you declared and services you provided inside a module have same scope/visibility?
-* If a module is imported for components, do you need to import it in each module needing them or only once?
-* If a module is imported for services, do you need to import it in each module needing them or only once?
-* When do you lazy-load a module?
-* What is the scope of services provided in your lazy-loaded module?
-* What is a zone? How are amgular zones helpful?
-* What is change detection? How does DOM updates happen in angular?
-* Whar are the different change detection strategies? Which one should be used and under what circumstances?
-* What is an immutable object? When should you use in angular?

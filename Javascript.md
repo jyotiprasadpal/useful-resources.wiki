@@ -91,6 +91,12 @@
      - [JavaScript-Good-Parts-Crockford](https://www.amazon.in/JavaScript-Good-Parts-Crockford/dp/8184045220/ref=pd_sbs_14_1/262-6653888-8056237?_encoding=UTF8&pd_rd_i=8184045220&pd_rd_r=e925943b-2c3a-11e9-873e-89a095b53bef&pd_rd_w=vuVBF&pd_rd_wg=4B0EO&pf_rd_p=87667aae-831c-4952-ab47-0ae2a4d747da&pf_rd_r=79FYB1A6VPCBWBADCZQ1&psc=1&refRID=79FYB1A6VPCBWBADCZQ1)
      - [How-JavaScript-Works-Douglas-Crockford](https://www.amazon.in/How-JavaScript-Works-Douglas-Crockford/dp/1949815005)
      - [Professional JavaScript for Web Developers - Nicholas-Zakas](https://www.amazon.in/Professional-JavaScript-Developers-Nicholas-Zakas-ebook/dp/B006PW2URI)
+
+### Books
+
+* [JS for impatient programmers (read + practice)](https://payhip.com/d/l/f2a3cd952c3596014bfadfc8b3d89e615aee2d98)
+* [Exploring ES6](https://leanpub.com/login)
+
      
    - ### Tools
      - [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/?utm_source=dcc&utm_medium=redirect&utm_campaign=2018Q2)

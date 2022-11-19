@@ -7,6 +7,7 @@
 
 ### Video courses
 * [Java Programming Masterclass covering Java 11 & Java 17 | Udemy | Team Buchalka](https://www.udemy.com/course/java-the-complete-java-developer-course/)
+* [Coding with John Tutorials | youtube](https://www.youtube.com/watch?v=1-JBFJ8Xar0&list=PLkeaG1zpPTHhXOfy-mFbdqd1Zz4GnjcpC)
 * [Learn Code With Durgesh | youtube](https://www.youtube.com/c/LearnCodeWithDurgesh)
 * [Maven Crash Course | Udemy | Bharath Thippireddy ](https://www.udemy.com/course/mavencrashcourse/)    
          

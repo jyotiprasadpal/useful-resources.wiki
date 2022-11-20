@@ -7,7 +7,8 @@
      - [CLR via C# (Developer Reference)](https://www.amazon.in/CLR-via-C-Developer-Reference-ebook/dp/B00JDMQJKQ/ref=sr_1_1?crid=374BYDP0ZC92O&keywords=clr+via+c%23+4th+edition&qid=1668274348&qu=eyJxc2MiOiIxLjI4IiwicXNhIjoiMC4wMCIsInFzcCI6IjAuMDAifQ%3D%3D&sprefix=CLR+via+%2Caps%2C310&sr=8-1)
      - [C# 11 and .NET 7 – Modern Cross-Platform Development Fundamentals - Seventh Edition: Start building websites and services with ASP.NET Core 7, Blazor, and EF Core 7 | Mark J. Price](https://www.amazon.in/gp/product/1803237805/ref=sw_img_1?smid=A1B3QCSGQH41YA&psc=1)
      - [markjprice/cs10dotnet6](https://github.com/markjprice/cs10dotnet6/blob/main/book-links.md#signalr)
-     - [Programming ASP.NET Core | Dino Esposito](https://www.amazon.in/Dino-Esposito/e/B001ILIFJ8/ref=dp_byline_cont_book_1)
+     - [Programming ASP.NET Core | Dino Esposito](https://www.amazon.in/Dino-Esposito/e/B001ILIFJ8/ref=dp_byline_cont_book_1)  
+     - [Professional C# and .NET | Christian Nagel](https://www.amazon.in/Christian-Nagel/e/B001HD1WLA?ref=sr_ntt_srch_lnk_1&qid=1668962278&sr=8-1)
 
    - ### Tools
      - [Visual Studio](https://visualstudio.microsoft.com/)

@@ -1,13 +1,21 @@
-  - ### Video courses
-     Advanced Javascript by Andrei
-     - [Course](https://www.udemy.com/advanced-javascript-concepts/)
-     - [Gihub page](https://github.com/zero-to-mastery)
-     - [Dicord community](https://discord.gg/nVmbHYY)
-  - ### Blogs/Articles/Tutorials
-     - [JavaScript - MDN Web docs](https://developer.mozilla.org/bm/docs/Web/JavaScript)
-     - [2ality – JavaScript and more](http://2ality.blogspot.com/)
-     - [Douglas Crockford](https://www.crockford.com/)
-     - [Blogs - Nicholas C. Zakas](https://www.nczonline.net)
+### Video courses
+
+* [Advanced Javascript by Andrei | Udemy](https://www.udemy.com/advanced-javascript-concepts/)
+  * [Gihub page](https://github.com/zero-to-mastery)
+  * [Dicord community](https://discord.gg/nVmbHYY)
+* [Crockford on JavaScript](https://www.youtube.com/watch?v=JxAXlJEmNMg&list=PL7664379246A246CB)
+* [JavaScript: The Good Parts | Douglas Crockford](https://app.pluralsight.com/courses/14a8bbaf-1651-46a5-863e-91b7494f2892/table-of-contents)
+* [Advanced JavaScript | Kyle Simpson](https://www.pluralsight.com/authors/kyle-simpson)
+* [Functional-Lite JavaScript | Kyle Simpson](https://www.pluralsight.com/authors/kyle-simpson)
+* [ES6: The Right Parts | Kyle Simpson](https://www.pluralsight.com/authors/kyle-simpson)
+* [Rethinking Asynchronous Programming | Kyle Simpson](https://www.pluralsight.com/authors/kyle-simpson)
+* [ES6 Tutorials | Youtube ](https://www.youtube.com/watch?v=DHvZLI7Db8E&list=PLZlA0Gpn_vH-0FlQnruw2rd1HuiYJHHkm)
+
+### Blogs/Articles/Tutorials
+* [JavaScript - MDN Web docs](https://developer.mozilla.org/bm/docs/Web/JavaScript)
+* [2ality – JavaScript and more](http://2ality.blogspot.com/)
+* [Douglas Crockford](https://www.crockford.com/)
+* [Blogs - Nicholas C. Zakas](https://www.nczonline.net)
      
      this
      - [JavaScript’s this: how it works, where it can trip you up - Axel Rauschmayer](http://2ality.com/2014/05/this.html)

@@ -24,6 +24,12 @@
      Scopes, Environments and Closures
      - [Chapter 16. Variables: Scopes, Environments, and Closures - Axel Rauschmayer](http://speakingjs.com/es5/ch16.html)
      
+     Spread/Rest operator
+     - [ES2018: Rest/Spread Properties | 2ality | Axel](https://2ality.com/2016/10/rest-spread-properties.html)
+
+     Array/Object Destructuring
+     - [Why Is Array/Object Destructuring So Useful And How To Use It | youtube](https://www.youtube.com/watch?v=NIq3qLaHCIs&t=255s)    
+     
      JS OOP
      - [The Four Layers of JavaScript OOP - O'Reilly Webcast - Vide0 - Axel Rauschmayer](https://www.youtube.com/watch?v=VJOTcUsD2kA&t=6m16s)
      - [ECMAScript 6: new OOP features besides classes - Axel Rauschmayer](http://2ality.com/2014/12/es6-oop.html)

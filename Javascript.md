@@ -108,9 +108,10 @@
 
 ### Books
 
-* [JS for impatient programmers (read + practice)](https://payhip.com/d/l/f2a3cd952c3596014bfadfc8b3d89e615aee2d98)
+* [JS for impatient programmers (read + practice) | Dr. Axel Rauschmayer](https://payhip.com/d/l/f2a3cd952c3596014bfadfc8b3d89e615aee2d98)
 * [Exploring ES6](https://leanpub.com/login)
-
+* [JavaScript for impatient programmers | Dr. Axel Rauschmayer](https://exploringjs.com/impatient-js/toc.html)
+* [Exploring JS: JavaScript books for programmers | Dr. Axel Rauschmayer](https://exploringjs.com/)
      
    - ### Tools
      - [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/?utm_source=dcc&utm_medium=redirect&utm_campaign=2018Q2)

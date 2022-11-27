@@ -11,6 +11,9 @@
 * [Deploy Java Spring Apps Online to Amazon Cloud (AWS) | Udemy | Chad Darby & Harinath](https://www.udemy.com/course/full-stack-angular-spring-boot-tutorial/)
 * [Full Stack: Angular and Java Spring Boot E-Commerce Website | Udemy | Chad Darby & Harinath](https://www.udemy.com/course/full-stack-angular-spring-boot-tutorial/)
 
+### Spring Core
+
+
 ### Spring Security  
 * [Spring Security Basics | JavaBrains](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTYTEooakHchTGglSvkZAjnE)
 * [OAuth 2.0 and OpenID Connect (in plain English) | Youtube](https://www.youtube.com/watch?v=996OiexHze0)
@@ -20,24 +23,22 @@
 * [Spring REST API + OAuth2 + Angular](https://www.baeldung.com/rest-api-spring-oauth2-angular)
 * [OAuth 2 Introduction](https://www.techgeeknext.com/spring-boot-security/oauth2-introduction)
 * [OAuth2 - Google Authorization Server](https://www.techgeeknext.com/spring-boot-security/google-oauth2)
-  
-### Spring JPA
-* [Joining Tables With Spring Data JPA Specifications | Baeldung](https://www.baeldung.com/spring-jpa-joining-tables)
 
-### Swagger
+### Spring REST
 * [How to add Swagger to Spring Boot - Brain Bytes | Youtube](https://www.youtube.com/watch?v=gduKpLW_vdY&t=544s)
 * [How to configure Swagger in Spring Boot - Brain Bytes | Youtube](https://www.youtube.com/watch?v=8s9I1G4tXhA)
 
+### Spring Data
+* [Joining Tables With Spring Data JPA Specifications | Baeldung](https://www.baeldung.com/spring-jpa-joining-tables)
+
 ### Embedded in-memory database
 * [Getting Started With Apache Derby | Baeldung](https://www.baeldung.com/java-apache-derby)
-        
-### Books
-* [Spring Boot in Action | Craig Walls](https://www.amazon.in/gp/product/1617292540/ref=ppx_od_dt_b_asin_image_s00?ie=UTF8&psc=1)
 
-# Questions
-* What are the advantages of spring boot over using spring?
-* What happens in background when we run springboot app?
-* what are devtools in springboot?
-* How can we add custom endpoint in spring boot actuator?
-* What is autoconfiguration? How do you disable autoconfiguration? 
-* What is the difference between RestController and RequestMapping annotation?
+### **Books**
+* [Spring in Action | Craig Walls](https://www.amazon.in/Spring-Action-Fifth-Craig-Walls/dp/1617294942)
+* [Spring Boot in Action | Craig Walls](https://www.amazon.in/gp/product/1617292540/ref=ppx_od_dt_b_asin_image_s00?ie=UTF8&psc=1)
+* [Spring @Component Annotation | https://www.baeldung.com/](https://www.baeldung.com/spring-component-annotation)
+
+###  Questions
+* [Spring interview questions | Edureka](https://www.edureka.co/blog/interview-questions/spring-interview-questions/)
+

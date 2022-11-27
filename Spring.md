@@ -31,6 +31,10 @@
 ### Spring Data
 * [Joining Tables With Spring Data JPA Specifications | Baeldung](https://www.baeldung.com/spring-jpa-joining-tables)
 
+### Spring Boot
+
+### Spring Cloud
+
 ### Embedded in-memory database
 * [Getting Started With Apache Derby | Baeldung](https://www.baeldung.com/java-apache-derby)
 

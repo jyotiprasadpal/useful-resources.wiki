@@ -3,10 +3,12 @@
 * [Spring Tutorial | tutorialspoint](https://www.tutorialspoint.com/spring/)
 * [Spring Boot Tutorial | tutorialspoint](https://www.tutorialspoint.com/spring_boot/index.htm)
 * [Spring Boot Tutorial | javatpoint](https://www.javatpoint.com/spring-boot-tutorial)
+* [How Spring MVC Makes Easy to Create RESTful Web Services in Java](https://javarevisited.blogspot.com/2018/01/7-reasons-for-using-spring-to-develop-RESTful-web-service.html)
    
 ### Video courses
-* [Spring Boot Quick Start | JavaBrains](https://www.youtube.com/watch?v=msXL2oDexqw&list=PLqq-6Pq4lTTbx8p2oCgcAQGQyqN8XeA1x)
+* [Spring Boot Quick Start | JavaBrains | youtube](https://www.youtube.com/watch?v=msXL2oDexqw&list=PLqq-6Pq4lTTbx8p2oCgcAQGQyqN8XeA1x)
 * [Spring & Hibernate for Beginners (includes Spring Boot) | Udemy | Chad Darby](https://www.udemy.com/course/spring-hibernate-tutorial/)
+* [Master Microservices with Spring Boot and Spring Cloud | in28Minutes | Udemy](https://www.udemy.com/course/microservices-with-spring-boot-and-spring-cloud/)
 * [Introducing Spring Boot | Udemy](https://www.udemy.com/course/draft/760202/learn/lecture/4538362?start=0#overview)
 * [Deploy Java Spring Apps Online to Amazon Cloud (AWS) | Udemy | Chad Darby & Harinath](https://www.udemy.com/course/full-stack-angular-spring-boot-tutorial/)
 * [Full Stack: Angular and Java Spring Boot E-Commerce Website | Udemy | Chad Darby & Harinath](https://www.udemy.com/course/full-stack-angular-spring-boot-tutorial/)

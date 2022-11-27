@@ -1,5 +1,10 @@
-### Video courses
+### Blogs/Articles/Tutorials
+* [JavaScript - MDN Web docs](https://developer.mozilla.org/bm/docs/Web/JavaScript)
+* [2ality – JavaScript and more](http://2ality.blogspot.com/)
+* [Douglas Crockford](https://www.crockford.com/)
+* [Blogs - Nicholas C. Zakas](https://www.nczonline.net)
 
+### Video courses
 * [Advanced Javascript by Andrei | Udemy](https://www.udemy.com/advanced-javascript-concepts/)
   * [Gihub page](https://github.com/zero-to-mastery)
   * [Dicord community](https://discord.gg/nVmbHYY)
@@ -11,11 +16,23 @@
 * [Rethinking Asynchronous Programming | Kyle Simpson](https://www.pluralsight.com/authors/kyle-simpson)
 * [ES6 Tutorials | Youtube ](https://www.youtube.com/watch?v=DHvZLI7Db8E&list=PLZlA0Gpn_vH-0FlQnruw2rd1HuiYJHHkm)
 
-### Blogs/Articles/Tutorials
-* [JavaScript - MDN Web docs](https://developer.mozilla.org/bm/docs/Web/JavaScript)
-* [2ality – JavaScript and more](http://2ality.blogspot.com/)
-* [Douglas Crockford](https://www.crockford.com/)
-* [Blogs - Nicholas C. Zakas](https://www.nczonline.net)
+### Books
+
+* [JS for impatient programmers (read + practice) | Dr. Axel Rauschmayer](https://payhip.com/d/l/f2a3cd952c3596014bfadfc8b3d89e615aee2d98)
+* [Exploring ES6](https://leanpub.com/login)
+* [JavaScript for impatient programmers | Dr. Axel Rauschmayer](https://exploringjs.com/impatient-js/toc.html)
+* [Exploring JS: JavaScript books for programmers | Dr. Axel Rauschmayer](https://exploringjs.com/)
+* [speakingjs - Axel Rauschmayer](http://speakingjs.com/es5/)
+* [Exploring ES6 - Axel Rauschmayer](http://exploringjs.com/es6.html)
+* [Setting up ES6- Axel Rauschmayer](https://leanpub.com/setting-up-es6/read)
+* [Behind the scenes of my latest book on JavaScript - Axel Rauschmayer](http://2ality.com/2018/08/impatient-js.html)
+* [Understanding ECMASCRIPT 6](https://leanpub.com/understandinges6/read)
+* [You-Dont-Know-JS - Kyle Simpson](https://github.com/getify/You-Dont-Know-JS)     
+* [javascript-allonge](https://github.com/raganwald/javascript-allonge)
+* [javascript-allonge](https://leanpub.com/javascriptallongesix/read)
+* [JavaScript-Good-Parts-Crockford](https://www.amazon.in/JavaScript-Good-Parts-Crockford/dp/8184045220/ref=pd_sbs_14_1/262-6653888-8056237?_encoding=UTF8&pd_rd_i=8184045220&pd_rd_r=e925943b-2c3a-11e9-873e-89a095b53bef&pd_rd_w=vuVBF&pd_rd_wg=4B0EO&pf_rd_p=87667aae-831c-4952-ab47-0ae2a4d747da&pf_rd_r=79FYB1A6VPCBWBADCZQ1&psc=1&refRID=79FYB1A6VPCBWBADCZQ1)
+* [How-JavaScript-Works-Douglas-Crockford](https://www.amazon.in/How-JavaScript-Works-Douglas-Crockford/dp/1949815005)
+[Professional JavaScript for Web Developers - Nicholas-Zakas](https://www.amazon.in/Professional-JavaScript-Developers-Nicholas-Zakas-ebook/dp/B006PW2URI)
      
      this
      - [JavaScript’s this: how it works, where it can trip you up - Axel Rauschmayer](http://2ality.com/2014/05/this.html)
@@ -91,27 +108,6 @@
      - [Using npm as a Build Tool](https://scotch.io/tutorials/using-npm-as-a-build-tool)
      - [Using Npm Scripts as a Build Tool](https://deliciousbrains.com/npm-build-script/)
      - [How to Use npm as a Build Tool](https://www.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/)
-    
-   - ### Books
-     - [Exploring JS: JavaScript books for programmers - Axel Rauschmayer](http://exploringjs.com/)
-     - [speakingjs - Axel Rauschmayer](http://speakingjs.com/es5/)
-     - [Exploring ES6 - Axel Rauschmayer](http://exploringjs.com/es6.html)
-     - [Setting up ES6- Axel Rauschmayer](https://leanpub.com/setting-up-es6/read)
-     - [Behind the scenes of my latest book on JavaScript - Axel Rauschmayer](http://2ality.com/2018/08/impatient-js.html)
-     - [Understanding ECMASCRIPT 6](https://leanpub.com/understandinges6/read)
-     - [You-Dont-Know-JS - Kyle Simpson](https://github.com/getify/You-Dont-Know-JS)     
-     - [javascript-allonge](https://github.com/raganwald/javascript-allonge)
-     - [javascript-allonge](https://leanpub.com/javascriptallongesix/read)
-     - [JavaScript-Good-Parts-Crockford](https://www.amazon.in/JavaScript-Good-Parts-Crockford/dp/8184045220/ref=pd_sbs_14_1/262-6653888-8056237?_encoding=UTF8&pd_rd_i=8184045220&pd_rd_r=e925943b-2c3a-11e9-873e-89a095b53bef&pd_rd_w=vuVBF&pd_rd_wg=4B0EO&pf_rd_p=87667aae-831c-4952-ab47-0ae2a4d747da&pf_rd_r=79FYB1A6VPCBWBADCZQ1&psc=1&refRID=79FYB1A6VPCBWBADCZQ1)
-     - [How-JavaScript-Works-Douglas-Crockford](https://www.amazon.in/How-JavaScript-Works-Douglas-Crockford/dp/1949815005)
-     - [Professional JavaScript for Web Developers - Nicholas-Zakas](https://www.amazon.in/Professional-JavaScript-Developers-Nicholas-Zakas-ebook/dp/B006PW2URI)
-
-### Books
-
-* [JS for impatient programmers (read + practice) | Dr. Axel Rauschmayer](https://payhip.com/d/l/f2a3cd952c3596014bfadfc8b3d89e615aee2d98)
-* [Exploring ES6](https://leanpub.com/login)
-* [JavaScript for impatient programmers | Dr. Axel Rauschmayer](https://exploringjs.com/impatient-js/toc.html)
-* [Exploring JS: JavaScript books for programmers | Dr. Axel Rauschmayer](https://exploringjs.com/)
      
    - ### Tools
      - [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/?utm_source=dcc&utm_medium=redirect&utm_campaign=2018Q2)

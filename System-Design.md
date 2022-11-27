@@ -2,3 +2,6 @@
 
 
 ## Books
+* [DESIGNING DATA INTENSIVE APPLICATIONS: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems | Martin Kleppmann](https://www.amazon.in/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/9352135245/ref=pd_bxgy_img_sccl_1/257-9929328-2315004?pd_rd_w=ljG9y&content-id=amzn1.sym.d68c4347-8b80-4998-9474-4671a1e32e96&pf_rd_p=d68c4347-8b80-4998-9474-4671a1e32e96&pf_rd_r=8SZ50RQ042D5BTJ7NSP6&pd_rd_wg=Bi4yu&pd_rd_r=b2cad642-d095-4b13-9d31-67260216fd28&pd_rd_i=9352135245&psc=1)
+* [System Design Interview – An Insider's Guide | Alex Xu](https://www.amazon.in/System-Design-Interview-Insiders-Guide/dp/1736049100/ref=pd_bxgy_img_sccl_2/257-9929328-2315004?pd_rd_w=ljG9y&content-id=amzn1.sym.d68c4347-8b80-4998-9474-4671a1e32e96&pf_rd_p=d68c4347-8b80-4998-9474-4671a1e32e96&pf_rd_r=8SZ50RQ042D5BTJ7NSP6&pd_rd_wg=Bi4yu&pd_rd_r=b2cad642-d095-4b13-9d31-67260216fd28&pd_rd_i=1736049100&psc=1)
+* [System Design Interview – An Insider's Guide: Volume 2 | Alex Xu & Sahn Lam](https://www.amazon.in/System-Design-Interview-Insiders-Guide/dp/1736049119/ref=pd_bxgy_img_sccl_2/257-9929328-2315004?pd_rd_w=LnN0A&content-id=amzn1.sym.d68c4347-8b80-4998-9474-4671a1e32e96&pf_rd_p=d68c4347-8b80-4998-9474-4671a1e32e96&pf_rd_r=EMTW4CY712HDWDZBFXYZ&pd_rd_wg=JWdWy&pd_rd_r=cecf9229-13d1-48d2-8ed5-18f621df15b2&pd_rd_i=1736049119&psc=1)

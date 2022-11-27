@@ -5,6 +5,9 @@
 * [Liskov Substitution Principle - Richard Carr](http://www.blackwasp.co.uk/lsp.aspx)
 * [java-design-patterns | github](https://github.com/jyotiprasadpal/java-design-patterns)
    
+### Videos
+* [Design Patterns in Java | Udemy | Dmitri Nesturuk](https://www.udemy.com/course/design-patterns-java/)
+
 ### Books
 * [Design Patterns | Erich Gamma](https://www.amazon.in/Design-Patterns-Erich-Gamma/dp/9332555400?psc=1&pd_rd_w=Fa1B5&content-id=amzn1.sym.7ce39c27-aa1b-41c4-a14f-fbd9f9036149&pf_rd_p=7ce39c27-aa1b-41c4-a14f-fbd9f9036149&pf_rd_r=SXXX1WB75WEJ94TKCVRD&pd_rd_wg=zHaXh&pd_rd_r=a66ef828-597b-401a-bdf4-8b463636f5c8&ref_=sspa_dk_rhf_search_pt_sub_1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzVFQ2RlBXTU5MMU5OJmVuY3J5cHRlZElkPUEwNTc2Nzk1MlZDNkRJNlAwRjFGUCZlbmNyeXB0ZWRBZElkPUEwMDMxNjk0MkQ0QVVLQVVQOEJEQyZ3aWRnZXROYW1lPXNwX3JoZl9zZWFyY2hfcGVyc29uYWxpemVkJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==)
 * [Head First Design Patterns: A Brain-Friendly Guide - Eric Freeman](https://www.amazon.com/Head-First-Design-Patterns-Freeman/dp/0596007124/ref=as_li_ss_tl?s=books&ie=UTF8&qid=1453086523&sr=1-1&keywords=java+design+patterns&linkCode=sl1&tag=luv2code-20&linkId=053f4de8e56877293c87d94e71b3f71d)

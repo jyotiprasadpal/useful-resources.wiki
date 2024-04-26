@@ -8,8 +8,9 @@
 * [90+ React Projects with Source Code [2024]](https://www.geeksforgeeks.org/reactjs-projects/?ref=shm)
 * [React Interview Questions and Answers](https://www.geeksforgeeks.org/react-interview-questions/)
 * [ReactJS Examples](https://www.geeksforgeeks.org/reactjs-examples/?ref=shm)
-* [What is prop drilling and how to avoid it ?](https://www.geeksforgeeks.org/what-is-prop-drilling-and-how-to-avoid-it/)
 * [ReactJS Advanced Guides Complete Reference](https://www.geeksforgeeks.org/reactjs-advanced-guides-complete-reference/?ref=shm)
 
 # Important topics
+* [What is prop drilling and how to avoid it ?](https://www.geeksforgeeks.org/what-is-prop-drilling-and-how-to-avoid-it/)
+* [Understanding Virtual DOM in React](https://refine.dev/blog/react-virtual-dom/#react-virtual-dom-vs-shadow-dom)
 

@@ -1,3 +1,7 @@
+# Official documentation
+* [Learn React](https://react.dev/learn)
+* [React - API reference](https://react.dev/reference/react)
+
 # Books
 
 # Videos

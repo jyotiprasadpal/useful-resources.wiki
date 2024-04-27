@@ -4,6 +4,7 @@
 * [Getting Started with Redux](https://redux.js.org/introduction/getting-started)
 * [Getting Started with React Redux](https://react-redux.js.org/introduction/getting-started)
 * [Getting Started with Redux Toolkit](https://redux-toolkit.js.org/introduction/getting-started)
+* [vitejs - create react project](https://vitejs.dev/guide/)
 
 # Books
 

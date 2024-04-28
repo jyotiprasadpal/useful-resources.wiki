@@ -15,7 +15,8 @@
 
 # Articles, Blogs, Github
 * [90+ React Projects with Source Code [2024]](https://www.geeksforgeeks.org/reactjs-projects/?ref=shm)
-* [The Easy Way to Use Redux Toolkit in React](https://www.mitrais.com/news-updates/the-easy-way-to-use-redux-toolkit-in-react/)
+* [The Easy Way to Use Redux Toolkit in React - theme setting](https://www.mitrais.com/news-updates/the-easy-way-to-use-redux-toolkit-in-react/)
+* [How to Use Redux and Redux Toolkit – Tutorial for Beginners - todo list](https://www.freecodecamp.org/news/redux-and-redux-toolkit-for-beginners/)
 * [ReactJS Examples](https://www.geeksforgeeks.org/reactjs-examples/?ref=shm)
 * [ReactJS Advanced Guides Complete Reference](https://www.geeksforgeeks.org/reactjs-advanced-guides-complete-reference/?ref=shm)
 * [React Interview Questions and Answers](https://www.geeksforgeeks.org/react-interview-questions/)

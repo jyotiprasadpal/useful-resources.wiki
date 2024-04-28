@@ -17,6 +17,7 @@
 * [90+ React Projects with Source Code [2024]](https://www.geeksforgeeks.org/reactjs-projects/?ref=shm)
 * [The Easy Way to Use Redux Toolkit in React - theme setting](https://www.mitrais.com/news-updates/the-easy-way-to-use-redux-toolkit-in-react/)
 * [How to Use Redux and Redux Toolkit – Tutorial for Beginners - todo list](https://www.freecodecamp.org/news/redux-and-redux-toolkit-for-beginners/)
+* [Redux-Toolkit example with CRUD Application](https://www.bezkoder.com/redux-toolkit-example-crud/)
 * [ReactJS Examples](https://www.geeksforgeeks.org/reactjs-examples/?ref=shm)
 * [ReactJS Advanced Guides Complete Reference](https://www.geeksforgeeks.org/reactjs-advanced-guides-complete-reference/?ref=shm)
 * [React Interview Questions and Answers](https://www.geeksforgeeks.org/react-interview-questions/)
@@ -26,4 +27,12 @@
 # Important topics
 * [What is prop drilling and how to avoid it ?](https://www.geeksforgeeks.org/what-is-prop-drilling-and-how-to-avoid-it/)
 * [Understanding Virtual DOM in React](https://refine.dev/blog/react-virtual-dom/#react-virtual-dom-vs-shadow-dom)
+
+# useful commands to set up project with redux toolkit
+* `npm create vite@latest your-project-name -- --template react`
+* `cd your-project-name`
+* `npm install`
+* `npm install react-redux`
+* `npm install @reduxjs/toolkit`
+
 

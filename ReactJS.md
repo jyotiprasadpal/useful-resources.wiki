@@ -32,7 +32,8 @@
 * `npm create vite@latest your-project-name -- --template react`
 * `cd your-project-name`
 * `npm install`
-* `npm install react-redux`
-* `npm install @reduxjs/toolkit`
+* `npm install @reduxjs/toolkit react-redux`
+* `npm install @reduxjs/toolkit react-redux --legacy-peer-deps`  [In case of any errors, try this. Refer: https://stackoverflow.com/questions/66020820/npm-when-to-use-force-and-legacy-peer-deps]
+
 
 

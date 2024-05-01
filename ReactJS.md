@@ -28,6 +28,7 @@
 * [Redux Interview Questions](https://www.interviewbit.com/redux-interview-questions/)
 
 # Important topics
+* [ReactJS State: SetState, Props and State Explained - State vs Props](https://www.simplilearn.com/tutorials/reactjs-tutorial/reactjs-state#:~:text=StackExplore%20Program-,What%20Is%20'State'%20in%20ReactJS%3F,%2C%20the%20component%20re%2Drenders.)
 * [What is prop drilling and how to avoid it ?](https://www.geeksforgeeks.org/what-is-prop-drilling-and-how-to-avoid-it/)
 * [How to Use the React Context API in Your Projects](https://www.freecodecamp.org/news/context-api-in-react/)
 * [React Context API: What is it and How it works?](https://www.loginradius.com/blog/engineering/react-context-api/)

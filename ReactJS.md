@@ -12,6 +12,7 @@
 * [React - The Complete Guide 2024 (incl. React Router & Redux) - Maximilian ](https://www.udemy.com/course/react-the-complete-guide-incl-redux/)
 * [Modern React with Redux [2024 Update] - Stephen Grider](https://www.udemy.com/course/react-redux/)
 * [Redux Tutorial - Learn Redux from Scratch - Mosh](https://www.youtube.com/watch?v=poQXNp9ItL4)
+* [Fundamentals of Redux Course from Dan Abramov](https://egghead.io/courses/fundamentals-of-redux-course-from-dan-abramov-bd5cc867)
 
 # Articles, Blogs, Github
 * [90+ React Projects with Source Code [2024]](https://www.geeksforgeeks.org/reactjs-projects/?ref=shm)
@@ -30,6 +31,7 @@
 * [How to Use the React Context API in Your Projects](https://www.freecodecamp.org/news/context-api-in-react/)
 * [React Context API: What is it and How it works?](https://www.loginradius.com/blog/engineering/react-context-api/)
 * [Understanding Virtual DOM in React](https://refine.dev/blog/react-virtual-dom/#react-virtual-dom-vs-shadow-dom)
+* [Redux Fundamentals, Part 1: Redux Overview (look at the diagram somewhere below in the page)](https://redux.js.org/tutorials/fundamentals/part-1-overview)
 * [Redux Toolkit Setup Tutorial](https://dev.to/raaynaldo/redux-toolkit-setup-tutorial-5fjf)
 * [Choosing Between Context API and Redux in React: A Practical Guide](https://www.scalablepath.com/react/context-api-vs-redux)
 

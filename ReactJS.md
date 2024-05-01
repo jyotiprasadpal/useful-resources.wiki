@@ -35,6 +35,7 @@
 * [Redux Fundamentals, Part 1: Redux Overview (look at the diagram somewhere below in the page)](https://redux.js.org/tutorials/fundamentals/part-1-overview)
 * [Redux Toolkit Setup Tutorial](https://dev.to/raaynaldo/redux-toolkit-setup-tutorial-5fjf)
 * [Choosing Between Context API and Redux in React: A Practical Guide](https://www.scalablepath.com/react/context-api-vs-redux)
+* [What Is "Lifting State Up" in React?](https://www.freecodecamp.org/news/what-is-lifting-state-up-in-react/)
 
 # useful commands to set up project with redux toolkit
 * `npm create vite@latest your-project-name -- --template react`

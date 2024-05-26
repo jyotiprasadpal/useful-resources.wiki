@@ -18,9 +18,10 @@
 
 ### Books
 
-* [JS for impatient programmers (read + practice) | Dr. Axel Rauschmayer](https://payhip.com/d/l/f2a3cd952c3596014bfadfc8b3d89e615aee2d98)
-* [Exploring ES6](https://leanpub.com/login)
 * [JavaScript for impatient programmers | Dr. Axel Rauschmayer](https://exploringjs.com/impatient-js/toc.html)
+* [JS for impatient programmers (read + practice) | Dr. Axel Rauschmayer](https://payhip.com/d/l/f2a3cd952c3596014bfadfc8b3d89e615aee2d98)
+* [JS for impatient programmers (read + practice) - Impatient JS ES2022 (book, exercises, quizzes) | Dr. Axel Rauschmayer](https://payhip.com/d/l/6a594ff5351ca2344814b7cea1cb334d14614a17)
+* [Exploring ES6](https://leanpub.com/login)
 * [Exploring JS: JavaScript books for programmers | Dr. Axel Rauschmayer](https://exploringjs.com/)
 * [speakingjs - Axel Rauschmayer](http://speakingjs.com/es5/)
 * [Exploring ES6 - Axel Rauschmayer](http://exploringjs.com/es6.html)

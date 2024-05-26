@@ -119,5 +119,3 @@
      - [emmet-cheat-sheet](https://docs.emmet.io/cheat-sheet/)
      - [caniuse](https://caniuse.com/)
      - [Postman (@postmanclient)](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop?hl=en)
-
-# Questions

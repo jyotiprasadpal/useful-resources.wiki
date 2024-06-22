@@ -15,7 +15,8 @@
 * [Redux Tutorial - Learn Redux from Scratch - Mosh](https://www.youtube.com/watch?v=poQXNp9ItL4)
 * [Fundamentals of Redux Course from Dan Abramov](https://egghead.io/courses/fundamentals-of-redux-course-from-dan-abramov-bd5cc867)
 
-# Articles, Blogs, Github
+# Articles, Blogs, Tutorials, Github
+* [React Tutorial - w3schools](https://www.w3schools.com/REACT/)
 * [90+ React Projects with Source Code [2024]](https://www.geeksforgeeks.org/reactjs-projects/?ref=shm)
 * [15 Stunning React JS Projects for Beginners in 2024 [Source Code]](https://www.knowledgehut.com/blog/web-development/react-js-projects-for-beginners)
 * [The Easy Way to Use Redux Toolkit in React - theme setting](https://www.mitrais.com/news-updates/the-easy-way-to-use-redux-toolkit-in-react/)
@@ -23,9 +24,6 @@
 * [Redux-Toolkit example with CRUD Application](https://www.bezkoder.com/redux-toolkit-example-crud/)
 * [ReactJS Examples](https://www.geeksforgeeks.org/reactjs-examples/?ref=shm)
 * [ReactJS Advanced Guides Complete Reference](https://www.geeksforgeeks.org/reactjs-advanced-guides-complete-reference/?ref=shm)
-* [React Interview Questions and Answers](https://www.geeksforgeeks.org/react-interview-questions/)
-* [React Redux Interview Questions And Answers](https://www.geeksforgeeks.org/react-redux-interview-questions-and-answers/)
-* [Redux Interview Questions](https://www.interviewbit.com/redux-interview-questions/)
 
 # Important topics
 * [ReactJS State: SetState, Props and State Explained - State vs Props](https://www.simplilearn.com/tutorials/reactjs-tutorial/reactjs-state#:~:text=StackExplore%20Program-,What%20Is%20'State'%20in%20ReactJS%3F,%2C%20the%20component%20re%2Drenders.)
@@ -43,6 +41,9 @@
 * [reactjs-interview-questions](https://github.com/sudheerj/reactjs-interview-questions)
 * [30 ReactJS Coding Interview Questions for Beginner, Mid-Level and Expert Developers](https://codeinterview.io/blog/reactjs-coding-interview-questions/)
 * [45 advanced React.js interview questions](https://www.testgorilla.com/blog/advanced-react-js-interview-questions/)
+* [React Interview Questions and Answers](https://www.geeksforgeeks.org/react-interview-questions/)
+* [React Redux Interview Questions And Answers](https://www.geeksforgeeks.org/react-redux-interview-questions-and-answers/)
+* [Redux Interview Questions](https://www.interviewbit.com/redux-interview-questions/)
 
 # Useful commands to set up project with redux toolkit
 * `npm create vite@latest your-project-name -- --template react`

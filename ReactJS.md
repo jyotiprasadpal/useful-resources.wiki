@@ -17,6 +17,7 @@
 
 # Articles, Blogs, Tutorials, Github
 * [React Tutorial - w3schools](https://www.w3schools.com/REACT/)
+* ["react" posts - Dmitri Pavlutin](https://dmitripavlutin.com/tag/react/)
 * [90+ React Projects with Source Code [2024]](https://www.geeksforgeeks.org/reactjs-projects/?ref=shm)
 * [15 Stunning React JS Projects for Beginners in 2024 [Source Code]](https://www.knowledgehut.com/blog/web-development/react-js-projects-for-beginners)
 * [The Easy Way to Use Redux Toolkit in React - theme setting](https://www.mitrais.com/news-updates/the-easy-way-to-use-redux-toolkit-in-react/)
@@ -27,6 +28,9 @@
 
 # Important topics
 * [ReactJS State: SetState, Props and State Explained - State vs Props](https://www.simplilearn.com/tutorials/reactjs-tutorial/reactjs-state#:~:text=StackExplore%20Program-,What%20Is%20'State'%20in%20ReactJS%3F,%2C%20the%20component%20re%2Drenders.)
+* [How to Use React Hooks – useEffect, useState, and useContext Code Examples](https://www.freecodecamp.org/news/react-hooks-useeffect-usestate-and-usecontext/)
+* [React useRef() Hook Explained in 3 Steps](https://dmitripavlutin.com/react-useref/)
+* [A Simple Explanation of React.useEffect()](https://dmitripavlutin.com/react-useeffect-explanation/)
 * [What is prop drilling and how to avoid it ?](https://www.geeksforgeeks.org/what-is-prop-drilling-and-how-to-avoid-it/)
 * [How to Use the React Context API in Your Projects](https://www.freecodecamp.org/news/context-api-in-react/)
 * [React Context API: What is it and How it works?](https://www.loginradius.com/blog/engineering/react-context-api/)

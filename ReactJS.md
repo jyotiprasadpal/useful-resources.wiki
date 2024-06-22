@@ -38,7 +38,13 @@
 * [Choosing Between Context API and Redux in React: A Practical Guide](https://www.scalablepath.com/react/context-api-vs-redux)
 * [What Is "Lifting State Up" in React?](https://www.freecodecamp.org/news/what-is-lifting-state-up-in-react/)
 
-# useful commands to set up project with redux toolkit
+# Interview preparation
+* [40 ReactJS Advanced Interview Questions: Get Hired in 2024](https://www.simplilearn.com/tutorials/reactjs-tutorial/reactjs-interview-questions)
+* [reactjs-interview-questions](https://github.com/sudheerj/reactjs-interview-questions)
+* [30 ReactJS Coding Interview Questions for Beginner, Mid-Level and Expert Developers](https://codeinterview.io/blog/reactjs-coding-interview-questions/)
+* [45 advanced React.js interview questions](https://www.testgorilla.com/blog/advanced-react-js-interview-questions/)
+
+# Useful commands to set up project with redux toolkit
 * `npm create vite@latest your-project-name -- --template react`
 * `cd your-project-name`
 * `npm install`

@@ -39,6 +39,9 @@
 * [Redux Toolkit Setup Tutorial](https://dev.to/raaynaldo/redux-toolkit-setup-tutorial-5fjf)
 * [Choosing Between Context API and Redux in React: A Practical Guide](https://www.scalablepath.com/react/context-api-vs-redux)
 * [What Is "Lifting State Up" in React?](https://www.freecodecamp.org/news/what-is-lifting-state-up-in-react/)
+* [A React useCallback Hook Primer](https://semaphoreci.com/blog/react-usecallback-hook)
+* [The React useEffect Hook for Absolute Beginners](https://www.freecodecamp.org/news/react-useeffect-absolute-beginners/)
+* [Introduction to the New React useEffectEvent Hook](https://semaphoreci.com/blog/useeffectevent)
 
 # Interview preparation
 * [40 ReactJS Advanced Interview Questions: Get Hired in 2024](https://www.simplilearn.com/tutorials/reactjs-tutorial/reactjs-interview-questions)

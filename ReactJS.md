@@ -1,4 +1,5 @@
 # Official documentation
+* [How to Learn React — A roadmap from beginner to advanced](https://www.freecodecamp.org/news/learning-react-roadmap-from-scratch-to-advanced-bff7735531b6/)
 * [Learn React](https://react.dev/learn)
 * [React - API reference](https://react.dev/reference/react)
 * [Getting Started with Redux](https://redux.js.org/introduction/getting-started)
@@ -10,6 +11,7 @@
 * [The Road To Learn React: Your Journey To Master Plain Yet Pragmatic React.Js - Robin](https://www.amazon.in/Road-Learn-React-Pragmatic-React-Js/dp/172004399X/ref=sr_1_12?crid=33FS5EOKC89TG&dib=eyJ2IjoiMSJ9._ABEYqZS7RtR8r0-fF6LMEcRVry1Hu_0FqRj0rRU4oRJvTYmodXzS22T_geuD7983JIcYsd85zUGOoF6znmUcPyKryzEPpeKS3D_QmZcFEXV-C_aFXtL_EqAhS89C7pss3g_MC-yqdjcAw4HFGJhZ7AstbInbkGEM-Pax5CwZGfUYvko_RHLrA-E8EN7OkJlr5qWm7s_yfCCrC9Stevo3354ztkUtEOUpd5_NglwZ5o.jEKIRV-1ki1N2QxPKyHo2q6Lby6X2yp-EUY0yxExpy0&dib_tag=se&keywords=redux+books&qid=1714536016&sprefix=redux+books%2Caps%2C216&sr=8-12#customerReviews)
 
 # Videos
+* [The Beginner's Guide to React - Kent C. Dodds](https://egghead.io/courses/the-beginner-s-guide-to-react)
 * [React - The Complete Guide 2024 (incl. React Router & Redux) - Maximilian ](https://www.udemy.com/course/react-the-complete-guide-incl-redux/)
 * [Modern React with Redux [2024 Update] - Stephen Grider](https://www.udemy.com/course/react-redux/)
 * [Redux Tutorial - Learn Redux from Scratch - Mosh](https://www.youtube.com/watch?v=poQXNp9ItL4)

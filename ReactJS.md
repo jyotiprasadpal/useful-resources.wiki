@@ -16,6 +16,7 @@
 * [The Beginner's Guide to React - Kent C. Dodds](https://egghead.io/courses/the-beginner-s-guide-to-react)
 * [React - The Complete Guide 2024 (incl. React Router & Redux) - Maximilian](https://www.udemy.com/course/react-the-complete-guide-incl-redux/)
 * [Modern React with Redux [2024 Update] - Stephen Grider](https://www.udemy.com/course/react-redux/)
+* [The Ultimate React Course 2024: React, Next.js, Redux & More - Jonas Schmedtmann](https://www.udemy.com/course/the-ultimate-react-course/?couponCode=CPSALEBRAND24)
 * [Redux Tutorial - Learn Redux from Scratch - Mosh](https://www.youtube.com/watch?v=poQXNp9ItL4)
 * [Fundamentals of Redux Course from Dan Abramov](https://egghead.io/courses/fundamentals-of-redux-course-from-dan-abramov-bd5cc867)
 * [React, NodeJS, Express & MongoDB - The MERN Fullstack Guide - Maximilian](https://www.udemy.com/course/react-nodejs-express-mongodb-the-mern-fullstack-guide/?couponCode=CPSALEBRAND24)

@@ -15,10 +15,10 @@
 * [ES6: The Right Parts | Kyle Simpson](https://www.pluralsight.com/authors/kyle-simpson)
 * [Rethinking Asynchronous Programming | Kyle Simpson](https://www.pluralsight.com/authors/kyle-simpson)
 * [ES6 Tutorials | Youtube ](https://www.youtube.com/watch?v=DHvZLI7Db8E&list=PLZlA0Gpn_vH-0FlQnruw2rd1HuiYJHHkm)
-* [Understanding TypeScript - Maximilian](https://www.udemy.com/course/understanding-typescript/?couponCode=CPSALEBRAND24)
-* [Object-oriented Programming in JavaScript - Mos Hamedani](https://www.udemy.com/course/javascript-object-oriented-programming/?couponCode=CPSALEBRAND24)
-* [JavaScript: Understanding the Weird Parts (2024 Edition) - Anthony Alicea](https://www.udemy.com/course/understand-javascript/?kw=Javascript+understanding+the&src=sac&couponCode=CPSALEBRAND24)
-* [The Complete JavaScript Course 2024: From Zero to Expert! - Jonas Schmedtmann](https://www.udemy.com/course/the-complete-javascript-course/?couponCode=CPSALEBRAND24)
+* [JavaScript: Understanding the Weird Parts (2024 Edition) - Anthony Alicea | Udemy](https://www.udemy.com/course/understand-javascript/?kw=Javascript+understanding+the&src=sac&couponCode=CPSALEBRAND24)
+* [The Complete JavaScript Course 2024: From Zero to Expert! - Jonas Schmedtmann | Udemy](https://www.udemy.com/course/the-complete-javascript-course/?couponCode=CPSALEBRAND24)
+* [Object-oriented Programming in JavaScript - Mos Hamedani | Udemy](https://www.udemy.com/course/javascript-object-oriented-programming/?couponCode=CPSALEBRAND24)
+* [Understanding TypeScript - Maximilian | Udemy](https://www.udemy.com/course/understanding-typescript/?couponCode=CPSALEBRAND24)
 
 ### Books
 

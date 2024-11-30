@@ -9,13 +9,17 @@
 
 # Books
 * [The Road To Learn React: Your Journey To Master Plain Yet Pragmatic React.Js - Robin](https://www.amazon.in/Road-Learn-React-Pragmatic-React-Js/dp/172004399X/ref=sr_1_12?crid=33FS5EOKC89TG&dib=eyJ2IjoiMSJ9._ABEYqZS7RtR8r0-fF6LMEcRVry1Hu_0FqRj0rRU4oRJvTYmodXzS22T_geuD7983JIcYsd85zUGOoF6znmUcPyKryzEPpeKS3D_QmZcFEXV-C_aFXtL_EqAhS89C7pss3g_MC-yqdjcAw4HFGJhZ7AstbInbkGEM-Pax5CwZGfUYvko_RHLrA-E8EN7OkJlr5qWm7s_yfCCrC9Stevo3354ztkUtEOUpd5_NglwZ5o.jEKIRV-1ki1N2QxPKyHo2q6Lby6X2yp-EUY0yxExpy0&dib_tag=se&keywords=redux+books&qid=1714536016&sprefix=redux+books%2Caps%2C216&sr=8-12#customerReviews)
+* [React Key Concepts: An in-depth guide to React's core features - Maximilian Schwarzmüller](https://www.amazon.in/React-Key-Concepts-depth-features-ebook/dp/B0D6N1DQRR/ref=sr_1_2?crid=2B3FNK9INQHD9&dib=eyJ2IjoiMSJ9.U1yKbZ23ytleiQppmfRhmlsvGylYRhbKvecVGfFrq8Q.lWcNgXVRcc6THmhxSM3neu2aLH40raToeyy4bM9bEFM&dib_tag=se&keywords=react+key+concepts+by+maximilian&qid=1732934197&sprefix=react+max%2Caps%2C223&sr=8-2)
+* [React 18 Design Patterns and Best Practices - Fourth Edition: Design, build, and deploy production-ready web applications with React by leveraging industry-best practices -  Carlos Santana Rold](https://www.amazon.in/React-Design-Patterns-Best-Practices/dp/1803233109/ref=sr_1_1?crid=GC7ARL3OYSX&dib=eyJ2IjoiMSJ9.4AFRtZ3RGCkqECoaTwjzBeuXkCcSNf3CiSaQmSLsWVvffrAGr_xgemq9l6VH0UzCl41flU_7xth2PntaaYzQDjlB48y3Ux3-4YfHUkWoLjNjttYnyRwZgvefdsdaJeRNmtXO4U4ylffOIXFR26LA_sCBAQ29wh2ASyEJdLjcm3OOzkShwRAjWCr5kLGWIBCS4A0oGH9J-lBya8bUdgwPhQ-UI5ixoZ9gnB5wccpi2Qc.j_lLR2D9c3DMEZFuPQwfF6Xc8j0NWoOq7sbM6qVcfIQ&dib_tag=se&keywords=react+patterns&qid=1732934482&sprefix=react+patterns%2Caps%2C246&sr=8-1)
 
 # Videos
 * [The Beginner's Guide to React - Kent C. Dodds](https://egghead.io/courses/the-beginner-s-guide-to-react)
-* [React - The Complete Guide 2024 (incl. React Router & Redux) - Maximilian ](https://www.udemy.com/course/react-the-complete-guide-incl-redux/)
+* [React - The Complete Guide 2024 (incl. React Router & Redux) - Maximilian](https://www.udemy.com/course/react-the-complete-guide-incl-redux/)
 * [Modern React with Redux [2024 Update] - Stephen Grider](https://www.udemy.com/course/react-redux/)
 * [Redux Tutorial - Learn Redux from Scratch - Mosh](https://www.youtube.com/watch?v=poQXNp9ItL4)
 * [Fundamentals of Redux Course from Dan Abramov](https://egghead.io/courses/fundamentals-of-redux-course-from-dan-abramov-bd5cc867)
+* [React, NodeJS, Express & MongoDB - The MERN Fullstack Guide - Maximilian](https://www.udemy.com/course/react-nodejs-express-mongodb-the-mern-fullstack-guide/?couponCode=CPSALEBRAND24)
+* [Full Stack: React and Java Spring Boot - The Developer Guide - Chad Durby & Eric Roby](https://www.udemy.com/course/full-stack-react-and-java-spring-boot-the-developer-guide/?couponCode=CPSALEBRAND24)
 
 # Articles, Blogs, Tutorials, Github
 * [React Tutorial - w3schools](https://www.w3schools.com/REACT/)

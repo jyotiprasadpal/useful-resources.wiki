@@ -87,4 +87,5 @@
 # Videos
 * [Angular - The Complete Guide (2024 Edition) - Maximilian Schwarzmüller | Udemy](https://www.udemy.com/course/the-complete-guide-to-angular-2/?couponCode=CPSALEBRAND24)
 * [Angular & NodeJS - The MEAN Stack Guide [2024 Edition] Maximilian Schwarzmüller | Udemy](https://www.udemy.com/course/angular-2-and-nodejs-the-practical-guide/?couponCode=CPSALEBRAND24)
-* [Full Stack: Angular and Java Spring Boot E-Commerce Website | Chad Durby & Harinath Kuntamukkala](https://www.udemy.com/course/full-stack-angular-spring-boot-tutorial/?couponCode=CPSALEBRAND24)
+* [Full Stack: Angular and Java Spring Boot E-Commerce Website | Chad Durby & Harinath Kuntamukkala | Udemy](https://www.udemy.com/course/full-stack-angular-spring-boot-tutorial/?couponCode=CPSALEBRAND24)
+* [Build an app with ASPNET Core and Angular from scratch | Neil Cummings | Udemy](https://www.udemy.com/course/build-an-app-with-aspnet-core-and-angular-from-scratch/?couponCode=CPSALEBRAND24)

@@ -1,3 +1,7 @@
+# Documentation
+   - [Angular - The modern web developer's platform](https://angular.io/)
+
+# Articles/Blogs
    - [ANGULAR ARTICLES - thoughtram](https://blog.thoughtram.io/categories/angular-2/)
    - [Angular in depth](https://blog.angularindepth.com/)
    - [Angular in depth - Max Koretskyi, aka Wizard](https://blog.angularindepth.com/@maxim.koretskyi)
@@ -80,4 +84,7 @@
    Deployment
    - [5 Tips Before Deploying your Angular Apps to Production - Rik de Vos](https://medium.com/@rikdevos/5-tips-before-deploying-your-angular-apps-to-production-8313d87600ce)
 
-# Questions
+# Videos
+* [Angular - The Complete Guide (2024 Edition) - Maximilian Schwarzmüller | Udemy](https://www.udemy.com/course/the-complete-guide-to-angular-2/?couponCode=CPSALEBRAND24)
+* [Angular & NodeJS - The MEAN Stack Guide [2024 Edition] Maximilian Schwarzmüller | Udemy](https://www.udemy.com/course/angular-2-and-nodejs-the-practical-guide/?couponCode=CPSALEBRAND24)
+* [Full Stack: Angular and Java Spring Boot E-Commerce Website | Chad Durby & Harinath Kuntamukkala](https://www.udemy.com/course/full-stack-angular-spring-boot-tutorial/?couponCode=CPSALEBRAND24)

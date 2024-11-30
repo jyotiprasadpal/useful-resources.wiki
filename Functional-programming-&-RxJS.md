@@ -36,6 +36,9 @@
     - [Functional-Light-JS - Kyle Simpson](https://github.com/getify/Functional-Light-JS)
     - [Functional Programming in Javascript - Luis Atencio](https://www.amazon.in/Functional-Programming-Javascript-Luis-Atencio/dp/1617292826/ref=olp_product_details?_encoding=UTF8&me=&qid=1549696992&sr=1-2-catcorr)
 
+# Videos
+* [RxJs In Practice (with FREE E-Book) | Angular University](https://www.udemy.com/course/rxjs-course/?kw=rxjs+in+practice&src=sac&couponCode=CPSALEBRAND24)
+
 # Questions
 * How can you design a immutable type?
 * Is immutable good or bad?

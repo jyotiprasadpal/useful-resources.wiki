@@ -2,6 +2,7 @@
 * [How to Learn React — A roadmap from beginner to advanced](https://www.freecodecamp.org/news/learning-react-roadmap-from-scratch-to-advanced-bff7735531b6/)
 * [Learn React](https://react.dev/learn)
 * [React - API reference](https://react.dev/reference/react)
+* [React Router](https://reactrouter.com/)
 * [Getting Started with Redux](https://redux.js.org/introduction/getting-started)
 * [Getting Started with React Redux](https://react-redux.js.org/introduction/getting-started)
 * [Getting Started with Redux Toolkit](https://redux-toolkit.js.org/introduction/getting-started)
@@ -34,21 +35,29 @@
 * [ReactJS Advanced Guides Complete Reference](https://www.geeksforgeeks.org/reactjs-advanced-guides-complete-reference/?ref=shm)
 
 # Important topics
+### State, Props
 * [ReactJS State: SetState, Props and State Explained - State vs Props](https://www.simplilearn.com/tutorials/reactjs-tutorial/reactjs-state#:~:text=StackExplore%20Program-,What%20Is%20'State'%20in%20ReactJS%3F,%2C%20the%20component%20re%2Drenders.)
+* [What Is "Lifting State Up" in React?](https://www.freecodecamp.org/news/what-is-lifting-state-up-in-react/)
+### Hooks
 * [How to Use React Hooks – useEffect, useState, and useContext Code Examples](https://www.freecodecamp.org/news/react-hooks-useeffect-usestate-and-usecontext/)
 * [React useRef() Hook Explained in 3 Steps](https://dmitripavlutin.com/react-useref/)
 * [A Simple Explanation of React.useEffect()](https://dmitripavlutin.com/react-useeffect-explanation/)
+* [The React useEffect Hook for Absolute Beginners](https://www.freecodecamp.org/news/react-useeffect-absolute-beginners/)
+* [Introduction to the New React useEffectEvent Hook](https://semaphoreci.com/blog/useeffectevent)
+* [A React useCallback Hook Primer](https://semaphoreci.com/blog/react-usecallback-hook)
+* [Understanding useMemo and useCallback - Josh W. Comeau](https://www.joshwcomeau.com/react/usememo-and-usecallback/)
+* [When to useMemo and useCallback - Kent C. Dodds](https://kentcdodds.com/blog/usememo-and-usecallback)
+* [What's the Difference Between the useMemo and useCallback Hooks? - Kunal Nalawade](https://www.freecodecamp.org/news/difference-between-usememo-and-usecallback-hooks/#:~:text=useMemo%20is%20used%20when%20you,state%20values%20dependent%20on%20it.)
+### Prop Drilling & Context API
 * [What is prop drilling and how to avoid it ?](https://www.geeksforgeeks.org/what-is-prop-drilling-and-how-to-avoid-it/)
 * [How to Use the React Context API in Your Projects](https://www.freecodecamp.org/news/context-api-in-react/)
 * [React Context API: What is it and How it works?](https://www.loginradius.com/blog/engineering/react-context-api/)
+### Virtual DOM
 * [Understanding Virtual DOM in React](https://refine.dev/blog/react-virtual-dom/#react-virtual-dom-vs-shadow-dom)
+### Redux
 * [Redux Fundamentals, Part 1: Redux Overview (look at the diagram somewhere below in the page)](https://redux.js.org/tutorials/fundamentals/part-1-overview)
 * [Redux Toolkit Setup Tutorial](https://dev.to/raaynaldo/redux-toolkit-setup-tutorial-5fjf)
 * [Choosing Between Context API and Redux in React: A Practical Guide](https://www.scalablepath.com/react/context-api-vs-redux)
-* [What Is "Lifting State Up" in React?](https://www.freecodecamp.org/news/what-is-lifting-state-up-in-react/)
-* [A React useCallback Hook Primer](https://semaphoreci.com/blog/react-usecallback-hook)
-* [The React useEffect Hook for Absolute Beginners](https://www.freecodecamp.org/news/react-useeffect-absolute-beginners/)
-* [Introduction to the New React useEffectEvent Hook](https://semaphoreci.com/blog/useeffectevent)
 
 # Interview preparation
 * [40 ReactJS Advanced Interview Questions: Get Hired in 2024](https://www.simplilearn.com/tutorials/reactjs-tutorial/reactjs-interview-questions)
@@ -58,6 +67,10 @@
 * [React Interview Questions and Answers](https://www.geeksforgeeks.org/react-interview-questions/)
 * [React Redux Interview Questions And Answers](https://www.geeksforgeeks.org/react-redux-interview-questions-and-answers/)
 * [Redux Interview Questions](https://www.interviewbit.com/redux-interview-questions/)
+
+# Create react projects
+* [Create React App](https://create-react-app.dev/)
+* [Vite](https://vite.dev/guide/)
 
 # Useful commands to set up project with redux toolkit
 * `npm create vite@latest your-project-name -- --template react`

@@ -36,7 +36,7 @@
 
 # Important topics
 ### Components
-
+* [Data Binding in React - Josh W. Comeau](https://www.joshwcomeau.com/react/data-binding/)
 ### State, Props
 * [ReactJS State: SetState, Props and State Explained - State vs Props](https://www.simplilearn.com/tutorials/reactjs-tutorial/reactjs-state#:~:text=StackExplore%20Program-,What%20Is%20'State'%20in%20ReactJS%3F,%2C%20the%20component%20re%2Drenders.)
 * [What Is "Lifting State Up" in React?](https://www.freecodecamp.org/news/what-is-lifting-state-up-in-react/)

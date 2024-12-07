@@ -35,9 +35,16 @@
 * [ReactJS Advanced Guides Complete Reference](https://www.geeksforgeeks.org/reactjs-advanced-guides-complete-reference/?ref=shm)
 
 # Important topics
+### Components
+
 ### State, Props
 * [ReactJS State: SetState, Props and State Explained - State vs Props](https://www.simplilearn.com/tutorials/reactjs-tutorial/reactjs-state#:~:text=StackExplore%20Program-,What%20Is%20'State'%20in%20ReactJS%3F,%2C%20the%20component%20re%2Drenders.)
 * [What Is "Lifting State Up" in React?](https://www.freecodecamp.org/news/what-is-lifting-state-up-in-react/)
+### Virtual DOM
+* [Understanding Virtual DOM in React](https://refine.dev/blog/react-virtual-dom/#react-virtual-dom-vs-shadow-dom)
+### Rendering
+* [Understand How Rendering Works in React - Ifeoma Imoh](https://www.telerik.com/blogs/understand-how-rendering-works-react)
+* [Why React Re-Renders - Josh W. Comeau](https://www.joshwcomeau.com/react/why-react-re-renders/)
 ### Hooks
 * [How to Use React Hooks – useEffect, useState, and useContext Code Examples](https://www.freecodecamp.org/news/react-hooks-useeffect-usestate-and-usecontext/)
 * [React useRef() Hook Explained in 3 Steps](https://dmitripavlutin.com/react-useref/)
@@ -52,12 +59,11 @@
 * [What is prop drilling and how to avoid it ?](https://www.geeksforgeeks.org/what-is-prop-drilling-and-how-to-avoid-it/)
 * [How to Use the React Context API in Your Projects](https://www.freecodecamp.org/news/context-api-in-react/)
 * [React Context API: What is it and How it works?](https://www.loginradius.com/blog/engineering/react-context-api/)
-### Virtual DOM
-* [Understanding Virtual DOM in React](https://refine.dev/blog/react-virtual-dom/#react-virtual-dom-vs-shadow-dom)
 ### Redux
 * [Redux Fundamentals, Part 1: Redux Overview (look at the diagram somewhere below in the page)](https://redux.js.org/tutorials/fundamentals/part-1-overview)
 * [Redux Toolkit Setup Tutorial](https://dev.to/raaynaldo/redux-toolkit-setup-tutorial-5fjf)
 * [Choosing Between Context API and Redux in React: A Practical Guide](https://www.scalablepath.com/react/context-api-vs-redux)
+### Lifecycle methods
 
 # Interview preparation
 * [40 ReactJS Advanced Interview Questions: Get Hired in 2024](https://www.simplilearn.com/tutorials/reactjs-tutorial/reactjs-interview-questions)

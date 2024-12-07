@@ -40,6 +40,9 @@
 * [How-JavaScript-Works-Douglas-Crockford](https://www.amazon.in/How-JavaScript-Works-Douglas-Crockford/dp/1949815005)
 [Professional JavaScript for Web Developers - Nicholas-Zakas](https://www.amazon.in/Professional-JavaScript-Developers-Nicholas-Zakas-ebook/dp/B006PW2URI)
      
+     Reference types
+     - [A Visual Guide to References in JavaScript - Dave Ceddia](https://daveceddia.com/javascript-references/)
+
      this
      - [JavaScript’s this: how it works, where it can trip you up - Axel Rauschmayer](http://2ality.com/2014/05/this.html)
      - [A different way of understanding this in JavaScript - Axel Rauschmayer](http://2ality.com/2017/12/alternate-this.html)

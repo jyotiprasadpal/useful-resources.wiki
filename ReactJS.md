@@ -24,8 +24,10 @@
 * [Full Stack: React and Java Spring Boot - The Developer Guide - Chad Durby & Eric Roby](https://www.udemy.com/course/full-stack-react-and-java-spring-boot-the-developer-guide/?couponCode=CPSALEBRAND24)
 
 # Articles, Blogs, Tutorials, Github
+* [React Blog](https://react.dev/blog)
 * [React Tutorial - w3schools](https://www.w3schools.com/REACT/)
 * ["react" posts - Dmitri Pavlutin](https://dmitripavlutin.com/tag/react/)
+* [React - Josh W. Comeau](https://www.joshwcomeau.com/react/)
 * [90+ React Projects with Source Code [2024]](https://www.geeksforgeeks.org/reactjs-projects/?ref=shm)
 * [15 Stunning React JS Projects for Beginners in 2024 [Source Code]](https://www.knowledgehut.com/blog/web-development/react-js-projects-for-beginners)
 * [The Easy Way to Use Redux Toolkit in React - theme setting](https://www.mitrais.com/news-updates/the-easy-way-to-use-redux-toolkit-in-react/)
@@ -37,6 +39,7 @@
 # Important topics
 ### Components
 * [Data Binding in React - Josh W. Comeau](https://www.joshwcomeau.com/react/data-binding/)
+* [Controlled vs Uncontrolled Components in ReactJS](https://www.geeksforgeeks.org/reactjs/controlled-vs-uncontrolled-components-in-reactjs/)
 ### State, Props
 * [ReactJS State: SetState, Props and State Explained - State vs Props](https://www.simplilearn.com/tutorials/reactjs-tutorial/reactjs-state#:~:text=StackExplore%20Program-,What%20Is%20'State'%20in%20ReactJS%3F,%2C%20the%20component%20re%2Drenders.)
 * [What Is "Lifting State Up" in React?](https://www.freecodecamp.org/news/what-is-lifting-state-up-in-react/)
@@ -55,6 +58,11 @@
 * [Understanding useMemo and useCallback - Josh W. Comeau](https://www.joshwcomeau.com/react/usememo-and-usecallback/)
 * [When to useMemo and useCallback - Kent C. Dodds](https://kentcdodds.com/blog/usememo-and-usecallback)
 * [What's the Difference Between the useMemo and useCallback Hooks? - Kunal Nalawade](https://www.freecodecamp.org/news/difference-between-usememo-and-usecallback-hooks/#:~:text=useMemo%20is%20used%20when%20you,state%20values%20dependent%20on%20it.)
+### Component Life Cycle
+* [React Lifecycle Methods in Functional Components](https://medium.com/@reactmasters.in/react-lifecycle-methods-in-functional-components-147a9aa44a9b)
+* [Exploring React Hooks: Simplifying State and Lifecycle in Functional Components](https://dev.to/anshumanmahato/exploring-react-hooks-simplifying-state-and-lifecycle-in-functional-components-56ch)
+* [React Functional Component LifeCycle](https://manikandan-b.medium.com/react-functional-component-lifecycle-e8525f8fadea)
+* [Understanding the React Component Lifecycle: A Deep Dive into the Life of a React Component](https://medium.com/@arpitparekh54/understanding-the-react-component-lifecycle-a-deep-dive-into-the-life-of-a-react-component-74813cb8dfb5)
 ### Prop Drilling & Context API
 * [What is prop drilling and how to avoid it ?](https://www.geeksforgeeks.org/what-is-prop-drilling-and-how-to-avoid-it/)
 * [How to Use the React Context API in Your Projects](https://www.freecodecamp.org/news/context-api-in-react/)

@@ -22,6 +22,8 @@
 * [Fundamentals of Physics with Ramamurti Shankar - yalecourses - youtube](https://www.youtube.com/playlist?list=PLFE3074A4CB751B2B)
 * [Physics Galaxy - Ashish Arora](https://www.youtube.com/channel/UCgBmfNILAlXmGv3CsJ8oFJA)
 * [Physics Wallah - Alakh Pandey](https://www.youtube.com/channel/UCiGyWN6DEbnj2alu7iapuKQ)
+* [Amit Bijarnia (ABJ Sir) Physics lectures - Mohit Tyagi - youtube - competishun](https://www.youtube.com/@MohitTyagi)
+* [competishun - Amit Bijarnia (ABJ Sir) - youtube)- https://competishun.com/](https://www.youtube.com/@AmitBijarnia)
 
 ### Books
 

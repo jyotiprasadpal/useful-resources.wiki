@@ -11,6 +11,8 @@
 
 ## Physics
 ### Videos
+* [Manocha Academy - Master Science, Math, Coding & AI - Sandeep Manocha](https://www.manochaacademy.com/)
+* [ManochaAcademy - youtube](https://www.youtube.com/@ManochaAcademy)
 * [Class X : ICSE / CBSE PHYSICS - Alakh Pandey - youtube](https://www.youtube.com/watch?v=AIMfSclMnts&list=PLF_7kfnwLFCEdZjv3lgJNQWrl92QeAzTV)
 * [Khan Academy Physics - youtube](https://www.youtube.com/@khanacademyphysics7609)
 * [The Organic Chemistry Tutor](https://www.youtube.com/@TheOrganicChemistryTutor)
